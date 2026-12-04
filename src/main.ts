@@ -35,10 +35,35 @@ const stuck = () => topEl.classList.toggle('is-stuck', window.scrollY > 0);
 stuck();
 window.addEventListener('scroll', stuck, { passive: true });
 
+const MIN_MARK = 72;
+const MAX_MARK = 140;
+const MARK_PAD = 24;
+function placeFieldMark() {
+  const wrap = topEl.querySelector('.wrap') as HTMLElement | null;
+  if (!wrap) return;
+  const field = wrap.getBoundingClientRect().left + parseFloat(getComputedStyle(wrap).paddingLeft || '24');
+  const room = field - MARK_PAD * 2;
+  const show = room >= MIN_MARK;
+  document.documentElement.classList.toggle('has-field-mark', show);
+  if (!show) {
+    toTop.removeAttribute('style');
+    return;
+  }
+  const size = Math.min(MAX_MARK, room);
+  // При 140 px верх = 6 (листья в шапке, конверт у заголовка). Меньше — чуть опускаем, чтобы конверт оставался на том же месте.
+  const top = 6 + (MAX_MARK - size) * 64 / 83;
+  toTop.style.width = `${size}px`;
+  toTop.style.left = `${(field - size) / 2}px`;
+  toTop.style.top = `${top}px`;
+}
+placeFieldMark();
+window.addEventListener('resize', placeFieldMark);
+new ResizeObserver(placeFieldMark).observe(topEl);
+
 const main = document.getElementById('main')!;
 document.getElementById('foot')!.innerHTML = `
   <div class="wrap foot">
-    <div class="f-brand"><a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="30" height="37"><span class="wm">Сад почтой</span></a><p>Саженцы в контейнерах, выращены в Ленинградской области. Работаем с 1995 года.</p></div>
+    <div class="f-brand"><a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="30" height="37"><span class="wm"><span class="wm-sad">Сад</span> <span class="wm-pochtoy">почтой</span></span></a><p>Саженцы в контейнерах, выращены в Ленинградской области. Работаем с 1995 года.</p></div>
     <ul class="f-contacts">
       <li>${icon('phone')}<span><a href="tel:${SHOP.phoneOrdersHref}">${SHOP.phoneOrders}</a><small>по заказам, Telegram</small></span></li>
       <li>${icon('sprout')}<span><a href="tel:${SHOP.phoneAdviceHref}">${SHOP.phoneAdvice}</a><small>посоветуем по растениям</small></span></li>

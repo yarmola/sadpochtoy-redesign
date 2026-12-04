@@ -55,24 +55,26 @@ a.chip:hover { border-color: var(--green); }
 #top { position: sticky; top: 0; z-index: 30; overflow: visible; background: var(--paper); border-bottom: 0; box-shadow: none; }
 #top.is-stuck { box-shadow: 0 8px 20px rgb(60 50 30 / .08); }
 .hdr { display: flex; align-items: center; gap: 20px; height: var(--row); }
-.logo { display: inline-flex; align-items: flex-end; gap: 8px; flex: none; text-decoration: none; color: var(--green-d); height: auto; }
-.logo:hover { color: var(--green-d); }
-.logo-mark { display: none; height: 42px; width: auto; }
-/* Базовая линия названия — по низу конверта в значке, как в исходном логотипе. */
-.wm { font-family: var(--sans); font-weight: 650; font-size: 24px; line-height: 1; letter-spacing: -.015em; white-space: nowrap; margin-bottom: -0.16em; }
+.logo { display: inline-flex; align-items: center; gap: 8px; flex: none; text-decoration: none; color: inherit; height: auto; }
+.logo:hover { color: inherit; }
+.logo-mark { display: block; height: 42px; width: auto; }
+/* Название: Onest, чуть крупнее меню (20 px / 650), оптически на одной линии с пунктами.
+   Цвета из значка (конверт #f69520, листья #209c53), чуть затемнены для контраста ≥ 3:1 на бумаге. */
+.wm { font-family: var(--sans); font-weight: 650; font-size: 20px; line-height: 1; letter-spacing: -.015em; white-space: nowrap; margin: 0; }
+.wm-sad { color: #c27519; }
+.wm-pochtoy { color: #1f9650; }
 .f-brand .logo-mark, .f-brand .logo img { display: block; height: 40px; width: auto; }
-.f-brand .wm { font-size: 22px; }
 
-/* Крупный значок в левом поле. Ширина 140 px, высота по пропорции SVG (~172 px).
-   Порог 1600 px: иначе на 1440 значок наезжает на «Сад почтой».
-   Слева 10 px, сверху 6 px — листья заходят в шапку, конверт на уровне начала контента. */
+/* Крупный значок по центру левого поля (равные отступы до края окна и колонки).
+   Размер и left выставляет JS: clamp(72px, поле − 48px, 140px). Сверху 6 px — листья заходят в шапку.
+   Если поле уже, чем значок + 24 px с каждой стороны, значок скрыт, в шапке остаётся маленький. */
 #to-top {
   display: none;
   position: fixed;
   z-index: 40;
-  left: 10px;
+  left: 0;
   top: 6px;
-  width: 140px;
+  width: 72px;
   height: auto;
   margin: 0;
   padding: 0;
@@ -86,7 +88,7 @@ a.chip:hover { border-color: var(--green); }
 }
 #to-top img {
   display: block;
-  width: 140px;
+  width: 100%;
   height: auto;
   background: none;
   border: 0;
@@ -100,13 +102,8 @@ a.chip:hover { border-color: var(--green); }
   outline-offset: 3px;
   opacity: 1;
 }
-@media (min-width: 1600px) {
-  .wrap { padding-left: 56px; padding-right: 56px; }
-  #to-top { display: block; }
-}
-@media (max-width: 1599px) {
-  .logo-mark { display: block; }
-}
+html.has-field-mark #to-top { display: block; }
+html.has-field-mark .hdr .logo-mark { display: none; }
 .nav { display: flex; align-items: center; gap: 2px; margin-left: 4px; }
 .nav a { padding: 8px 12px; border-radius: 10px; text-decoration: none; color: var(--ink); font-weight: 520; font-size: 16px; white-space: nowrap; }
 .nav a:hover { background: var(--green-s); }
@@ -436,7 +433,7 @@ footer { margin-top: 48px; border-top: 1px solid var(--line); background: #efe8d
   .only-m { display: revert !important; } .only-d { display: none !important; }
   .hdr { flex-wrap: wrap; gap: 4px 6px; height: auto; padding-top: 6px; padding-bottom: 10px; }
   .hdr #menuBtn { display: inline-grid !important; margin-left: -8px; }
-  .logo { height: auto; } .logo-mark, .logo img { height: 34px; } .hdr .wm { font-size: 21px; }
+  .logo { height: auto; } .logo-mark, .logo img { height: 34px; } .hdr .wm { font-size: 20px; }
   .cart-btn { margin-left: auto; }
   .search { order: 5; flex-basis: 100%; max-width: none; margin: 0; }
   .search input { height: 46px; }

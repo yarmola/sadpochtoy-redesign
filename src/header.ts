@@ -17,7 +17,7 @@ export function renderHeader(root: HTMLElement) {
   root.innerHTML = `
   <div class="hdr wrap">
     <button class="btn-icon only-m" id="menuBtn" aria-label="Меню" aria-expanded="false" aria-controls="mnav">${icon('menu')}</button>
-    <a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="34" height="42"><span class="wm">Сад почтой</span></a>
+    <a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="34" height="42"><span class="wm"><span class="wm-sad">Сад</span> <span class="wm-pochtoy">почтой</span></span></a>
     <nav class="nav" id="mnav" aria-label="Разделы">${NAV.map(([h, t]) => `<a href="${h}" data-nav="${h}">${t}</a>`).join('')}
       <a class="only-m" href="tel:${SHOP.phoneOrdersHref}">${icon('phone')} ${SHOP.phoneOrders}</a></nav>
     <div class="search" role="search">
