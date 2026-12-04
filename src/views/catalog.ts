@@ -94,23 +94,33 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
       const n = key === 'tags' ? applyAll(base, on ? f : fx).length : others.filter((p) => pass[key](p, { ...f, [key]: [val] } as F)).length;
       if (!n && !on) return '';
       return `<a class="fopt" role="checkbox" aria-checked="${on}" href="${writeF(routeBase, fx, extra)}">
-        <span class="box">${on ? icon('check') : ''}</span>${ic ? icon(ic) : ''}<span class="fl">${esc(label)}</span><span class="n">${n}</span></a>`;
+        ${ic ? icon(ic) : ''}<span class="fl">${esc(label)}</span><span class="box">${on ? icon('check') : ''}</span></a>`;
     }).join('');
     return rows ? `<fieldset class="facet"><legend>${name}</legend>${rows}</fieldset>` : '';
   };
   const toggle = (key: 'stock' | 'post', label: string, ic: string) => {
     const fx = { ...f, [key]: !f[key] };
     const n = applyAll(base, { ...f, [key]: true }).length;
-    return `<a class="fopt switch" role="switch" aria-checked="${f[key]}" href="${writeF(routeBase, fx, extra)}">${icon(ic)}<span class="fl">${label}</span><span class="n">${n}</span><span class="sw"></span></a>`;
+    if (!n && !f[key]) return '';
+    const dim = n === 0 ? ' muted' : '';
+    return `<a class="fopt switch${dim}" role="switch" aria-checked="${f[key]}" href="${writeF(routeBase, fx, extra)}">${icon(ic)}<span class="fl">${label}</span><span class="sw"></span></a>`;
   };
 
   main.innerHTML = `
   <div class="wrap cat">
     <div class="cat-head">
-      <nav class="crumbs" aria-label="Путь"><a href="#/">Главная</a> / ${isSearch ? '<span>Поиск</span>' : slug ? '<a href="#/catalog">Каталог</a>' : '<span>Каталог</span>'}</nav>
-      <h1>${icon(icn)} ${esc(title)} <span class="count">${list.length}</span></h1>
-      ${note ? `<p class="note">${note}</p>` : ''}
+      <h1>${icon(icn)} ${esc(title)}</h1>
+      <div class="toolbar">
+        <button class="btn ghost only-m" id="fopen" aria-controls="filters">${icon('filter')} Фильтры${activeCount ? ` <span class="pill">${activeCount}</span>` : ''}</button>
+        <label class="sort">${icon('down', 'sort-ico')}<span class="sr">Сортировка</span>
+          <select id="sort">${Object.entries(SORTS).map(([k, t]) => `<option value="${k}" ${k === f.sort ? 'selected' : ''}>${k === '' && isSearch ? 'По релевантности' : t}</option>`).join('')}</select></label>
+        <div class="seg" role="group" aria-label="Вид">
+          <button class="btn-icon" data-view="grid" aria-pressed="${view === 'grid'}" aria-label="Плиткой">${icon('grid')}</button>
+          <button class="btn-icon" data-view="list" aria-pressed="${view === 'list'}" aria-label="Списком">${icon('list')}</button>
+        </div>
+      </div>
     </div>
+    ${note ? `<p class="note cat-note">${note}</p>` : ''}
     <aside class="filters" id="filters" aria-label="Фильтры">
       <div class="filters-top only-m"><b>Фильтры</b><button class="btn-icon" id="fclose" aria-label="Закрыть">${icon('close')}</button></div>
       ${toggle('stock', 'Есть в наличии', 'check')}
@@ -126,18 +136,9 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
         </div>
         <div class="range-val"><output id="pminv">${rub(curMin)}</output><output id="pmaxv">${rub(curMax)}</output></div></fieldset>` : ''}
       ${activeCount ? `<a class="btn ghost reset" href="${writeF(routeBase, readF(new URLSearchParams()), extra)}">Убрать все фильтры</a>` : ''}
-      <a class="btn primary only-m" id="fapply" href="#">Показать: ${list.length}</a>
+      <a class="btn primary only-m" id="fapply" href="#">Показать</a>
     </aside>
     <section class="results" aria-label="Растения">
-      <div class="toolbar">
-        <button class="btn ghost only-m" id="fopen" aria-controls="filters">${icon('filter')} Фильтры${activeCount ? ` <span class="pill">${activeCount}</span>` : ''}</button>
-        <label class="sort">${icon('down', 'sort-ico')}<span class="sr">Сортировка</span>
-          <select id="sort">${Object.entries(SORTS).map(([k, t]) => `<option value="${k}" ${k === f.sort ? 'selected' : ''}>${k === '' && isSearch ? 'По релевантности' : t}</option>`).join('')}</select></label>
-        <div class="seg" role="group" aria-label="Вид">
-          <button class="btn-icon" data-view="grid" aria-pressed="${view === 'grid'}" aria-label="Плиткой">${icon('grid')}</button>
-          <button class="btn-icon" data-view="list" aria-pressed="${view === 'list'}" aria-label="Списком">${icon('list')}</button>
-        </div>
-      </div>
       ${list.length ? `<div class="plist is-${view}">${list.map((p) => card(p, view, isSearch ? highlight(p.name, matched, q) : undefined)).join('')}</div>`
         : `<div class="empty">${icon('search')}<p>${isSearch && !base.length ? `По запросу «${esc(q)}» ничего не нашлось. Проверьте написание или попробуйте латинское название.` : 'С такими фильтрами ничего нет. Уберите один-два.'}</p>
            ${activeCount ? `<a class="btn ghost" href="${writeF(routeBase, readF(new URLSearchParams()), extra)}">Убрать фильтры</a>` : '<a class="btn ghost" href="#/catalog">Весь каталог</a>'}</div>`}
