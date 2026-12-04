@@ -1,0 +1,30 @@
+{
+  "name": "sadpochtoy-redesign",
+  "version": "1.0.0",
+  "description": "Макет редизайна садпочтой.рф: главная с лентой историй и прототип магазина с поиском",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "predev": "npm run content",
+    "dev": "vite",
+    "prebuild": "npm run content",
+    "build": "tsc && vite build",
+    "build:file": "npm run content && vite build --mode file",
+    "preview": "vite preview",
+    "check": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.3.1",
+    "@fontsource/pt-serif": "^5.3.0",
+    "minisearch": "^7.2.0"
+  },
+  "private": true
+}

@@ -1,0 +1,74 @@
+import '@fontsource-variable/onest/wght.css';
+import '@fontsource/pt-serif/cyrillic-400.css';
+import '@fontsource/pt-serif/latin-400.css';
+import '@fontsource/pt-serif/cyrillic-400-italic.css';
+import '@fontsource/pt-serif/latin-400-italic.css';
+import './styles.css';
+import { PRODUCTS, SHOP } from './data';
+import { buildIndex } from './search/engine';
+import { renderHeader } from './header';
+import { wireGlobal } from './components';
+import { renderHome } from './views/home';
+import { renderCatalog } from './views/catalog';
+import { renderProduct } from './views/product';
+import { renderCart } from './views/cart';
+import { renderHow, renderAbout } from './views/pages';
+import { icon } from './icons';
+
+buildIndex(PRODUCTS);
+renderHeader(document.getElementById('top')!);
+wireGlobal();
+const topEl = document.getElementById('top')!;
+new ResizeObserver(() => document.documentElement.style.setProperty('--hdr', topEl.offsetHeight + 'px')).observe(topEl);
+
+const toTop = document.createElement('button');
+toTop.id = 'to-top';
+toTop.type = 'button';
+toTop.setAttribute('aria-label', 'Наверх');
+toTop.innerHTML = '<img src="img/mark.svg" alt="">';
+document.body.append(toTop);
+toTop.addEventListener('click', () => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+});
+const stuck = () => topEl.classList.toggle('is-stuck', window.scrollY > 0);
+stuck();
+window.addEventListener('scroll', stuck, { passive: true });
+
+const main = document.getElementById('main')!;
+document.getElementById('foot')!.innerHTML = `
+  <div class="wrap foot">
+    <div class="f-brand"><a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="30" height="37"><span class="wm">Сад почтой</span></a><p>Саженцы в контейнерах, выращены в Ленинградской области. Работаем с 1995 года.</p></div>
+    <ul class="f-contacts">
+      <li>${icon('phone')}<span><a href="tel:${SHOP.phoneOrdersHref}">${SHOP.phoneOrders}</a><small>по заказам, Telegram</small></span></li>
+      <li>${icon('sprout')}<span><a href="tel:${SHOP.phoneAdviceHref}">${SHOP.phoneAdvice}</a><small>посоветуем по растениям</small></span></li>
+      <li>${icon('mail')}<span><a href="mailto:${SHOP.email}">${SHOP.email}</a><small>лучше писать; звонить — вечером, днём мы в питомнике</small></span></li>
+      <li>${icon('pin')}<span>${SHOP.pickup}<small>самовывоз в Петербурге</small></span></li>
+    </ul>
+    <nav class="f-nav" aria-label="Ещё"><a href="#/how">Как заказать</a><a href="#/about">О питомнике</a><a href="${SHOP.rutube}" target="_blank" rel="noopener">Наши видео</a></nav>
+  </div>
+  <p class="wrap mock-note">Макет. Товары, цены и остатки взяты с садпочтой.рф на 4 декабря 2026. Тексты заметок на главной написаны для примера.</p>`;
+
+function route() {
+  const h = location.hash.replace(/^#/, '') || '/';
+  const [path, qs] = h.split('?');
+  const params = new URLSearchParams(qs || '');
+  const parts = path.split('/').filter(Boolean);
+  document.body.classList.remove('noscroll');
+  let title = 'Сад почтой — макет редизайна';
+  if (!parts.length) renderHome(main);
+  else if (parts[0] === 'catalog') { renderCatalog(main, parts[1], params, false); title = 'Каталог — Сад почтой (макет)'; }
+  else if (parts[0] === 'search') { renderCatalog(main, undefined, params, true); title = `Поиск: ${params.get('q')} — Сад почтой (макет)`; }
+  else if (parts[0] === 'p') { renderProduct(main, parts[1]); title = (main.querySelector('h1')?.textContent ?? '') + ' — Сад почтой (макет)'; }
+  else if (parts[0] === 'cart') { renderCart(main); title = 'Корзина — Сад почтой (макет)'; }
+  else if (parts[0] === 'how') renderHow(main);
+  else if (parts[0] === 'about') renderAbout(main);
+  else renderHome(main);
+  document.title = title;
+  if (!sessionStorage.getItem('keepScroll')) window.scrollTo(0, 0);
+  sessionStorage.removeItem('keepScroll');
+}
+// фильтры не сбрасывают прокрутку
+document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('.fopt, .seg')) sessionStorage.setItem('keepScroll', '1'); });
+window.addEventListener('hashchange', route);
+route();

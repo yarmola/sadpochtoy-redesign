@@ -1,0 +1,9 @@
+node_modules/
+preview-site/
+preview-file/
+research/
+*.zip
+.env
+.env.*
+.DS_Store
+*.log
