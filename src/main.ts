@@ -31,10 +31,6 @@ toTop.addEventListener('click', () => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
 });
-const stuck = () => topEl.classList.toggle('is-stuck', window.scrollY > 0);
-stuck();
-window.addEventListener('scroll', stuck, { passive: true });
-
 const MIN_MARK = 72;
 const MAX_MARK = 140;
 const MARK_PAD = 24;

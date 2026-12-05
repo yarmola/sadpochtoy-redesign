@@ -53,7 +53,6 @@ a.chip:hover { border-color: var(--green); }
 
 /* header */
 #top { position: sticky; top: 0; z-index: 30; overflow: visible; background: var(--paper); border-bottom: 0; box-shadow: none; }
-#top.is-stuck { box-shadow: 0 8px 20px rgb(60 50 30 / .08); }
 .hdr { display: flex; align-items: center; gap: 20px; height: var(--row); }
 .logo { display: inline-flex; align-items: center; gap: 8px; flex: none; text-decoration: none; color: inherit; height: auto; }
 .logo:hover { color: inherit; }
