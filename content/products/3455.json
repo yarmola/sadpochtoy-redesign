@@ -1,0 +1,52 @@
+{
+  "sku": "3455",
+  "slug": "3455",
+  "name": "Кипарисовик Лавсона, местная, зимостойкая форма",
+  "latin": "Chamaecyparis lawsoniana",
+  "group": "shrubs",
+  "category": null,
+  "genus": "Кипарисовики",
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Вечнозелёное",
+    "Зимостойкое"
+  ],
+  "description": "Кипарисовик Лавсона, Chamaecyparis lawsoniana.\nМестная зимостойкая форма, давно и успешно растущая в Ленинградской области.\n- Не подгорает весной при открытом, солнечном местоположении.\n- Растет быстро.",
+  "variants": [
+    {
+      "id": "8383",
+      "label": "0,8 литр, 20-25 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8416",
+      "label": "0,8 литра, 50 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3455-0.jpg",
+    "img/p/3455-1.jpg",
+    "img/p/3455-2.jpg"
+  ],
+  "related": [
+    "5549"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3455/",
+  "published": true,
+  "sort": 530
+}

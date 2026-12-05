@@ -1,0 +1,58 @@
+{
+  "sku": "3799",
+  "slug": "akacija-belaja-ili-robinija-lzheakacija-robinia-pseudoacacia",
+  "name": "Акация белая или робиния лжеакация, местная устойчивая форма",
+  "latin": "Robinia pseudoacacia",
+  "group": "trees",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Акация белая или робиния лжеакация, Robinia pseudoacacia\nЗимостойкая форма, растущая у нас в саду.\n- Обильно цветет белыми цветами.\n- Растет быстро.\n- Саженцы - порослевые растения от нашего маточного дерева.",
+  "variants": [
+    {
+      "id": "9124",
+      "label": "1,9 литра, 45 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": 45,
+      "spbOnly": false
+    },
+    {
+      "id": "3266",
+      "label": "3 литра,20 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "7006",
+      "label": "3 литра, 45-50 см",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3799-0.jpg",
+    "img/p/3799-1.jpg",
+    "img/p/3799-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/akacija-belaja-ili-robinija-lzheakacija-robinia-pseudoacacia/",
+  "published": true,
+  "sort": 20
+}

@@ -1,0 +1,48 @@
+{
+  "sku": "2286",
+  "slug": "kalina-krasnaja-sadovaja-uluchshennaja-forma-",
+  "name": "Калина красная, садовая форма",
+  "latin": "Viburnum opulus",
+  "group": "berries",
+  "category": null,
+  "genus": "Калина",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Съедобные плоды",
+    "Красиво цветёт"
+  ],
+  "description": "Калина красная (обыкновенная), садовая, улучшенная форма, Viburnum_opulus.\nСадовая форма, отличается от обычной калины более ранним созреванием и лучшим вкусом ягод.\n- Калина красная красива как во время цветения, так и во время плодоношения. Цветки белые, двух типов в щитковидных соцветиях, до 10 см в диаметре.\n- Цветет калина в июне, 10-15 дней.\n- Первые 3 года скорость роста средняя, затем калина начинает расти быстрее.\n- Плодоносит калина после 4 лет.\n- Плоды – сочные, красные, округлой или эллиптической формы, с желтой мякотью, красным соком и плоской косточкой. Эффектно выделяются на фоне зелени.",
+  "variants": [
+    {
+      "id": "2386",
+      "label": "0,8 литра, 25 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8247",
+      "label": "6 литров , 70 см",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 70,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2286-0.jpg",
+    "img/p/2286-1.jpg",
+    "img/p/2286-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kalina-krasnaja-sadovaja-uluchshennaja-forma-/",
+  "published": true,
+  "sort": 420
+}

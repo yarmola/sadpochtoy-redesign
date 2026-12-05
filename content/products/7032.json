@@ -1,0 +1,39 @@
+{
+  "sku": "7032",
+  "slug": "sliva-neizvestnaya-mga",
+  "name": "Cливa/тepнocливa mix",
+  "latin": "",
+  "group": "berries",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [],
+  "description": "Cлива/тернослива mix\nМожно использовать как декоративно-плодовое растение.",
+  "variants": [
+    {
+      "id": "8797",
+      "label": "3 литра, 30-40 см",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "9000",
+      "label": "6 литров, 90 см только Петербург",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/sliva-neizvestnaya-mga/",
+  "published": true,
+  "sort": 480
+}

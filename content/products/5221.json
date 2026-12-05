@@ -1,0 +1,74 @@
+{
+  "sku": "5221",
+  "slug": "vjaz-ulmus-6-litra-60-70-sm-tolko-peterburg-1",
+  "name": "Вяз приземистый, или мелколистный, или ильмовик",
+  "latin": "Ulmus pumila",
+  "group": "trees",
+  "category": null,
+  "genus": "Вяз",
+  "collections": [
+    "rare",
+    "sets"
+  ],
+  "tags": [],
+  "description": "Вяз приземистый, или мелколистный, или Ильмовик — Ulmus pumila\nНебольшое дерево или куст с изящной кроной и ребристыми листьями.",
+  "variants": [
+    {
+      "id": "8914",
+      "label": "6 литров, 120-150 см, только Петербург",
+      "price": 250,
+      "oldPrice": null,
+      "stock": 8,
+      "volume": 6,
+      "height": 150,
+      "spbOnly": true
+    },
+    {
+      "id": "8995",
+      "label": "15 литров, 170 см, только Петербург",
+      "price": 300,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 15,
+      "height": 170,
+      "spbOnly": true
+    },
+    {
+      "id": "9251",
+      "label": "Набор для озеленения 6-15 л., 150-170 см, 5 растений в контейнерах, скидка 50 %",
+      "price": 500,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": 170,
+      "spbOnly": false
+    },
+    {
+      "id": "9252",
+      "label": "Набор для озеленения 6-15 л., 150-170 см, 10 растений в контейнерах, 10 растений скидка 60%",
+      "price": 500,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": 170,
+      "spbOnly": false
+    },
+    {
+      "id": "9407",
+      "label": "ОТДАЕМ БЕСПЛАТНО ! САМОВЫВОЗ ИЗ ЛУГИ",
+      "price": 500,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5221-0.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/vjaz-ulmus-6-litra-60-70-sm-tolko-peterburg-1/",
+  "published": true,
+  "sort": 70
+}

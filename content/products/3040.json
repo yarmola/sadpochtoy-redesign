@@ -1,0 +1,86 @@
+{
+  "sku": "3040",
+  "slug": "akvvilegija-ili-vodosbor-aqulegia-05-l",
+  "name": "Аквилегия или водосбор",
+  "latin": "Aqulegia",
+  "group": "perennials",
+  "category": null,
+  "genus": "Аквилегия",
+  "collections": [
+    "sale"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Для тени"
+  ],
+  "description": "Аквилегия или водосбор, Aqulegia\nНеприхотливый зимостойкий многолетник с розово-фиолетовыми цветами.\n- Лучше растет в полутени.\n- Легко размножается делением корневища и семенами.",
+  "variants": [
+    {
+      "id": "7893",
+      "label": "0,8 литра (микс)",
+      "price": 290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7894",
+      "label": "2 литра, ярко розовая",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9352",
+      "label": "2 литра, светло-розовая",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9180",
+      "label": "2 литра, темно-фиолетовая",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9340",
+      "label": "3 литра (розовая-фиолетовая) смотреть наличие",
+      "price": 460,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8473",
+      "label": "6 литров, (розово-фиолетовая) смотреть наличие",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3040-0.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/akvvilegija-ili-vodosbor-aqulegia-05-l/",
+  "published": true,
+  "sort": 370
+}

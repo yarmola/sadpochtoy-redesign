@@ -1,15 +1,34 @@
-import { STORIES, HOME, BY_SKU, PRODUCTS, GROUPS, COLLECTIONS, KINDS } from '../data';
+import { SLIDES, HOME, BY_SKU, PRODUCTS, GROUPS, COLLECTIONS, KINDS } from '../data';
+import { resolveSlides } from '../../shared/slides';
+import { renderStory } from '../../shared/markup';
 import { card } from '../components';
 import { icon } from '../icons';
 import type { Story } from '../types';
 import { dayMonth, daysUntil, esc, plural, today } from '../util';
 
-export function activeStories(): Story[] {
-  const t = today().getTime();
-  const at = (s: string) => new Date(s + 'T12:00:00').getTime();
-  let list = STORIES.filter((s) => at(s.date) <= t && (!s.until || at(s.until) >= t));
-  if (!list.length) list = [...STORIES];
-  return list.sort((a, b) => Number(b.pin) - Number(a.pin) || b.date.localeCompare(a.date));
+const isoToday = () => { const d = today(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const linkCtx = { hasSku: (s: string) => BY_SKU.has(s), hasCat: (s: string) => s in GROUPS || s in COLLECTIONS };
+
+/** Картинка слайда: путь как есть или sku:ID — первое фото товара. */
+export function slideImage(img: string) {
+  if (img?.startsWith('sku:')) return BY_SKU.get(img.slice(4))?.images[0] ?? '';
+  return img || '';
+}
+export function slideHref(link?: string) {
+  if (!link) return '';
+  if (link.startsWith('sku:')) return BY_SKU.has(link.slice(4)) ? `#/p/${link.slice(4)}` : '';
+  if (link.startsWith('cat:')) return `#/catalog/${link.slice(4)}`;
+  return link;
+}
+
+/** Лента на сегодня: снимок генератора (из сборки) + объявления + правки из админки. */
+export function activeStories(date = isoToday()): Story[] {
+  const list = resolveSlides(date, SLIDES.generated, SLIDES.manual, SLIDES.overrides);
+  return list.map((s) => {
+    const { html, skus } = renderStory(s.text, linkCtx);
+    return { id: s.id, title: s.title, kind: s.kind, date: s.date, event: s.event ?? null, until: s.until ?? null,
+      pin: !!s.pin, image: slideImage(s.image), html, skus, href: slideHref(s.link) };
+  });
 }
 
 function countdown(s: Story) {
@@ -27,11 +46,14 @@ function storyCard(s: Story, i: number) {
     <div class="story-body">
       <div class="story-meta"><span class="kind k-${s.kind}" title="${k.title}">${icon(k.icon)}<span class="sr">${k.title}</span></span>
         ${countdown(s) || `<time datetime="${s.date}">${dayMonth(s.date)}</time>`}</div>
-      <h3 id="st-${i}">${esc(s.title)}</h3>
+      <h3 id="st-${i}">${s.href ? `<a href="${esc(s.href)}">${esc(s.title)}</a>` : esc(s.title)}</h3>
       <div class="story-text">${s.html}</div>
     </div>
   </article>`;
 }
+
+const MONTHS_NOM = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+const feedTitle = () => `${MONTHS_NOM[today().getMonth()]} в саду`;
 
 export function renderHome(main: HTMLElement) {
   const stories = activeStories();
@@ -40,9 +62,9 @@ export function renderHome(main: HTMLElement) {
   const groupCount = (g: string) => PRODUCTS.filter((p) => p.groupSlug === g).length;
   const collCount = (c: string) => PRODUCTS.filter((p) => p.collections.includes(c)).length;
   main.innerHTML = `
-  <section class="feed wrap" aria-label="Декабрь в саду">
+  <section class="feed wrap" aria-label="${feedTitle()}">
     <div class="sec-h">
-      <h1>Декабрь в саду</h1>
+      <h1>${feedTitle()}</h1>
       <div class="feed-ctl only-d">
         <button class="btn-icon round" data-feed="-1" aria-label="Назад">${icon('left')}</button>
         <button class="btn-icon round" data-feed="1" aria-label="Вперёд">${icon('right')}</button>

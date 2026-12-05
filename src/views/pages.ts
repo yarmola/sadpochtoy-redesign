@@ -1,26 +1,31 @@
-import { SHOP } from '../data';
+import { PAGES, SHOP } from '../data';
 import { icon } from '../icons';
-import { rub } from '../util';
+import { esc, rub } from '../util';
 
-// Тексты — сокращённые выдержки с текущего сайта (О питомнике, Как заказать).
+// Тексты страниц — content/pages/*.md (редактируются в админке, раздел «Разделы»).
+const fill = (s: string) => esc(s).replace('{{minOrderPost}}', rub(SHOP.minOrderPost));
+
 export function renderHow(main: HTMLElement) {
+  const pg = PAGES.delivery;
   main.innerHTML = `<div class="wrap page">
-    <h1>Как заказать</h1>
+    <h1>${esc(pg.title)}</h1>
     <div class="steps">
-      <div class="step">${icon('cart')}<h2>Резерв</h2><p>Оформляете заказ на сайте, и сразу приходит письмо о том, что растения зарезервированы.</p></div>
-      <div class="step">${icon('mail')}<h2>Оплата</h2><p>В течение 3–7 дней пришлём реквизиты. Предоплата обязательна.</p></div>
-      <div class="step">${icon('truck')}<h2>Отправка</h2><p>Два раза в год, весной и осенью: СДЭК, Почта России или EMS. Заказ от ${rub(SHOP.minOrderPost)}.</p></div>
-      <div class="step">${icon('pin')}<h2>Петербург</h2><p>Забираете с ул. Боровой (м. Пушкинская, Обводный канал). Минимальной суммы нет.</p></div>
+      ${(pg.steps ?? []).map((s: any) => `<div class="step">${icon(s.icon || 'info')}<h2>${esc(s.title)}</h2><p>${fill(s.text)}</p></div>`).join('\n      ')}
     </div>
-    <p class="muted">Каждый контейнер кладём в отдельный пакет, коробку выстилаем плёнкой, пустоты заполняем опилками. Если в дороге что-то случится, разбираемся за свой счёт.</p>
+    ${pg.html.replace(/<p>/g, '<p class="muted">')}
   </div>`;
 }
 export function renderAbout(main: HTMLElement) {
+  const pg = PAGES.about;
   main.innerHTML = `<div class="wrap page narrow">
-    <h1>О питомнике</h1>
-    <p class="lead">Семейный питомник в Лужском районе Ленинградской области. Начинался с коллекции, которую стали собирать больше 30 лет назад. Сейчас в ней больше тысячи сортов и видов.</p>
-    <p>Всё растёт у нас в контейнерах, поэтому при посадке корни остаются целыми. Питомник небольшой, растений каждого вида немного, и каждый заказ мы разбираем отдельно.</p>
-    <p><a href="${SHOP.rutube}" target="_blank" rel="noopener">${icon('play')} Видео о растениях на Rutube</a></p>
-    <p class="muted">— Александр Шулекин</p>
+    <h1>${esc(pg.title)}</h1>
+    ${pg.lead ? `<p class="lead">${esc(pg.lead)}</p>` : ''}
+    ${pg.html}
+    ${pg.video ? `<p><a href="${esc(pg.video)}" target="_blank" rel="noopener">${icon('play')} ${esc(pg.videoLabel || 'Видео')}</a></p>` : ''}
+    ${pg.signature ? `<p class="muted">${esc(pg.signature)}</p>` : ''}
   </div>`;
+}
+export function renderPayment(main: HTMLElement) {
+  const pg = PAGES.payment;
+  main.innerHTML = `<div class="wrap page narrow"><h1>${esc(pg.title)}</h1>${pg.html}</div>`;
 }

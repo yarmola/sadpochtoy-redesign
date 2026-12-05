@@ -1,4 +1,4 @@
-import { BY_SKU, PRODUCTS, HOME, COLLECTIONS, GROUPS, SHOP } from '../data';
+import { BY_SKU, PRODUCTS, COLLECTIONS, GROUPS, SHOP } from '../data';
 import { addToCart, card, img, badges } from '../components';
 import { cart } from '../cart';
 import { icon } from '../icons';
@@ -7,10 +7,7 @@ import { esc, rub, stockLabel } from '../util';
 
 function related(p: Product): Product[] {
   const out = new Map<string, Product>();
-  for (const [a, b] of HOME.related) {
-    if (a === p.sku && BY_SKU.has(b)) out.set(b, BY_SKU.get(b)!);
-    if (b === p.sku && BY_SKU.has(a)) out.set(a, BY_SKU.get(a)!);
-  }
+  for (const s of p.related) if (BY_SKU.has(s)) out.set(s, BY_SKU.get(s)!);
   const score = (x: Product) => (x.genus && x.genus === p.genus ? 5 : 0) + (x.groupSlug === p.groupSlug ? 2 : 0) + x.tags.filter((t) => p.tags.includes(t)).length + (x.inStock ? 1 : 0);
   PRODUCTS.filter((x) => x.sku !== p.sku && !out.has(x.sku)).sort((a, b) => score(b) - score(a)).slice(0, 6 - out.size).forEach((x) => out.set(x.sku, x));
   return [...out.values()].slice(0, 6);
@@ -57,7 +54,7 @@ export function renderProduct(main: HTMLElement, sku: string) {
         </div>
         <ul class="perks">
           <li>${icon('truck')} Отправляем СДЭКом и почтой, весной и осенью, от ${rub(SHOP.minOrderPost)}</li>
-          <li>${icon('pin')} Можно забрать в Петербурге, ул. Боровая</li>
+          <li>${icon('pin')} Можно забрать в ${esc(SHOP.pickupShort.replace(/^Петербург/, 'Петербурге'))}</li>
           <li>${icon('sprout')} Растёт в контейнере, корни при посадке целы</li>
         </ul>
         <section class="desc" aria-label="Описание">${descHtml(p.description)}

@@ -1,0 +1,132 @@
+{
+  "categories": [
+    {
+      "slug": "berries",
+      "title": "Ягодные и плодовые",
+      "icon": "berry",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "perennials",
+      "title": "Многолетники",
+      "icon": "flower",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "shrubs",
+      "title": "Древесные до 3–4 м",
+      "icon": "shrub",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "trees",
+      "title": "Древесные выше 3–4 м",
+      "icon": "tree",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "climbers",
+      "title": "Вьющиеся",
+      "icon": "vine",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "water",
+      "title": "Для водоёма",
+      "icon": "water",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "tubs",
+      "title": "Кадочные и комнатные",
+      "icon": "pot",
+      "type": "group",
+      "parent": null
+    },
+    {
+      "slug": "recommended",
+      "title": "Мы рекомендуем",
+      "icon": "star",
+      "type": "collection",
+      "parent": null
+    },
+    {
+      "slug": "new",
+      "title": "Новинки",
+      "icon": "sparkle",
+      "type": "collection",
+      "parent": null
+    },
+    {
+      "slug": "rare",
+      "title": "Редкие у садоводов",
+      "icon": "gem",
+      "type": "collection",
+      "parent": null
+    },
+    {
+      "slug": "sets",
+      "title": "Наборы со скидкой",
+      "icon": "box",
+      "type": "collection",
+      "parent": null
+    },
+    {
+      "slug": "big",
+      "title": "Большие контейнеры",
+      "icon": "bigpot",
+      "type": "collection",
+      "parent": null
+    },
+    {
+      "slug": "sale",
+      "title": "Распродажа",
+      "icon": "tag",
+      "type": "collection",
+      "parent": null
+    }
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое",
+    "Съедобные плоды",
+    "Красиво цветёт",
+    "Вечнозелёное",
+    "Для тени",
+    "Любит влагу",
+    "Для изгороди",
+    "Осенняя окраска"
+  ],
+  "kinds": {
+    "news": {
+      "title": "Новости",
+      "icon": "bell"
+    },
+    "offer": {
+      "title": "Акция",
+      "icon": "tag"
+    },
+    "tip": {
+      "title": "Совет",
+      "icon": "sprout"
+    },
+    "event": {
+      "title": "Событие",
+      "icon": "calendar"
+    },
+    "story": {
+      "title": "История",
+      "icon": "book"
+    },
+    "plan": {
+      "title": "План",
+      "icon": "clipboard"
+    }
+  }
+}

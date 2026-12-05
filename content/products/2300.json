@@ -1,0 +1,48 @@
+{
+  "sku": "2300",
+  "slug": "iris-pyostroslistnyj-zhelto-zelenyj",
+  "name": "Ирис болотный",
+  "latin": "Iris pseudacorus",
+  "group": "water",
+  "category": null,
+  "genus": "Ирисы",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Осенняя окраска",
+    "Любит влагу"
+  ],
+  "description": "Ирис болотный, Iris pseudacorus\nОсновная, зеленолистная форма ириса болотная.\n- Разрастается за счет образования боковых корневых отростков, дающих начало новым розеткам листьев.\n- Размножают как семенами, так и отделяя боковые розетки с уже отросшими корнями. Семена сеют осенью или весной после зимней стратификации.\n- При посадке деленок обрезают листья, оставляя 10-15 см.",
+  "variants": [
+    {
+      "id": "2394",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "4078",
+      "label": "2,4 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.4,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2300-0.jpg",
+    "img/p/2300-1.jpg",
+    "img/p/2300-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/iris-pyostroslistnyj-zhelto-zelenyj/",
+  "published": true,
+  "sort": 410
+}

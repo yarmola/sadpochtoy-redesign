@@ -6,8 +6,8 @@ import { esc, placeholder, rub, stockLabel, plural } from './util';
 
 export const BADGE_ORDER = ['new', 'recommended', 'rare', 'sale', 'sets'];
 
-export function img(p: Product, i = 0, cls = '', sizes = '') {
-  const src = p.images[i];
+export function img(p: Product, i = 0, cls = '', sizes = '', thumb = false) {
+  const src = (thumb && p.thumbs?.[i]) || p.images[i];
   return src ? `<img class="${cls}" src="${src}" alt="${esc(p.name)}" loading="lazy" decoding="async" ${sizes}>` : placeholder(p.name);
 }
 
@@ -31,7 +31,7 @@ export function card(p: Product, view: 'grid' | 'list' | 'mini' = 'grid', nameHt
   const add = `<button class="btn-icon add" data-add="${p.sku}" aria-label="В корзину: ${esc(p.name)}" ${p.inStock ? '' : 'disabled'}>${icon('cartPlus')}</button>`;
   if (view === 'list') {
     return `<article class="card v-list">
-      <a class="card-img" href="#/p/${p.sku}" tabindex="-1">${img(p)}${badges(p, 3)}</a>
+      <a class="card-img" href="#/p/${p.sku}" tabindex="-1">${img(p, 0, '', '', true)}${badges(p, 3)}</a>
       <div class="card-main">
         <a class="card-title" href="#/p/${p.sku}">${name}</a>
         ${p.latin ? `<div class="latin">${esc(p.latin)}</div>` : ''}
@@ -43,7 +43,7 @@ export function card(p: Product, view: 'grid' | 'list' | 'mini' = 'grid', nameHt
     </article>`;
   }
   return `<article class="card v-${view}">
-    <a class="card-img" href="#/p/${p.sku}" tabindex="-1">${img(p)}${view === 'grid' ? badges(p) : ''}</a>
+    <a class="card-img" href="#/p/${p.sku}" tabindex="-1">${img(p, 0, '', '', true)}${view === 'grid' ? badges(p) : ''}</a>
     <div class="card-body">
       <a class="card-title" href="#/p/${p.sku}">${name}</a>
       ${view === 'grid' && p.latin ? `<div class="latin">${esc(p.latin)}</div>` : ''}

@@ -1,0 +1,45 @@
+{
+  "sku": "2319",
+  "slug": "dioskoreja-japonskaja-dioscorea-japonica",
+  "name": "Диоскорея ниппонская",
+  "latin": "Dioscorea nipponica",
+  "group": "perennials",
+  "category": null,
+  "genus": "Диоскорея",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Диоскорея ниппонская, Dioscorea nipponica\nКоллекционная дальневосточная декоративная лиана.\n- Эндемик Дальнего Востока.\n- Размножается отрезками корневища.\n- Длина побегов у взрослого растения достигает нескольких метров.\n- Двудомное растение.",
+  "variants": [
+    {
+      "id": "2407",
+      "label": "1,5 литра",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "4297",
+      "label": "2 литра",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 9,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2319-0.jpg",
+    "img/p/2319-1.jpg",
+    "img/p/2319-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/dioskoreja-japonskaja-dioscorea-japonica/",
+  "published": true,
+  "sort": 330
+}

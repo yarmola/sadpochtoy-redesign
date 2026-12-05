@@ -1,0 +1,57 @@
+{
+  "sku": "2572",
+  "slug": "vishnja-maksimovicha-20-25sm",
+  "name": "Вишня Максимовича",
+  "latin": "Cerasus maximowiczii",
+  "group": "trees",
+  "category": null,
+  "genus": "Вишня декоративная",
+  "collections": [
+    "big",
+    "new"
+  ],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Вишня Максимовича, Cerasus maximowiczii\n- В природе - дерево с округлой кроной.\n- Плоды круглые, 0,5 см, сначала красные, а потом черные. Несъедобны.\n- Переносит затенение.\n- Фото Веры Волкотруб с сайта www.plantarium.ru",
+  "variants": [
+    {
+      "id": "9454",
+      "label": "0,8 литра, 10 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "2517",
+      "label": "1,5 литра, 20-25 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 1.5,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "5941",
+      "label": "3 литра, 30 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2572-0.jpg",
+    "img/p/2572-1.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/vishnja-maksimovicha-20-25sm/",
+  "published": true,
+  "sort": 40
+}

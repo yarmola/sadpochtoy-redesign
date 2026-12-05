@@ -1,11 +1,10 @@
-import { PRODUCTS, GROUPS, COLLECTIONS } from '../data';
+import { PRODUCTS, GROUPS, COLLECTIONS, TAGS } from '../data';
 import { card } from '../components';
 import { icon } from '../icons';
 import { find, highlight } from '../search/engine';
 import type { Product } from '../types';
 import { esc, plural, rub } from '../util';
 
-const TAGS = ['Хвойное', 'Зимостойкое', 'Съедобные плоды', 'Красиво цветёт', 'Вечнозелёное', 'Для тени', 'Любит влагу', 'Для изгороди', 'Осенняя окраска'];
 const VOLUMES: Record<string, [string, (v: number) => boolean]> = {
   s: ['до 1 л', (v) => v <= 1], m: ['1–3 л', (v) => v > 1 && v <= 3], l: ['больше 3 л', (v) => v > 3],
 };

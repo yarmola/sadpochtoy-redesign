@@ -1,0 +1,58 @@
+{
+  "sku": "3846",
+  "slug": "3846",
+  "name": "Виноград девичий пятилисточковый",
+  "latin": "Parthenocissus quinquefolia",
+  "group": "climbers",
+  "category": null,
+  "genus": "Виноград девичий",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды",
+    "Красиво цветёт",
+    "Осенняя окраска"
+  ],
+  "description": "Виноград девичий пятилисточковый, Parthenocissus quinquefolia.\nБыстрорастущая, весьма зимостойкая лиана с ежегодным приростом 2-3 метра.\n- Резная листва винограда красива как летом, так и осенью, когда растение постепенно окрашивается в огненно-красные тона.\n- Цветет в июле – августе. Цветки белые и малозаметные.\n- Плоды округлые, до 0.6 см в диаметре, синевато-черные с восковым налетом.",
+  "variants": [
+    {
+      "id": "5267",
+      "label": "1,5 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "3310",
+      "label": "2,5-3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 7,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9053",
+      "label": "Ящик, несколько растений (6 л)",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3846-0.jpg",
+    "img/p/3846-1.jpg",
+    "img/p/3846-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3846/",
+  "published": true,
+  "sort": 320
+}

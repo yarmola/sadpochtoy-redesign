@@ -1,0 +1,45 @@
+{
+  "sku": "6262",
+  "slug": "ulmus-minor-jacqueline-hillier",
+  "name": "Вяз карликовый \"Жаклин Хиллер\"",
+  "latin": "Ulmus minor \"Jacqueline Hillier\"",
+  "group": "trees",
+  "category": null,
+  "genus": "Вяз",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Вяз малый \"Жаклин Хилье\", Ulmus minor \"Jacqueline Hillier\"\nИнтересное карликовое деревцо с миниатюрной листвой, гармонирующей с общим размером растения.\n- Видовая принадлежность этого сорта не очень ясна. Часто его называют \"вяз гибридный\". Возможно, это карликовая форма Ulmus pumila, вяза сибирского.\n- Впервые найден в 1966 году, в Англии, в частном саду.\n- В Петербурге, в Ботаническом саду БИН РАН этот вяз благополучно растет в открытом грунте уже много лет, его высота 1,7-2 м.",
+  "variants": [
+    {
+      "id": "8721",
+      "label": "0,8 литра, 15-20 см (черенкование 26 года)",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 13,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6309",
+      "label": "0,8 литра, 25-35 см",
+      "price": 2680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6262-0.jpg",
+    "img/p/6262-1.jpg",
+    "img/p/6262-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ulmus-minor-jacqueline-hillier/",
+  "published": true,
+  "sort": 60
+}

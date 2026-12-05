@@ -1,0 +1,55 @@
+{
+  "sku": "2949",
+  "slug": "pljush-komnatnyj-sort-neobychnogo-vida-s-listjami-raspolozhennymi-na-steble-bez-promezhutkov",
+  "name": "Плющ \"Конгломерата Эректа\"",
+  "latin": "Hedera helix \"Conglomerata Erecta\"",
+  "group": "climbers",
+  "category": null,
+  "genus": "Плющ",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Плющ \"Конгломерата эректа\", Hedera helix \"Conglomerata Erecta\"\nКомпактный плющ с формой, необычной для плюща.\n- В Западной Европе используется как садовое растение.\n- В более холодном климате - кадочное или комнатное растение.",
+  "variants": [
+    {
+      "id": "8833",
+      "label": "0,8 литра, 15-25 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 8,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "4544",
+      "label": "0,8 литра, 30-40 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 11,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "9192",
+      "label": "0,8 литра, 50-60 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2949-0.jpg",
+    "img/p/2949-1.jpg",
+    "img/p/2949-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pljush-komnatnyj-sort-neobychnogo-vida-s-listjami-raspolozhennymi-na-steble-bez-promezhutkov/",
+  "published": true,
+  "sort": 180
+}

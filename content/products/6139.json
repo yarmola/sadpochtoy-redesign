@@ -1,0 +1,43 @@
+{
+  "sku": "6139",
+  "slug": "kashtan-zubchatyy-plodovyy",
+  "name": "Каштан зубчатый",
+  "latin": "Castanea dentata",
+  "group": "berries",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Каштан зубчатый или американский, Castanea dentata\nДерево со съедобными плодами.",
+  "variants": [
+    {
+      "id": "5886",
+      "label": "1 литр",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7950",
+      "label": "10 литров, 75 см, только Петербург",
+      "price": 2990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 75,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kashtan-zubchatyy-plodovyy/",
+  "published": true,
+  "sort": 450
+}

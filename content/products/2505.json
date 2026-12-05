@@ -1,0 +1,68 @@
+{
+  "sku": "2505",
+  "slug": "barhat-japonskij-phellodendron-japonicum-08-l-10-15-sm",
+  "name": "Бархат японский",
+  "latin": "Phellodendron japonicum",
+  "group": "trees",
+  "category": null,
+  "genus": "Бархат",
+  "collections": [
+    "big",
+    "rare",
+    "sale",
+    "sets"
+  ],
+  "tags": [],
+  "description": "Бархат японский, Phellodendron japonicum.\nСтройное дерево с резной листвой и пробковой корой.\n- Листья перистые, представляющие собой 5-7 отдельных удлиненных листочков на общем черешке.\n- Как и все бархаты, двудомное растение.",
+  "variants": [
+    {
+      "id": "9067",
+      "label": "3 литра, 25-35 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8944",
+      "label": "3 литра, 45-50 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "9069",
+      "label": "5 литров 30 см",
+      "price": 1560,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 5,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "9396",
+      "label": "10 литров, 85 см только Петербург",
+      "price": 3190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 85,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2505-0.jpg",
+    "img/p/2505-1.jpg",
+    "img/p/2505-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/barhat-japonskij-phellodendron-japonicum-08-l-10-15-sm/",
+  "published": true,
+  "sort": 30
+}

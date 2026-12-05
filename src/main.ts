@@ -12,7 +12,7 @@ import { renderHome } from './views/home';
 import { renderCatalog } from './views/catalog';
 import { renderProduct } from './views/product';
 import { renderCart } from './views/cart';
-import { renderHow, renderAbout } from './views/pages';
+import { renderHow, renderAbout, renderPayment } from './views/pages';
 import { icon } from './icons';
 
 buildIndex(PRODUCTS);
@@ -61,10 +61,10 @@ document.getElementById('foot')!.innerHTML = `
   <div class="wrap foot">
     <div class="f-brand"><a class="logo" href="#/" aria-label="Сад почтой, на главную"><img class="logo-mark" src="img/mark.svg" alt="" width="30" height="37"><span class="wm"><span class="wm-sad">Сад</span> <span class="wm-pochtoy">почтой</span></span></a><p>Саженцы в контейнерах, выращены в Ленинградской области. Работаем с 1995 года.</p></div>
     <ul class="f-contacts">
-      <li>${icon('phone')}<span><a href="tel:${SHOP.phoneOrdersHref}">${SHOP.phoneOrders}</a><small>по заказам, Telegram</small></span></li>
-      <li>${icon('sprout')}<span><a href="tel:${SHOP.phoneAdviceHref}">${SHOP.phoneAdvice}</a><small>посоветуем по растениям</small></span></li>
-      <li>${icon('mail')}<span><a href="mailto:${SHOP.email}">${SHOP.email}</a><small>лучше писать; звонить — вечером, днём мы в питомнике</small></span></li>
-      <li>${icon('pin')}<span>${SHOP.pickup}<small>самовывоз в Петербурге</small></span></li>
+      <li>${icon('phone')}<span><a href="tel:${SHOP.phoneOrdersHref}">${SHOP.phoneOrders}</a><small>${SHOP.phoneOrdersNote}</small></span></li>
+      <li>${icon('sprout')}<span><a href="tel:${SHOP.phoneAdviceHref}">${SHOP.phoneAdvice}</a><small>${SHOP.phoneAdviceNote}</small></span></li>
+      <li>${icon('mail')}<span><a href="mailto:${SHOP.email}">${SHOP.email}</a><small>${SHOP.emailNote}</small></span></li>
+      <li>${icon('pin')}<span>${SHOP.pickup}<small>${SHOP.pickupNote}</small></span></li>
     </ul>
     <nav class="f-nav" aria-label="Ещё"><a href="#/how">Как заказать</a><a href="#/about">О питомнике</a><a href="${SHOP.rutube}" target="_blank" rel="noopener">Наши видео</a></nav>
   </div>
@@ -84,6 +84,7 @@ function route() {
   else if (parts[0] === 'cart') { renderCart(main); title = 'Корзина — Сад почтой (макет)'; }
   else if (parts[0] === 'how') renderHow(main);
   else if (parts[0] === 'about') renderAbout(main);
+  else if (parts[0] === 'payment') renderPayment(main);
   else renderHome(main);
   document.title = title;
   if (!sessionStorage.getItem('keepScroll')) window.scrollTo(0, 0);

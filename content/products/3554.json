@@ -1,0 +1,46 @@
+{
+  "sku": "3554",
+  "slug": "3554",
+  "name": "Ива лохолистная или лоховидная",
+  "latin": "Salix elaeagnos",
+  "group": "trees",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "rare",
+    "recommended"
+  ],
+  "tags": [],
+  "description": "Ива лохолистная или лоховидная, Salix elaeagnos\nБыстрорастущая ива, замечательная своей серебристой, опушенной листвой и возможностью выращивать в любой форме - от шара до дерева.\n- Для формирования в штамбовой форме сначала выращивается в один ствол до нужной высоты, а потом несколько выше обрезается для начала ветвления.",
+  "variants": [
+    {
+      "id": "8286",
+      "label": "2 литра, 15-25 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 6,
+      "volume": 2,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "4560",
+      "label": "2 литра, 50 см",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3554-0.jpg",
+    "img/p/3554-1.jpg",
+    "img/p/3554-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3554/",
+  "published": true,
+  "sort": 110
+}

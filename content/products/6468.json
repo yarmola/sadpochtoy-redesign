@@ -1,0 +1,67 @@
+{
+  "sku": "6468",
+  "slug": "probkovyy-vyaz",
+  "name": "Вяз пробковый",
+  "latin": "Ulmus minor var. suberosa",
+  "group": "trees",
+  "category": null,
+  "genus": "Вяз",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Вяз пробковый, Ulmus minor var. suberosa\nОтличное декоративное растение с симпатичными пробковыми наростами на коре ветвей.\n- На территории России встречается в северных районах Кавказа.\n- Цветет до распускания листьев.\n- Семена в округлых крылатках, созревают к середине лета.\n- Наиболее засухоустойчивый вид вяза.",
+  "variants": [
+    {
+      "id": "8531",
+      "label": "0,8 литра, 15-25 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8996",
+      "label": "1,9 литра",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8296",
+      "label": "Акция! 6 литров, 70 см, только Петербург: скидка 50 % при оплате растения",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 6,
+      "height": 70,
+      "spbOnly": true
+    },
+    {
+      "id": "8536",
+      "label": "Акция! 10 литров, 60 см, 4 РАСТЕНИЯ В КОНТЕЙНЕРЕ, только Петербург: скидка 50 % скидка при оплате растения",
+      "price": 2460,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 60,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6468-0.jpg",
+    "img/p/6468-1.jpg",
+    "img/p/6468-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/probkovyy-vyaz/",
+  "published": true,
+  "sort": 80
+}

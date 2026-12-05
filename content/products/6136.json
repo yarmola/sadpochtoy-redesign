@@ -1,0 +1,46 @@
+{
+  "sku": "6136",
+  "slug": "golubika-blyu-gol",
+  "name": "Голубика садовая \"Блюголд\"",
+  "latin": "Vaccinium corymbosum \"Bluegold\"",
+  "group": "berries",
+  "category": null,
+  "genus": "Голубика садовая",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Голубика садовая \"Блюголд\", Vaccinium corymbosum \"Bluegold\"\nРанний, высокозимостойкий сорт.\n- Созревает раньше других сортов, представленных в нашем каталоге. Период потребления ягод - с середины лета.\n- Сажается в кислую почву и на солнечное место.\n- Фото с сайта berrys.guru",
+  "variants": [
+    {
+      "id": "5879",
+      "label": "1,5 литра, 15-25 см",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "5943",
+      "label": "2 литра",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6136-0.jpg"
+  ],
+  "related": [
+    "6279"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/golubika-blyu-gol/",
+  "published": true,
+  "sort": 500
+}

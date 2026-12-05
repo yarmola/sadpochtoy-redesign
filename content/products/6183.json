@@ -1,0 +1,47 @@
+{
+  "sku": "6183",
+  "slug": "barbaris-tunberga-atropurpurea-berberis-thunbergi-atropurpurea",
+  "name": "Барбарис Тунберга \"Atropurpurea\"",
+  "latin": "Berberis thunbergii \"Atropurpurea\"",
+  "group": "shrubs",
+  "category": null,
+  "genus": "Барбарисы",
+  "collections": [],
+  "tags": [
+    "Съедобные плоды",
+    "Для изгороди",
+    "Красиво цветёт"
+  ],
+  "description": "Барбарис Тунберга \"Atropurpurea\", Berberis thunbergi \"Atropurpurea\"\nУстойчивый невысокий колючий кустарник с пурпурной листвой.\n- Цветение - начало лета. Цветки многочисленные, желто-красные.\n- Плоды ярко красные, долго держатся на ветках, что является дополнительным декоративным качеством.\n- Цветение и плодоношение начинается с 5-6 лет.\n- При выращивании не требует специальных забот. Зимостоек и неприхотлив.\n- Хорошо переносить стрижку и обрезку.",
+  "variants": [
+    {
+      "id": "5982",
+      "label": "2 литра, 30-35 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 2,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8849",
+      "label": "3 литра, 50 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6183-0.jpg",
+    "img/p/6183-1.jpg",
+    "img/p/6183-2.jpg"
+  ],
+  "related": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/barbaris-tunberga-atropurpurea-berberis-thunbergi-atropurpurea/",
+  "published": true,
+  "sort": 250
+}

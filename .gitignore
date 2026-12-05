@@ -2,6 +2,7 @@ node_modules/
 preview-site/
 preview-file/
 research/
+src/generated/
 *.zip
 .env
 .env.*
