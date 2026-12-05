@@ -94,3 +94,6 @@ function route() {
 document.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('.fopt, .seg')) sessionStorage.setItem('keepScroll', '1'); });
 window.addEventListener('hashchange', route);
 route();
+
+// Только в `npm run dev`: админка записала content/ — перечитать данные сайта. В сборку не попадает.
+if (import.meta.hot) import.meta.hot.on('sadpochtoy:content', () => location.reload());

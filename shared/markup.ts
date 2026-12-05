@@ -53,3 +53,11 @@ export function renderMarkdown(md: string, ctx: LinkCtx): string {
   flush();
   return out.join('');
 }
+
+/** Описание товара — как на карточке сайта: сначала абзацы, затем список из строк с «-»; внутри строк — inline-разметка. */
+export function renderDescription(d: string, ctx: LinkCtx): string {
+  const lines = d.split('\n').map((s) => s.trim()).filter(Boolean);
+  const para = lines.filter((l) => !l.startsWith('-'));
+  const bullets = lines.filter((l) => l.startsWith('-'));
+  return `${para.map((l) => `<p>${inline(l, ctx)}</p>`).join('')}${bullets.length ? `<ul>${bullets.map((l) => `<li>${inline(l.replace(/^-\s*/, ''), ctx)}</li>`).join('')}</ul>` : ''}`;
+}

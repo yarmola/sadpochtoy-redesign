@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { loadContent, latestSnapshot } from './lib/content-io.ts';
 import { generateSlides, isoDate } from '../shared/slides.ts';
-import { renderMarkdown, type LinkCtx } from '../shared/markup.ts';
+import { renderMarkdown, renderDescription, type LinkCtx } from '../shared/markup.ts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const c = loadContent(root);
@@ -25,7 +25,7 @@ const products = visible.map((p) => {
   return {
     sku: p.sku, slug: p.slug, name: p.name, latin: p.latin, fullName: p.latin ? `${p.name}, ${p.latin}` : p.name,
     group: groupTitle.get(p.group) ?? p.group, groupSlug: p.group, genus: p.genus, collections: p.collections.filter((x) => cats.has(x)), tags: p.tags,
-    description: p.description,
+    description: p.description, descriptionHtml: renderDescription(p.description, ctx(`товар ${p.sku}`)),
     variants: p.variants.map((v) => ({ ...v, stockText: stockText(v.stock) })),
     images: p.images, thumbs: p.thumbs ?? [], related: (p.related ?? []).filter((s) => skus.has(s)),
     sourceUrl: p.sourceUrl ?? '', priceFrom: prices.length ? Math.min(...prices) : 0, inStock: p.variants.some((v) => v.stock > 0),

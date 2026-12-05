@@ -13,12 +13,6 @@ function related(p: Product): Product[] {
   return [...out.values()].slice(0, 6);
 }
 
-function descHtml(d: string) {
-  const lines = d.split('\n').map((s) => s.trim()).filter(Boolean);
-  const para = lines.filter((l) => !l.startsWith('-')); const bullets = lines.filter((l) => l.startsWith('-'));
-  return `${para.map((l) => `<p>${esc(l)}</p>`).join('')}${bullets.length ? `<ul>${bullets.map((l) => `<li>${esc(l.replace(/^-\s*/, ''))}</li>`).join('')}</ul>` : ''}`;
-}
-
 export function renderProduct(main: HTMLElement, sku: string) {
   const p = BY_SKU.get(sku);
   if (!p) { main.innerHTML = `<div class="wrap empty"><p>Такого растения в макете нет.</p><a class="btn ghost" href="#/catalog">В каталог</a></div>`; return; }
@@ -57,7 +51,7 @@ export function renderProduct(main: HTMLElement, sku: string) {
           <li>${icon('pin')} Можно забрать в ${esc(SHOP.pickupShort.replace(/^Петербург/, 'Петербурге'))}</li>
           <li>${icon('sprout')} Растёт в контейнере, корни при посадке целы</li>
         </ul>
-        <section class="desc" aria-label="Описание">${descHtml(p.description)}
+        <section class="desc" aria-label="Описание">${p.descriptionHtml}
       <p class="src"><a href="${p.sourceUrl}" target="_blank" rel="noopener">Эта страница на действующем сайте ↗</a></p>
     </section>
       </div>
