@@ -1,3 +1,16 @@
 {
-  "announcements": []
+  "announcements": [
+    {
+      "id": "ann-mx9supsl2ic8",
+      "kind": "news",
+      "title": "Проверка админки (тест, будет отменён)",
+      "text": "Тестовое скрытое объявление.",
+      "image": "img/slides/mx9supuu.jpg",
+      "priority": "high",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "pin": false,
+      "hidden": true
+    }
+  ]
 }
