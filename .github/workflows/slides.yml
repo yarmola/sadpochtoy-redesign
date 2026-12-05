@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: 'Дата YYYY-MM-DD (по умолчанию сегодня по Москве)'
+        description: 'Дата YYYY-MM-DD (по умолчанию сегодня по Москве; будущая — только предпросмотр)'
         required: false
 
 permissions:
