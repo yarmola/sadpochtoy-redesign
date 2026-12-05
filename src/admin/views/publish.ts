@@ -20,7 +20,7 @@ let lastCommit: Last | null = (() => { try { return JSON.parse(sessionStorage.ge
 function orphans(app: App): string[] {
   const refs = new Set<string>();
   const add = (s?: string) => { if (s && !s.startsWith('sku:')) refs.add('public/' + s.replace(/^public\//, '')); };
-  for (const p of app.ws.products()) { p.images.forEach(add); p.thumbs?.forEach(add); }
+  for (const p of app.ws.pendingProducts()) { p.images.forEach(add); p.thumbs?.forEach(add); }
   for (const a of app.ws.manual()) add(a.image);
   for (const o of Object.values(app.ws.overrides())) add(o.image);
   for (const s of app.ws.stories()) add(s.image);
@@ -37,11 +37,12 @@ function checks(app: App): { errors: string[]; warnings: string[] } {
   for (const [path, v] of app.ws.pending) {
     if (v.text != null && path.endsWith('.json')) { try { JSON.parse(v.text); } catch { errors.push(`${path}: испорченный JSON`); } }
   }
+  // «Берут вместе» есть только в полном документе — проверяем те товары, что правились в этом черновике.
+  for (const p of app.ws.pendingProducts()) for (const r of p.related ?? []) if (!skus.has(r)) warnings.push(`Товар ${p.sku}: в «берут вместе» удалённый артикул ${r}`);
   for (const p of products) {
     if (!cats.some((c) => c.slug === p.group && c.type === 'group')) errors.push(`Товар ${p.sku}: нет раздела «${p.group}»`);
     for (const c of p.collections) if (!slugs.has(c)) warnings.push(`Товар ${p.sku}: подборки «${c}» нет — на сайте не покажется`);
-    for (const r of p.related ?? []) if (!skus.has(r)) warnings.push(`Товар ${p.sku}: в «берут вместе» удалённый артикул ${r}`);
-    if (!p.images.length && p.published !== false) warnings.push(`Товар ${p.sku} «${p.name}» без фото`);
+    if (!p.images.length && p.published !== false && app.ws.pending.has(`content/products/${p.sku}.json`)) warnings.push(`Товар ${p.sku} «${p.name}» без фото`);
   }
   const texts = [...app.ws.manual().map((a) => [a.title, a.text] as const), ...Object.entries(app.ws.overrides()).filter(([, o]) => o.text).map(([id, o]) => [id, o.text!] as const)];
   for (const [t, text] of texts) for (const m of text.matchAll(/\[\[(sku|cat):([\w-]+)\|/g)) {

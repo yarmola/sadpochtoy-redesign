@@ -250,6 +250,10 @@ a.plink:hover, a.plink[aria-expanded=true], a.clink:hover { text-decoration-colo
 .facet { border: 0; margin: 16px 0 0; padding: 0; }
 .facet:first-of-type { margin-top: 12px; }
 .facet legend { font-size: 13px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; padding: 0 0 4px 2px; }
+.facet.sub .fopts { max-height: 276px; overflow: auto; scrollbar-width: thin; scrollbar-color: #e0d8c8 transparent; margin-right: -4px; padding-right: 4px; }
+.facet.sub .fopt { min-height: 36px; font-size: 14.5px; }
+.more-wrap { display: flex; justify-content: center; padding: 22px 0 8px; }
+.prod-wait { padding: 60px 0; text-align: center; }
 .fopt { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 2px; border-radius: 10px; text-decoration: none; color: var(--ink); font-size: 15px; line-height: 1.25; }
 .fopt:hover { background: var(--green-ss); color: var(--ink); }
 .fopt .ico { width: 20px; height: 20px; color: var(--green); flex: none; }

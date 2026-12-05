@@ -9,3 +9,4 @@ src/generated/
 .DS_Store
 *.log
 __pycache__/
+public/data/

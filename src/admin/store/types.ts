@@ -32,13 +32,17 @@ export interface DeployRun {
   url: string;
 }
 
+export interface ListOpts { text?: boolean; depth?: number }
+
 export interface ContentStore {
   readonly kind: 'github' | 'local';
   readonly label: string;               // для шапки: «GitHub · yarmola/sadpochtoy-redesign»
   readonly liveUrl: string;             // публичный сайт
-  /** Все файлы папки (рекурсивно) с текстом. head — версия, от которой считаем изменения. */
-  list(dir: string): Promise<{ head: string; files: StoredFile[] }>;
+  /** Файлы папки (по умолчанию рекурсивно, с текстом). text: false — только пути и sha (быстро); depth: 1 — без вложенных папок. head — версия, от которой считаем изменения. */
+  list(dir: string, opts?: ListOpts): Promise<{ head: string; files: StoredFile[] }>;
   get(path: string): Promise<StoredFile | null>;
+  /** Несколько файлов с текстом за один-два запроса (пачками). Отсутствующих в ответе нет. */
+  getMany(paths: string[]): Promise<StoredFile[]>;
   /** Атомарно применить пачку изменений одним коммитом. base — ожидаемые sha (null = файла не было). */
   commit(changes: Change[], message: string, base: Record<string, string | null>): Promise<CommitResult>;
   /** Одиночные операции — обёртки над commit. */

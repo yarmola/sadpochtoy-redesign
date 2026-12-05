@@ -83,9 +83,14 @@ with sync_playwright() as pw:
     assert Image.open(imgs[0]).getpixel((5, 5))[0] > 150, 'порядок фото'
     assert Image.open(ROOT / 'public' / doc['thumbs'][0]).size[0] == 480
     assert json.loads((ROOT / f'content/products/{sku0}.json').read_text())['variants'][0]['price'] == 4321
-    gen = json.loads((ROOT / 'src/generated/products.json').read_text())
-    assert any(p['sku'] == sku for p in gen)
-    ok(f'опубликовано: {f.name}, фото 1600 px + превью 480 px, данные сайта пересобраны')
+    gen = json.loads((ROOT / 'public/data/catalog.json').read_text())
+    assert any(p['sku'] == sku for p in gen) and len(gen) > 700
+    det = json.loads((ROOT / f'public/data/p/{sku}.json').read_text())
+    assert len(det['images']) == 2
+    idx = {r['sku']: r for r in json.loads((ROOT / 'content/index/products.json').read_text())['rows']}
+    assert sku in idx and idx[sku]['photos'] == 2 and len(idx[sku]['images']) == 1 and idx[sku]['variants'][0]['price'] == 1250
+    assert idx[sku0]['variants'][0]['price'] == 4321
+    ok(f'опубликовано: {f.name}, фото 1600 px + превью 480 px, индекс товаров и данные сайта пересобраны')
 
     print('правка товара')
     page.goto(f'{BASE}/admin/#/products/{sku}')
@@ -121,6 +126,7 @@ with sync_playwright() as pw:
     expect(page.locator(f'.pt-row[data-sku="{sku}"]')).to_have_count(0)
     publish(page)
     assert not f.exists()
+    assert sku not in {r['sku'] for r in json.loads((ROOT / 'content/index/products.json').read_text())['rows']}
     ok('товар удалён и удаление опубликовано')
 
     print('объявление')

@@ -1,26 +1,35 @@
-import { BY_SKU, PRODUCTS, COLLECTIONS, GROUPS, SHOP } from '../data';
+import { BY_SKU, PRODUCTS, COLLECTIONS, GROUPS, SUBS, SHOP, loadDetail } from '../data';
 import { addToCart, card, img, badges } from '../components';
 import { cart } from '../cart';
 import { icon } from '../icons';
 import type { Product } from '../types';
 import { esc, rub, stockLabel } from '../util';
 
-function related(p: Product): Product[] {
+function related(p: Product, rel: string[]): Product[] {
   const out = new Map<string, Product>();
-  for (const s of p.related) if (BY_SKU.has(s)) out.set(s, BY_SKU.get(s)!);
+  for (const s of rel) if (BY_SKU.has(s)) out.set(s, BY_SKU.get(s)!);
   const score = (x: Product) => (x.genus && x.genus === p.genus ? 5 : 0) + (x.groupSlug === p.groupSlug ? 2 : 0) + x.tags.filter((t) => p.tags.includes(t)).length + (x.inStock ? 1 : 0);
   PRODUCTS.filter((x) => x.sku !== p.sku && !out.has(x.sku)).sort((a, b) => score(b) - score(a)).slice(0, 6 - out.size).forEach((x) => out.set(x.sku, x));
   return [...out.values()].slice(0, 6);
 }
 
-export function renderProduct(main: HTMLElement, sku: string) {
-  const p = BY_SKU.get(sku);
-  if (!p) { main.innerHTML = `<div class="wrap empty"><p>Такого растения в макете нет.</p><a class="btn ghost" href="#/catalog">В каталог</a></div>`; return; }
+let current = '';
+export async function renderProduct(main: HTMLElement, sku: string) {
+  const p0 = BY_SKU.get(sku);
+  if (!p0) { main.innerHTML = `<div class="wrap empty"><p>Такого растения в макете нет.</p><a class="btn ghost" href="#/catalog">В каталог</a></div>`; return; }
+  const token = current = sku + ':' + Date.now();
+  main.innerHTML = `<div class="wrap prod"><p class="muted prod-wait" role="status">Загружаю описание…</p></div>`;
+  // Каталог уже в памяти (имя, цена, размеры); описание, все фото и «берут вместе» — отдельный небольшой файл товара.
+  const d = await loadDetail(sku).catch(() => null);
+  if (token !== current) return;
+  const p: Product = { ...p0, images: d?.images?.length ? d.images : p0.images };
+  const descriptionHtml = d?.descriptionHtml ?? '<p class="muted">Описание не загрузилось. Обновите страницу.</p>';
+  const sourceUrl = d?.sourceUrl ?? '';
   const first = p.variants.find((v) => v.stock > 0) ?? p.variants[0];
   const g = GROUPS[p.groupSlug];
   main.innerHTML = `
   <div class="wrap prod">
-    <nav class="crumbs" aria-label="Путь"><a href="#/">Главная</a> / <a href="#/catalog/${p.groupSlug}">${esc(g?.title ?? p.group)}</a>${p.genus ? ` / <a href="#/search?q=${encodeURIComponent(p.genus)}">${esc(p.genus)}</a>` : ''}</nav>
+    <nav class="crumbs" aria-label="Путь"><a href="#/">Главная</a> / <a href="#/catalog/${p.groupSlug}">${esc(g?.title ?? p.group)}</a>${p.sub && SUBS[p.sub] ? ` / <a href="#/catalog/${p.groupSlug}?sub=${p.sub}">${esc(SUBS[p.sub].title)}</a>` : p.genus ? ` / <a href="#/search?q=${encodeURIComponent(p.genus)}">${esc(p.genus)}</a>` : ''}</nav>
     <div class="prod-grid">
       <div class="gallery">
         <div class="g-main">${img(p, 0, '', 'fetchpriority="high"')}${badges(p, 3)}</div>
@@ -51,14 +60,14 @@ export function renderProduct(main: HTMLElement, sku: string) {
           <li>${icon('pin')} Можно забрать в ${esc(SHOP.pickupShort.replace(/^Петербург/, 'Петербурге'))}</li>
           <li>${icon('sprout')} Растёт в контейнере, корни при посадке целы</li>
         </ul>
-        <section class="desc" aria-label="Описание">${p.descriptionHtml}
-      <p class="src"><a href="${p.sourceUrl}" target="_blank" rel="noopener">Эта страница на действующем сайте ↗</a></p>
+        <section class="desc" aria-label="Описание">${descriptionHtml}
+      ${sourceUrl ? `<p class="src"><a href="${sourceUrl}" target="_blank" rel="noopener">Эта страница на действующем сайте ↗</a></p>` : ''}
     </section>
       </div>
     </div>
     <section class="shelf" aria-labelledby="h-rel">
       <div class="sec-h"><h2 id="h-rel">Обычно берут вместе</h2></div>
-      <div class="row-scroll">${related(p).map((x) => card(x, 'mini')).join('')}</div>
+      <div class="row-scroll">${related(p, d?.related ?? []).map((x) => card(x, 'mini')).join('')}</div>
     </section>
   </div>
   <dialog id="dlg" class="dlg" aria-labelledby="dlg-h">

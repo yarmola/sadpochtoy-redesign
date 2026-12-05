@@ -1,5 +1,5 @@
 // Локальное хранилище: middleware Vite dev-сервера (scripts/vite-admin-api.ts) пишет прямо в content/ и public/img/.
-import { BaseStore, ConflictError, type Change, type CommitResult, type ContentStore, type StoredFile } from './types';
+import { BaseStore, ConflictError, type ListOpts, type Change, type CommitResult, type ContentStore, type StoredFile } from './types';
 
 const API = '/__admin/api';
 async function call<T>(path: string, init: RequestInit = {}): Promise<T> {
@@ -18,7 +18,10 @@ export class LocalStore extends BaseStore implements ContentStore {
   readonly kind = 'local' as const;
   readonly label = 'Локально · файлы на диске';
   readonly liveUrl = '../';
-  list(dir: string) { return call<{ head: string; files: StoredFile[] }>(`/tree?dir=${encodeURIComponent(dir)}`); }
+  list(dir: string, o: ListOpts = {}) {
+    return call<{ head: string; files: StoredFile[] }>(`/tree?dir=${encodeURIComponent(dir)}${o.text === false ? '&text=0' : ''}${o.depth ? `&depth=${o.depth}` : ''}`);
+  }
+  async getMany(paths: string[]) { return (await Promise.all(paths.map((p) => this.get(p)))).filter((f) => f != null) as StoredFile[]; }
   async get(path: string) {
     try { const f = await call<{ sha: string; text: string }>(`/file?path=${encodeURIComponent(path)}`); return { path, ...f }; } catch { return null; }
   }

@@ -2,10 +2,16 @@
 // generateSlides — собирает слайды дня по правилам: заметки (content/stories), советы по сезону и события
 // (content/slides/calendar.json), «осталось по одному-два», новинки недели. Без внешних API: шаблоны и правила.
 // resolveSlides — то, что видит посетитель: снимок генератора + объявления + правки из админки.
-import type { Announcement, CalendarDoc, OverridesDoc, ProductDoc, Slide, StoryDoc } from './types.ts';
+import type { Announcement, CalendarDoc, OverridesDoc, Slide, StoryDoc } from './types.ts';
+
+/** Всё, что генератору нужно знать о товаре: подходит и полный документ, и лёгкая запись из индекса. */
+export interface ProductLite {
+  sku: string; name: string; group: string; collections: string[]; tags: string[]; images: string[];
+  published?: boolean; variants: { stock: number }[];
+}
 
 export interface GenCtx {
-  products: ProductDoc[];
+  products: ProductLite[];
   stories: StoryDoc[];
   calendar: CalendarDoc;
 }
@@ -32,13 +38,13 @@ function pick<T>(list: T[], n: number, seed: string, key: (x: T) => string): T[]
   return [...list].sort((a, b) => hash(seed + key(a)) - hash(seed + key(b))).slice(0, n);
 }
 
-const inStock = (p: ProductDoc) => p.published !== false && p.variants.some((v) => v.stock > 0);
-const stockSum = (p: ProductDoc) => p.variants.reduce((s, v) => s + Math.max(0, v.stock), 0);
-const shortName = (p: ProductDoc) => p.name.replace(/\s*\(.*?\)\s*/g, ' ').replace(/,.*$/, '').trim().replace(/^./, (c) => c.toLowerCase());
-const links = (ps: ProductDoc[]) => ps.map((p) => `[[sku:${p.sku}|${shortName(p)}]]`).join(', ').replace(/, ([^,]*)$/, ' и $1');
+const inStock = (p: ProductLite) => p.published !== false && p.variants.some((v) => v.stock > 0);
+const stockSum = (p: ProductLite) => p.variants.reduce((s, v) => s + Math.max(0, v.stock), 0);
+const shortName = (p: ProductLite) => p.name.replace(/\s*\(.*?\)\s*/g, ' ').replace(/,.*$/, '').trim().replace(/^./, (c) => c.toLowerCase());
+const links = (ps: ProductLite[]) => ps.map((p) => `[[sku:${p.sku}|${shortName(p)}]]`).join(', ').replace(/, ([^,]*)$/, ' и $1');
 
 /** Подстановки в шаблонах: {{products:tag=Хвойное:3}}, {{products:coll=new:3}}, {{products:group=berries:2}}. */
-function fill(text: string, products: ProductDoc[], seed: string, used: ProductDoc[]): string {
+function fill(text: string, products: ProductLite[], seed: string, used: ProductLite[]): string {
   return text.replace(/\{\{products:(tag|coll|group)=([^:}]+):(\d+)\}\}/g, (_m, by: string, val: string, n: string) => {
     const pool = products.filter((p) => inStock(p) && p.images.length &&
       (by === 'tag' ? p.tags.includes(val) : by === 'coll' ? p.collections.includes(val) : p.group === val));
@@ -48,7 +54,7 @@ function fill(text: string, products: ProductDoc[], seed: string, used: ProductD
   });
 }
 
-function imageFor(hint: string | undefined, products: ProductDoc[], used: ProductDoc[], seed: string): string {
+function imageFor(hint: string | undefined, products: ProductLite[], used: ProductLite[], seed: string): string {
   if (hint?.startsWith('sku:')) return hint;
   if (hint?.startsWith('tag:')) {
     const pool = products.filter((p) => inStock(p) && p.images.length && p.tags.includes(hint.slice(4)));
@@ -90,7 +96,7 @@ export function generateSlides(date: string, ctx: GenCtx): Slide[] {
   // 2. События календаря (сроки заказов, отправки и т. п.).
   for (const e of calendar.events ?? []) {
     if (date < e.from || date > e.until) continue;
-    const used: ProductDoc[] = [];
+    const used: ProductLite[] = [];
     const text = fill(e.text, products, e.id + week.key, used);
     out.push({ id: `event:${e.id}`, source: 'auto', kind: e.kind || 'event', title: e.title, text,
       image: imageFor(e.image, products, used, e.id), date: e.from, event: e.date, from: e.from, until: e.until, pin: !!e.pin });
@@ -100,7 +106,7 @@ export function generateSlides(date: string, ctx: GenCtx): Slide[] {
   for (const t of calendar.tips ?? []) {
     const w = windowFor(date, t.from, t.to);
     if (!w) continue;
-    const used: ProductDoc[] = [];
+    const used: ProductLite[] = [];
     const text = fill(t.text, products, t.id + week.key, used);
     out.push({ id: `tip:${t.id}:${w.from.slice(0, 4)}`, source: 'auto', kind: t.kind || 'tip', title: t.title, text,
       image: imageFor(t.image, products, used, t.id + week.key), date: w.from, from: w.from, until: w.until });

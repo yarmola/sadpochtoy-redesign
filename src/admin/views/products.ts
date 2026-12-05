@@ -1,13 +1,16 @@
 // Товары: таблица с поиском и фильтрами, правка цены и остатка прямо в строке; полная форма товара.
 import type { App } from '../main';
 import type { ProductDoc, VariantDoc } from '../../../shared/types';
+import type { ProductRow } from '../../../shared/index-rows';
 import { renderDescription } from '../../../shared/markup';
 import { $, $$, esc, attr, rub, ic, toast, confirmBox, field, input, textarea, select, setErrors, slugify, prepareImage, blobToBase64, uid } from '../ui';
 
 const LOW = 2;
+const PAGE = 40;
 const filters = { q: '', group: '', coll: '', stock: '', vis: '' };
-const stockSum = (p: ProductDoc) => p.variants.reduce((s, v) => s + Math.max(0, v.stock), 0);
-const thumbOf = (app: App, p: ProductDoc) => app.ws.imageUrl(p.thumbs?.[0] || p.images[0] || '');
+let page = 0;
+const stockSum = (p: ProductRow) => p.variants.reduce((s, v) => s + Math.max(0, v.stock), 0);
+const thumbOf = (app: App, p: ProductRow) => app.ws.imageUrl(p.thumbs?.[0] || p.images[0] || '');
 
 export function linkCtx(app: App) {
   const skus = new Set(app.ws.products().map((p) => p.sku));
@@ -15,7 +18,7 @@ export function linkCtx(app: App) {
   return { hasSku: (s: string) => skus.has(s), hasCat: (s: string) => cats.has(s) };
 }
 
-export function deleteProduct(app: App, p: ProductDoc, after?: () => void) {
+export function deleteProduct(app: App, p: { sku: string; name: string }, after?: () => void) {
   void confirmBox('Удалить товар?', `«${p.name}» (арт. ${p.sku}) исчезнет с сайта после публикации. Фото останутся в репозитории.`).then((ok) => {
     if (!ok) return;
     app.ws.remove([`content/products/${p.sku}.json`], `Удалён товар ${p.sku}: ${p.name}`);
@@ -56,10 +59,13 @@ export function renderProducts(app: App) {
       (!filters.stock || (filters.stock === 'in' ? stockSum(p) > 0 : filters.stock === 'out' ? stockSum(p) === 0 : stockSum(p) > 0 && stockSum(p) <= LOW)) &&
       (!filters.vis || (filters.vis === 'hidden') === (p.published === false)));
     const groupTitle = new Map(groups.map((g) => [g.slug, g.title]));
-    $('#p-count').textContent = `Показано ${list.length} из ${app.ws.products().length}`;
+    const pages = Math.max(1, Math.ceil(list.length / PAGE));
+    page = Math.min(page, pages - 1);
+    const shown = list.slice(page * PAGE, (page + 1) * PAGE);
+    $('#p-count').textContent = `Найдено ${list.length} из ${app.ws.products().length}${pages > 1 ? ` · показаны ${page * PAGE + 1}–${page * PAGE + shown.length}` : ''}`;
     $('#ptable').innerHTML = list.length ? `
       <div class="pt-row pt-head" aria-hidden="true"><span></span><span>Товар</span><span>Раздел</span><span>Варианты: цена, ₽ · остаток</span><span></span></div>
-      ${list.map((p) => {
+      ${shown.map((p) => {
         const changed = app.ws.pending.has(`content/products/${p.sku}.json`);
         return `<div class="pt-row" data-sku="${p.sku}">
           <a class="pt-img" href="#/products/${p.sku}" tabindex="-1">${p.images[0] ? `<img src="${attr(thumbOf(app, p))}" alt="" loading="lazy">` : '<span class="noimg">нет фото</span>'}</a>
@@ -74,17 +80,19 @@ export function renderProducts(app: App) {
             <button class="ibtn" data-act="dup" title="Дублировать" aria-label="Дублировать">${ic('copy')}</button>
             <button class="ibtn danger" data-act="del" title="Удалить" aria-label="Удалить">${ic('trash')}</button>
           </div></div>`;
-      }).join('')}` : `<p class="empty">Ничего не нашлось.</p>`;
+      }).join('')}
+      ${pages > 1 ? `<nav class="pager" aria-label="Страницы"><button class="btn ghost sm" data-page="${page - 1}" ${page ? '' : 'disabled'}>← Назад</button>
+        <span class="muted">Страница ${page + 1} из ${pages}</span><button class="btn ghost sm" data-page="${page + 1}" ${page < pages - 1 ? '' : 'disabled'}>Дальше →</button></nav>` : ''}` : `<p class="empty">Ничего не нашлось.</p>`;
   };
   draw();
-  const bind = (id: string, key: keyof typeof filters) => $(`#${id}`).addEventListener('input', (e) => { filters[key] = (e.target as HTMLInputElement).value; draw(); });
+  const bind = (id: string, key: keyof typeof filters) => $(`#${id}`).addEventListener('input', (e) => { filters[key] = (e.target as HTMLInputElement).value; page = 0; draw(); });
   bind('f-q', 'q'); bind('f-group', 'group'); bind('f-coll', 'coll'); bind('f-stock', 'stock'); bind('f-vis', 'vis');
 
-  $('#ptable').addEventListener('change', (e) => {
+  $('#ptable').addEventListener('change', async (e) => {
     const el = e.target as HTMLInputElement;
     if (!el.dataset.k) return;
     const sku = el.closest<HTMLElement>('[data-sku]')!.dataset.sku!;
-    const p = app.ws.product(sku)!;
+    const p = (await app.ws.loadProduct(sku))!;
     const n = Number(el.value);
     const k = el.dataset.k as 'price' | 'stock';
     if (!Number.isInteger(n) || n < (k === 'price' ? 1 : 0)) { el.setAttribute('aria-invalid', 'true'); toast(k === 'price' ? 'Цена — целое число больше нуля' : 'Остаток — целое число от нуля', { kind: 'err' }); return; }
@@ -95,9 +103,12 @@ export function renderProducts(app: App) {
     el.closest('.pt-row')!.querySelector('.pt-meta')!.innerHTML = `арт. ${p.sku}${p.published === false ? ' · <span class="chip warn">скрыт</span>' : ''} · <span class="chip acc">изменён</span>`;
   });
   $('#ptable').addEventListener('click', (e) => {
+    const pg = (e.target as HTMLElement).closest<HTMLElement>('[data-page]');
+    if (pg && !(pg as HTMLButtonElement).disabled) { page = Number(pg.dataset.page); draw(); window.scrollTo(0, 0); return; }
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
     if (!b) return;
-    const p = app.ws.product(b.closest<HTMLElement>('[data-sku]')!.dataset.sku!)!;
+    const row = b.closest<HTMLElement>('[data-sku]')!;
+    const p = { sku: row.dataset.sku!, name: row.querySelector('.pt-name b')!.textContent! };
     if (b.dataset.act === 'del') deleteProduct(app, p);
     if (b.dataset.act === 'dup') app.go(`#/products/new:${p.sku}`);
   });
@@ -133,10 +144,14 @@ export function validateProduct(p: ProductDoc, isNew: boolean, app: App): Record
   return e;
 }
 
-export function renderProductEdit(app: App, param: string) {
+export async function renderProductEdit(app: App, param: string) {
   const isNew = param.startsWith('new');
   const fromSku = param.startsWith('new:') ? param.slice(4) : '';
-  const src = isNew ? (fromSku ? app.ws.product(fromSku) : null) : app.ws.product(param);
+  // Список лёгкий, а полный товар (описание, все фото, связи) читаем из хранилища только сейчас.
+  const hash = location.hash;
+  app.main.innerHTML = `<p class="muted" role="status">Загружаю товар…</p>`;
+  const src = isNew ? (fromSku ? await app.ws.loadProduct(fromSku) : null) : await app.ws.loadProduct(param);
+  if (location.hash !== hash) return;
   if (!isNew && !src) { app.main.innerHTML = `<div class="empty"><p>Товара ${esc(param)} нет.</p><a class="btn ghost" href="#/products">К списку</a></div>`; return; }
   let p: ProductDoc = src ? structuredClone(src) : blank(app);
   if (fromSku && src) {

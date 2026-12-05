@@ -19,13 +19,13 @@ function safe(root: string, rel: string): string {
 }
 const loopback = (a = '') => a === '127.0.0.1' || a === '::1' || a === '::ffff:127.0.0.1';
 
-function walk(root: string, dir: string, withText: boolean, out: { path: string; sha: string; text?: string; size: number }[] = []) {
+function walk(root: string, dir: string, withText: boolean, depth = 9, out: { path: string; sha: string; text?: string; size: number }[] = []) {
   const abs = path.join(root, dir);
   if (!fs.existsSync(abs)) return out;
   for (const e of fs.readdirSync(abs, { withFileTypes: true })) {
     if (e.name.startsWith('.')) continue;
     const rel = `${dir}/${e.name}`;
-    if (e.isDirectory()) walk(root, rel, withText, out);
+    if (e.isDirectory()) { if (depth > 1) walk(root, rel, withText, depth - 1, out); }
     else {
       const buf = fs.readFileSync(path.join(root, rel));
       out.push({ path: rel, sha: blobSha(buf), size: buf.length, ...(withText && TEXT.test(e.name) ? { text: buf.toString('utf8') } : {}) });
@@ -48,7 +48,7 @@ export function adminApi(root: string): Plugin {
     apply: 'serve',
     // Записи админки не должны перезагружать саму админку посреди публикации: эти папки dev-сервер не отслеживает,
     // а после записи шлёт событие sadpochtoy:content — по нему перезагружается только публичный сайт (src/main.ts).
-    config: () => ({ server: { watch: { ignored: ['**/content/**', '**/public/img/**', '**/src/generated/**'] } } }),
+    config: () => ({ server: { watch: { ignored: ['**/content/**', '**/public/img/**', '**/public/data/**', '**/src/generated/**'] } } }),
     configureServer(server) {
       server.middlewares.use('/__admin/api', async (req, res) => {
         const send = (code: number, data: unknown) => { res.statusCode = code; res.setHeader('Content-Type', 'application/json; charset=utf-8'); res.setHeader('Cache-Control', 'no-store'); res.end(JSON.stringify(data)); };
@@ -60,7 +60,7 @@ export function adminApi(root: string): Plugin {
           if (url.pathname === '/tree' && req.method === 'GET') {
             const dir = url.searchParams.get('dir') || 'content';
             safe(root, dir + '/');
-            return send(200, { head: headOf(root), files: walk(root, dir, url.searchParams.get('text') !== '0') });
+            return send(200, { head: headOf(root), files: walk(root, dir, url.searchParams.get('text') !== '0', Number(url.searchParams.get('depth')) || 9) });
           }
           if (url.pathname === '/file' && req.method === 'GET') {
             const abs = safe(root, url.searchParams.get('path') || '');

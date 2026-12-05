@@ -94,7 +94,9 @@ def main():
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--allow-partial', action='store_true', help='не ждать окончания скрейпа (для пробы)')
     ap.add_argument('--limit', type=int, default=0, help='не больше N новых товаров')
-    ap.add_argument('--max-mb', type=float, default=500)
+    ap.add_argument('--max-mb', type=float, default=0, help='порог суммарного веса исходников; по умолчанию 0 — всегда веб-версии')
+    ap.add_argument('--web', action='store_true')
+    ap.add_argument('--originals', action='store_true', help='класть исходники как есть')
     ap.add_argument('--quiet-sec', type=int, default=300)
     ap.add_argument('--no-update-existing', action='store_true')
     a = ap.parse_args()
@@ -149,6 +151,30 @@ def main():
                 report['existing_updated'] += 1
                 if not a.dry_run:
                     (content / 'products' / f'{sku}.json').write_text(product_json(p))
+
+    # --- подраздел у старых товаров, где его не было: берём из выгрузки, если раздел совпадает ---
+    for sku, p in existing.items():
+        x = by_id.get(sku)
+        if not x or p.get('category'):
+            continue
+        cats = x.get('categories') or []
+        main = x.get('main_category') or ''
+        for u in ([main] if main else []) + [c['full_url'] for c in cats if c['full_url'] != main]:
+            parts = u.split('/')
+            if GROUP_BY_ROOT.get(parts[0]) != p['group'] or len(parts) < 2:
+                continue
+            slug = parts[1]
+            title = next((c['name'] for c in cats if c['full_url'] == '/'.join(parts[:2])), slug)
+            if slug in known_cats and known_cats[slug].get('parent') != p['group']:
+                slug = f"{p['group']}-{slug}"
+            if slug not in known_cats:
+                known_cats[slug] = {'slug': slug, 'title': title, 'icon': next((c['icon'] for c in cats_doc['categories'] if c['slug'] == p['group']), 'sprout'), 'type': 'group', 'parent': p['group']}
+                report['new_subcats'] += 1
+            p['category'] = slug
+            report['existing_category_set'] = report.get('existing_category_set', 0) + 1
+            if not a.dry_run:
+                (content / 'products' / f'{sku}.json').write_text(product_json(p))
+            break
 
     # --- новые товары ---
     slugs = {p['slug'] for p in existing.values()}
@@ -206,14 +232,11 @@ def main():
             slug = f'{slug}-{sku}'
         slugs.add(slug)
         # фото: images/products/<id>/<n>.jpg в порядке карточки
-        idir = src / 'images' / 'products' / sku
         files = []
-        for n in range(1, len(x.get('images') or []) + 1):
-            for ext in ('.jpg', '.jpeg', '.png', '.webp'):
-                f = idir / f'{n}{ext}'
-                if f.exists():
-                    files.append(f)
-                    break
+        for im in x.get('images') or []:
+            f = src / im['local_path'] if im.get('local_path') else None
+            if f and f.exists():
+                files.append(f)
         if not files:
             report['no_images'].append(sku)
         images, thumbs = [], []
@@ -245,8 +268,8 @@ def main():
     # --- фото ---
     src_bytes = sum(f.stat().st_size for f, _ in image_jobs)
     report['images_src_mb'] = round(src_bytes / 1e6, 1)
-    web = src_bytes / 1e6 > a.max_mb
-    report['image_mode'] = 'веб-версии ≤1600 px, JPEG 80 %' if web else 'исходники как есть'
+    web = not a.originals and (a.web or src_bytes / 1e6 > a.max_mb)
+    report['image_mode'] = 'веб-версии ≤1600 px, JPEG 76 %' if web else 'исходники как есть'
     if not a.dry_run and image_jobs:
         from PIL import Image, ImageOps
         out_dir, th_dir = dest / 'public/img/p', dest / 'public/img/p/t'
@@ -258,11 +281,14 @@ def main():
                 if web or f.suffix.lower() not in ('.jpg', '.jpeg'):
                     big = im.copy()
                     big.thumbnail((1600, 1600))
-                    big.save(out_dir / name, 'JPEG', quality=80, optimize=True, progressive=True)
+                    big.save(out_dir / name, 'JPEG', quality=76, optimize=True, progressive=True)
+                    # маленький исходник, который перекодирование только раздуло, оставляем как есть
+                    if f.suffix.lower() in ('.jpg', '.jpeg') and f.stat().st_size < (out_dir / name).stat().st_size and max(im.size) <= 1600:
+                        shutil.copyfile(f, out_dir / name)
                 else:
                     shutil.copyfile(f, out_dir / name)
                 im.thumbnail((480, 480))
-                im.save(th_dir / name, 'JPEG', quality=78, optimize=True, progressive=True)
+                im.save(th_dir / name, 'JPEG', quality=70, optimize=True, progressive=True)
             report['images_out_mb'] += (out_dir / name).stat().st_size / 1e6
             report['thumbs_mb'] += (th_dir / name).stat().st_size / 1e6
             if (i + 1) % 200 == 0:

@@ -1,4 +1,4 @@
-import { PRODUCTS, GROUPS, COLLECTIONS, TAGS } from '../data';
+import { PRODUCTS, GROUPS, COLLECTIONS, TAGS, SUBS } from '../data';
 import { card } from '../components';
 import { icon } from '../icons';
 import { find, highlight } from '../search/engine';
@@ -8,18 +8,20 @@ import { esc, plural, rub } from '../util';
 const VOLUMES: Record<string, [string, (v: number) => boolean]> = {
   s: ['до 1 л', (v) => v <= 1], m: ['1–3 л', (v) => v > 1 && v <= 3], l: ['больше 3 л', (v) => v > 3],
 };
+const CHUNK = 60;
 const SORTS: Record<string, string> = { '': 'По порядку', price: 'Сначала дешевле', '-price': 'Сначала дороже', name: 'По названию', new: 'Сначала новинки' };
 
-interface F { group: string[]; coll: string[]; tags: string[]; vol: string[]; stock: boolean; post: boolean; min: number | null; max: number | null; sort: string; }
+interface F { group: string[]; sub: string[]; coll: string[]; tags: string[]; vol: string[]; stock: boolean; post: boolean; min: number | null; max: number | null; sort: string; }
 
 function readF(params: URLSearchParams): F {
   const list = (k: string) => (params.get(k) || '').split(',').filter(Boolean);
   const num = (k: string) => (params.get(k) ? Number(params.get(k)) : null);
-  return { group: list('group'), coll: list('coll'), tags: list('tags'), vol: list('vol'), stock: params.get('stock') === '1', post: params.get('post') === '1', min: num('min'), max: num('max'), sort: params.get('sort') || '' };
+  return { group: list('group'), sub: list('sub'), coll: list('coll'), tags: list('tags'), vol: list('vol'), stock: params.get('stock') === '1', post: params.get('post') === '1', min: num('min'), max: num('max'), sort: params.get('sort') || '' };
 }
 function writeF(base: string, f: F, extra: Record<string, string> = {}) {
   const p = new URLSearchParams(extra);
   if (f.group.length) p.set('group', f.group.join(','));
+  if (f.sub.length) p.set('sub', f.sub.join(','));
   if (f.coll.length) p.set('coll', f.coll.join(','));
   if (f.tags.length) p.set('tags', f.tags.join(','));
   if (f.vol.length) p.set('vol', f.vol.join(','));
@@ -34,6 +36,7 @@ function writeF(base: string, f: F, extra: Record<string, string> = {}) {
 
 const pass = {
   group: (p: Product, f: F) => !f.group.length || f.group.includes(p.groupSlug),
+  sub: (p: Product, f: F) => !f.sub.length || (!!p.sub && f.sub.includes(p.sub)),
   coll: (p: Product, f: F) => !f.coll.length || f.coll.some((c) => p.collections.includes(c)),
   tags: (p: Product, f: F) => f.tags.every((t) => p.tags.includes(t)),
   vol: (p: Product, f: F) => !f.vol.length || p.variants.some((v) => v.volume != null && f.vol.some((k) => VOLUMES[k][1](v.volume!))),
@@ -78,15 +81,16 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
     name: (a, b) => a.name.localeCompare(b.name, 'ru'), new: (a, b) => Number(b.collections.includes('new')) - Number(a.collections.includes('new')),
   };
   if (sorters[f.sort]) list = [...list].sort(sorters[f.sort]);
+  else if (!isSearch) list = [...list].sort((a, b) => Number(b.inStock) - Number(a.inStock)); // без остатка — в конец, порядок внутри сохраняется
 
   const prices = base.map((p) => p.priceFrom);
   const pMin = prices.length ? Math.floor(Math.min(...prices) / 10) * 10 : 0;
   const pMax = prices.length ? Math.ceil(Math.max(...prices) / 10) * 10 : 0;
   const curMin = f.min ?? pMin, curMax = f.max ?? pMax;
-  const activeCount = f.group.length + f.coll.length + f.tags.length + f.vol.length + Number(f.stock) + Number(f.post) + Number(f.min != null || f.max != null);
+  const activeCount = f.group.length + f.sub.length + f.coll.length + f.tags.length + f.vol.length + Number(f.stock) + Number(f.post) + Number(f.min != null || f.max != null);
 
-  const facet = (key: 'group' | 'coll' | 'tags' | 'vol', name: string, items: [string, string, string?][]) => {
-    const others = applyAll(base, f, key === 'coll' ? 'coll' : key === 'group' ? 'group' : key === 'vol' ? 'vol' : undefined);
+  const facet = (key: 'group' | 'sub' | 'coll' | 'tags' | 'vol', name: string, items: [string, string, string?][], cls = '') => {
+    const others = applyAll(base, f, key === 'tags' ? undefined : key);
     const rows = items.map(([val, label, ic]) => {
       const on = (f[key] as string[]).includes(val);
       const fx = { ...f, [key]: on ? (f[key] as string[]).filter((x) => x !== val) : [...(f[key] as string[]), val] } as F;
@@ -95,7 +99,7 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
       return `<a class="fopt" role="checkbox" aria-checked="${on}" href="${writeF(routeBase, fx, extra)}">
         ${ic ? icon(ic) : ''}<span class="fl">${esc(label)}</span><span class="box">${on ? icon('check') : ''}</span></a>`;
     }).join('');
-    return rows ? `<fieldset class="facet"><legend>${name}</legend>${rows}</fieldset>` : '';
+    return rows ? `<fieldset class="facet${cls}"><legend>${name}</legend><div class="fopts">${rows}</div></fieldset>` : '';
   };
   const toggle = (key: 'stock' | 'post', label: string, ic: string) => {
     const fx = { ...f, [key]: !f[key] };
@@ -105,6 +109,7 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
     return `<a class="fopt switch${dim}" role="switch" aria-checked="${f[key]}" href="${writeF(routeBase, fx, extra)}">${icon(ic)}<span class="fl">${label}</span><span class="sw"></span></a>`;
   };
 
+  const cardOf = (p: Product) => card(p, view, isSearch ? highlight(p.name, matched, q) : undefined);
   main.innerHTML = `
   <div class="wrap cat">
     <div class="cat-head">
@@ -124,6 +129,7 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
       <div class="filters-top only-m"><b>Фильтры</b><button class="btn-icon" id="fclose" aria-label="Закрыть">${icon('close')}</button></div>
       ${toggle('stock', 'Есть в наличии', 'check')}
       ${toggle('post', 'Можно выслать', 'truck')}
+      ${!showGroups ? facet('sub', 'Подраздел', Object.entries(SUBS).filter(([, x]) => x.parent === slug).sort((a, b) => a[1].title.localeCompare(b[1].title, 'ru')).map(([k, x]) => [k, x.title]), ' sub') : ''}
       ${showGroups ? facet('group', 'Раздел', Object.entries(GROUPS).map(([k, g]) => [k, g.title, g.icon])) : ''}
       ${showColl ? facet('coll', 'Подборки', Object.entries(COLLECTIONS).map(([k, c]) => [k, c.title, c.icon])) : ''}
       ${facet('tags', 'Свойства', TAGS.map((t) => [t, t]))}
@@ -138,13 +144,21 @@ export function renderCatalog(main: HTMLElement, slug: string | undefined, param
       <a class="btn primary only-m" id="fapply" href="#">Показать</a>
     </aside>
     <section class="results" aria-label="Растения">
-      ${list.length ? `<div class="plist is-${view}">${list.map((p) => card(p, view, isSearch ? highlight(p.name, matched, q) : undefined)).join('')}</div>`
+      ${list.length ? `<div class="plist is-${view}">${list.slice(0, CHUNK).map(cardOf).join('')}</div>${list.length > CHUNK ? `<div class="more-wrap"><button class="btn ghost" id="more">Показать ещё</button></div>` : ''}`
         : `<div class="empty">${icon('search')}<p>${isSearch && !base.length ? `По запросу «${esc(q)}» ничего не нашлось. Проверьте написание или попробуйте латинское название.` : 'С такими фильтрами ничего нет. Уберите один-два.'}</p>
            ${activeCount ? `<a class="btn ghost" href="${writeF(routeBase, readF(new URLSearchParams()), extra)}">Убрать фильтры</a>` : '<a class="btn ghost" href="#/catalog">Весь каталог</a>'}</div>`}
     </section>
   </div>`;
 
   // события
+  const more = main.querySelector<HTMLButtonElement>('#more');
+  if (more) {
+    let shown = CHUNK;
+    const grid = main.querySelector('.plist')!;
+    const upd = () => { const left = list.length - shown; more.textContent = `Показать ещё ${Math.min(CHUNK, left)} из ${left}`; };
+    upd();
+    more.onclick = () => { grid.insertAdjacentHTML('beforeend', list.slice(shown, shown + CHUNK).map(cardOf).join('')); shown += CHUNK; if (shown >= list.length) more.parentElement!.remove(); else upd(); };
+  }
   main.querySelector<HTMLSelectElement>('#sort')!.onchange = (e) => { location.hash = writeF(routeBase, { ...f, sort: (e.target as HTMLSelectElement).value }, extra); };
   main.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((b) => (b.onclick = () => { localStorage.setItem('view', b.dataset.view!); renderCatalog(main, slug, params, isSearch); }));
   const pmin = main.querySelector<HTMLInputElement>('#pmin'), pmax = main.querySelector<HTMLInputElement>('#pmax');

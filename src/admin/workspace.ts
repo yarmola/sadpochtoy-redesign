@@ -3,6 +3,7 @@
 import type { Change, ContentStore, StoredFile } from './store/types';
 import { parseFront, stringifyFront } from '../../shared/frontmatter';
 import { productJson, jsonText } from '../../shared/serialize';
+import { INDEX_PATH, indexJson, parseIndex, productRow, type ProductRow } from '../../shared/index-rows';
 import type { Announcement, CalendarDoc, CategoriesDoc, OverridesDoc, ProductDoc, SettingsDoc, Slide, StoryDoc } from '../../shared/types';
 
 export interface Pending { text?: string; base64?: string; mime?: string; delete?: boolean; label?: string }
@@ -29,6 +30,12 @@ async function kvSet(key: string, val: unknown) {
 
 export class Workspace {
   base = new Map<string, StoredFile>();
+  /** Список товаров: лёгкие записи из content/index/products.json. Полный товар читается по требованию (loadProduct). */
+  private rows = new Map<string, ProductRow>();
+  private docs = new Map<string, { doc: ProductDoc; text: string }>();
+  /** Индекс в репозитории отстал от файлов товаров (правили руками) — исправим при ближайшей публикации. */
+  private indexStale = false;
+  indexNote = '';
   pending = new Map<string, Pending>();
   head = '';
   loadedAt = 0;
@@ -42,15 +49,37 @@ export class Workspace {
   private emit() { for (const f of this.listeners) f(); void kvSet(this.key, [...this.pending]).catch(() => {}); }
 
   async load() {
-    const { head, files } = await this.store.list('content');
-    this.base = new Map(files.map((f) => [f.path, f]));
-    this.head = head;
+    // Товаров 750 — не читаем их все: тексты берём только для небольших папок, у товаров — лишь список файлов и индекс.
+    const [root, slides, pages, stories, index, tree] = await Promise.all([
+      this.store.list('content', { depth: 1 }), this.store.list('content/slides'), this.store.list('content/pages'),
+      this.store.list('content/stories'), this.store.list('content/index'), this.store.list('content/products', { text: false, depth: 1 }),
+    ]);
+    const head = root.head;
+    this.base = new Map([...root.files, ...slides.files, ...pages.files, ...stories.files, ...index.files, ...tree.files].map((f) => [f.path, f]));
+    await this.loadRows(tree.files);
+    this.docs.clear();
     this.loadedAt = Date.now();
     const saved = await kvGet<[string, Pending][]>(this.key).catch(() => undefined);
     if (saved && !this.pending.size) this.pending = new Map(saved);
     // Правки, совпавшие с тем, что уже лежит в хранилище, больше не нужны.
     for (const [p, v] of this.pending) if (v.text != null && this.base.get(p)?.text === v.text) this.pending.delete(p);
     this.emit();
+  }
+
+  /** Строки списка: из индекса; чего в нём нет — дочитываем из файлов, лишнее выбрасываем. */
+  private async loadRows(tree: StoredFile[]) {
+    const fromIndex = new Map(parseIndex(this.base.get(INDEX_PATH)?.text).map((r) => [r.sku, r]));
+    const skuOf = (path: string) => path.split('/').pop()!.replace(/\.json$/, '');
+    const onDisk = tree.filter((f) => f.path.endsWith('.json')).map((f) => skuOf(f.path));
+    this.rows = new Map(onDisk.filter((k) => fromIndex.has(k)).map((k) => [k, fromIndex.get(k)!]));
+    const missing = onDisk.filter((k) => !fromIndex.has(k));
+    if (missing.length) {
+      for (const f of await this.store.getMany(missing.map((k) => `content/products/${k}.json`))) {
+        try { this.rows.set(skuOf(f.path), productRow(JSON.parse(f.text ?? '') as ProductDoc)); } catch { /* битый файл — покажет проверка публикации */ }
+      }
+    }
+    this.indexStale = missing.length > 0 || fromIndex.size !== this.rows.size;
+    this.indexNote = this.indexStale ? `Индекс товаров обновится при ближайшей публикации (дочитано: ${missing.length}).` : '';
   }
 
   // --- чтение ---
@@ -74,7 +103,8 @@ export class Workspace {
 
   // --- запись ---
   setText(path: string, text: string, label?: string) {
-    if (this.base.get(path)?.text === text) this.pending.delete(path);
+    const was = this.base.get(path)?.text ?? this.docs.get(path.split('/').pop()!.replace(/\.json$/, ''))?.text;
+    if (path.startsWith('content/products/') ? was === text : this.base.get(path)?.text === text) this.pending.delete(path);
     else this.pending.set(path, { text, label });
     this.emit();
   }
@@ -120,12 +150,21 @@ export class Workspace {
   }
 
   // --- публикация ---
+  /** Индекс товаров едет в том же коммите, что и правки товаров. */
+  private indexChange(): Change | null {
+    if (!this.indexStale && ![...this.pending.keys()].some((p) => p.startsWith('content/products/'))) return null;
+    const text = indexJson(this.products());
+    return this.base.get(INDEX_PATH)?.text === text ? null : { path: INDEX_PATH, text };
+  }
   changes(): Change[] {
-    return [...this.pending].map(([path, v]) => v.delete ? { path, delete: true } : v.base64 != null ? { path, base64: v.base64 } : { path, text: v.text ?? '' });
+    const list = [...this.pending].map(([path, v]) => v.delete ? { path, delete: true } : v.base64 != null ? { path, base64: v.base64 } : { path, text: v.text ?? '' });
+    const idx = this.indexChange();
+    return idx ? [...list, idx] : list;
   }
   baseShas(): Record<string, string | null> {
     const out: Record<string, string | null> = {};
     for (const [path, v] of this.pending) if (path.startsWith('content/') || v.delete) out[path] = this.base.get(path)?.sha ?? null;
+    if (this.indexChange()) out[INDEX_PATH] = this.base.get(INDEX_PATH)?.sha ?? null;
     return out;
   }
   async publish(message: string) {
@@ -138,11 +177,42 @@ export class Workspace {
   }
 
   // --- типизированный доступ к content/ ---
-  products(): ProductDoc[] {
-    return this.paths('content/products/').filter((p) => p.endsWith('.json')).map((p) => this.json<ProductDoc | null>(p, null)).filter((x): x is ProductDoc => !!x)
-      .sort((a, b) => (a.sort ?? 0) - (b.sort ?? 0) || Number(b.sku) - Number(a.sku) || a.sku.localeCompare(b.sku));
+  /** Список для таблиц, проверок и предпросмотра ленты: лёгкие записи (без описания и всех фото), правки поверх индекса. */
+  products(): ProductRow[] {
+    const m = new Map(this.rows);
+    for (const [path, v] of this.pending) {
+      if (!path.startsWith('content/products/') || !path.endsWith('.json')) continue;
+      const sku = path.split('/').pop()!.replace(/\.json$/, '');
+      if (v.delete) { m.delete(sku); continue; }
+      try { m.set(sku, productRow(JSON.parse(v.text ?? '') as ProductDoc)); } catch { /* испорченный JSON — покажет проверка публикации */ }
+    }
+    return [...m.values()].sort((a, b) => (a.sort ?? 0) - (b.sort ?? 0) || Number(b.sku) - Number(a.sku) || a.sku.localeCompare(b.sku));
   }
-  product(sku: string) { return this.json<ProductDoc | null>(`content/products/${sku}.json`, null); }
+  /** Полные документы товаров с неопубликованными правками (описания, все фото, связи). */
+  pendingProducts(): ProductDoc[] {
+    return [...this.pending].filter(([p, v]) => p.startsWith('content/products/') && !v.delete && v.text != null)
+      .map(([, v]) => { try { return JSON.parse(v.text!) as ProductDoc; } catch { return null; } }).filter((x): x is ProductDoc => !!x);
+  }
+  /** Полный товар: правка из черновика или файл из хранилища (читается один раз). Копия — менять можно. */
+  async loadProduct(sku: string): Promise<ProductDoc | null> {
+    const path = `content/products/${sku}.json`;
+    const pend = this.pending.get(path);
+    if (pend) return pend.delete || pend.text == null ? null : JSON.parse(pend.text);
+    if (!this.docs.has(sku)) {
+      const f = await this.store.get(path);
+      if (!f?.text) return null;
+      this.docs.set(sku, { doc: JSON.parse(f.text), text: f.text });
+      if (f.sha && this.base.has(path)) this.base.set(path, { ...this.base.get(path)!, sha: f.sha });
+    }
+    return structuredClone(this.docs.get(sku)!.doc);
+  }
+  /** Синхронно: только если товар уже загружен или правился. */
+  product(sku: string): ProductDoc | null {
+    const pend = this.pending.get(`content/products/${sku}.json`);
+    if (pend) return pend.delete || pend.text == null ? null : JSON.parse(pend.text);
+    const d = this.docs.get(sku);
+    return d ? structuredClone(d.doc) : null;
+  }
   saveProduct(p: ProductDoc, label?: string) { this.setText(`content/products/${p.sku}.json`, productJson(p), label ?? `Товар ${p.sku}: ${p.name}`); }
   categories() { return this.json<CategoriesDoc>('content/categories.json', { categories: [], tags: [], kinds: {} }); }
   settings() { return this.json<SettingsDoc>('content/settings.json', { minOrderPost: 0, springOrdersFrom: '', season: { title: '', skus: [] } }); }

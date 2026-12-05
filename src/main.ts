@@ -4,7 +4,7 @@ import '@fontsource/pt-serif/latin-400.css';
 import '@fontsource/pt-serif/cyrillic-400-italic.css';
 import '@fontsource/pt-serif/latin-400-italic.css';
 import './styles.css';
-import { PRODUCTS, SHOP } from './data';
+import { PRODUCTS, SHOP, BY_SKU, loadDescriptions } from './data';
 import { buildIndex } from './search/engine';
 import { renderHeader } from './header';
 import { wireGlobal } from './components';
@@ -16,6 +16,10 @@ import { renderHow, renderAbout, renderPayment } from './views/pages';
 import { icon } from './icons';
 
 buildIndex(PRODUCTS);
+// Поиск по названиям работает сразу; фрагменты описаний подгружаются позже и пересобирают индекс.
+(window.requestIdleCallback ?? ((f: () => void) => setTimeout(f, 800)))(() => {
+  loadDescriptions().then((m) => { for (const p of PRODUCTS) p.description = m[p.sku] ?? ''; buildIndex(PRODUCTS); }).catch(() => {});
+});
 renderHeader(document.getElementById('top')!);
 wireGlobal();
 const topEl = document.getElementById('top')!;
@@ -68,7 +72,7 @@ document.getElementById('foot')!.innerHTML = `
     </ul>
     <nav class="f-nav" aria-label="Ещё"><a href="#/how">Как заказать</a><a href="#/about">О питомнике</a><a href="${SHOP.rutube}" target="_blank" rel="noopener">Наши видео</a></nav>
   </div>
-  <p class="wrap mock-note">Макет. Товары, цены и остатки взяты с садпочтой.рф на 4 декабря 2026. Тексты заметок на главной написаны для примера.</p>`;
+  <p class="wrap mock-note">Макет. Товары, цены и остатки взяты с садпочтой.рф на 5 декабря 2026. Тексты заметок на главной написаны для примера.</p>`;
 
 function route() {
   const h = location.hash.replace(/^#/, '') || '/';
@@ -80,7 +84,7 @@ function route() {
   if (!parts.length) renderHome(main);
   else if (parts[0] === 'catalog') { renderCatalog(main, parts[1], params, false); title = 'Каталог — Сад почтой (макет)'; }
   else if (parts[0] === 'search') { renderCatalog(main, undefined, params, true); title = `Поиск: ${params.get('q')} — Сад почтой (макет)`; }
-  else if (parts[0] === 'p') { renderProduct(main, parts[1]); title = (main.querySelector('h1')?.textContent ?? '') + ' — Сад почтой (макет)'; }
+  else if (parts[0] === 'p') { void renderProduct(main, parts[1]); title = (BY_SKU.get(parts[1])?.name ?? 'Растение') + ' — Сад почтой (макет)'; }
   else if (parts[0] === 'cart') { renderCart(main); title = 'Корзина — Сад почтой (макет)'; }
   else if (parts[0] === 'how') renderHow(main);
   else if (parts[0] === 'about') renderAbout(main);

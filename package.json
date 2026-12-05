@@ -8,7 +8,6 @@
     "dev": "vite",
     "prebuild": "npm run content",
     "build": "tsc && vite build",
-    "build:file": "npm run content && vite build --mode file",
     "preview": "vite preview",
     "check": "tsc",
     "slides": "node scripts/gen-slides.ts",
@@ -21,8 +20,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
-    "vite-plugin-singlefile": "^2.3.4"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "@fontsource-variable/onest": "^5.3.1",

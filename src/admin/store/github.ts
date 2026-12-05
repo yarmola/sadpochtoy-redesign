@@ -1,7 +1,7 @@
 // Хранилище в репозитории GitHub. Чтение — один GraphQL-запрос на папку (тексты и oid файлов),
 // запись — Git Data API: блобы → дерево → коммит → сдвиг ветки. Один коммит на публикацию, атомарно.
 // После коммита GitHub Actions пересобирает и выкладывает сайт (1–2 минуты).
-import { BaseStore, ConflictError, type Change, type CommitResult, type ContentStore, type DeployRun, type StoredFile } from './types';
+import { BaseStore, ConflictError, type ListOpts, type Change, type CommitResult, type ContentStore, type DeployRun, type StoredFile } from './types';
 
 export interface RepoRef { owner: string; repo: string; branch: string }
 export const DEFAULT_REPO: RepoRef = { owner: 'yarmola', repo: 'sadpochtoy-redesign', branch: 'main' };
@@ -46,13 +46,13 @@ export class GitHubStore extends BaseStore implements ContentStore {
     return r.object.sha;
   }
 
-  async list(dir: string): Promise<{ head: string; files: StoredFile[] }> {
-    // Дерево до 4 уровней вложенности: content/products/*.json, content/slides/generated/*.json и т. п.
-    const blob = '... on Blob { text isBinary byteSize }';
+  async list(dir: string, o: ListOpts = {}): Promise<{ head: string; files: StoredFile[] }> {
+    // Дерево до 4 уровней вложенности: content/slides/generated/*.json и т. п. text: false — без содержимого (список товаров: пути и oid).
+    const blob = o.text === false ? '... on Blob { byteSize }' : '... on Blob { text isBinary byteSize }';
     const level = (inner: string) => `entries { path oid type object { ${blob} ${inner ? `... on Tree { ${inner} }` : ''} } }`;
     const q = `query($o:String!,$n:String!,$e:String!,$b:String!){ repository(owner:$o,name:$n){
       ref(qualifiedName:$b){ target { oid } }
-      object(expression:$e){ ... on Tree { ${level(level(level(level(''))))} } } } }`;
+      object(expression:$e){ ... on Tree { ${[1, 2, 3, 4].slice(0, o.depth ?? 4).reduce((inner) => level(inner), '')} } } } }`;
     const d = await this.gql<any>(q, { o: this.ref.owner, n: this.ref.repo, e: `${this.ref.branch}:${dir}`, b: `refs/heads/${this.ref.branch}` });
     const files: StoredFile[] = [];
     const visit = (entries: any[]) => {
@@ -70,6 +70,18 @@ export class GitHubStore extends BaseStore implements ContentStore {
       { o: this.ref.owner, n: this.ref.repo, e: `${this.ref.branch}:${path}` });
     const o = d.repository?.object;
     return o ? { path, sha: o.oid, text: o.text ?? undefined } : null;
+  }
+
+  /** Пачка файлов с текстом: алиасы в одном запросе, по 40 штук. */
+  async getMany(paths: string[]): Promise<StoredFile[]> {
+    const out: StoredFile[] = [];
+    for (let i = 0; i < paths.length; i += 40) {
+      const part = paths.slice(i, i + 40);
+      const fields = part.map((p, j) => `f${j}: object(expression: ${JSON.stringify(`${this.ref.branch}:${p}`)}) { oid ... on Blob { text } }`).join('\n');
+      const d = await this.gql<any>(`query($o:String!,$n:String!){ repository(owner:$o,name:$n){ ${fields} } }`, { o: this.ref.owner, n: this.ref.repo });
+      part.forEach((p, j) => { const o = d.repository?.[`f${j}`]; if (o) out.push({ path: p, sha: o.oid, text: o.text ?? undefined }); });
+    }
+    return out;
   }
 
   /** Текущие oid файлов в ветке — одним запросом с алиасами. */
