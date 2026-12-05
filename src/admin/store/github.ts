@@ -48,8 +48,9 @@ export class GitHubStore extends BaseStore implements ContentStore {
 
   async list(dir: string, o: ListOpts = {}): Promise<{ head: string; files: StoredFile[] }> {
     // Дерево до 4 уровней вложенности: content/slides/generated/*.json и т. п. text: false — без содержимого (список товаров: пути и oid).
-    const blob = o.text === false ? '... on Blob { byteSize }' : '... on Blob { text isBinary byteSize }';
-    const level = (inner: string) => `entries { path oid type object { ${blob} ${inner ? `... on Tree { ${inner} }` : ''} } }`;
+    // Без текста объекты файлов вообще не запрашиваем: путь и oid лежат в самом дереве, а чтение 750 блобов занимало ~7 секунд.
+    const blob = o.text === false ? '' : '... on Blob { text isBinary byteSize }';
+    const level = (inner: string) => `entries { path oid type ${blob || inner ? `object { ${blob} ${inner ? `... on Tree { ${inner} }` : ''} }` : ''} }`;
     const q = `query($o:String!,$n:String!,$e:String!,$b:String!){ repository(owner:$o,name:$n){
       ref(qualifiedName:$b){ target { oid } }
       object(expression:$e){ ... on Tree { ${[1, 2, 3, 4].slice(0, o.depth ?? 4).reduce((inner) => level(inner), '')} } } } }`;
