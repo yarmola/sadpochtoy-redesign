@@ -13,7 +13,11 @@ const root = path.resolve(import.meta.dirname, '..');
 const date = arg('date') || process.env.SLIDES_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow' }).format(new Date());
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('дата в формате YYYY-MM-DD');
 const keep = Number(arg('keep') ?? 60);
-const dry = process.argv.includes('--dry');
+const todayMsk = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Moscow' }).format(new Date());
+// Снимок на будущую дату не пишем: в тот день генератор увидит «без изменений», не закоммитит — и сайт не пересоберётся.
+const future = date > todayMsk;
+if (future) console.log(`${date} — дата в будущем: только предпросмотр, без записи`);
+const dry = process.argv.includes('--dry') || future;
 
 const c = loadContent(root);
 const slides = generateSlides(date, { products: c.products, stories: c.stories, calendar: c.calendar });
