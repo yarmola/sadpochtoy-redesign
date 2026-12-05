@@ -137,7 +137,11 @@ export function renderPublish(app: App) {
       if (!box) return;
       if (!runs) { box.innerHTML = `<p class="muted">Статус деплоя недоступен: токену нужно право Actions — Read. <a href="https://github.com/${attr(app.store.label.split(' · ')[1])}/actions" target="_blank" rel="noopener">Открыть Actions ↗</a></p>`; return; }
       box.innerHTML = `<div class="atable">${runs.map((r) => { const [t, c] = status(r); return `<div class="arow"><div><a href="${attr(r.url)}" target="_blank" rel="noopener"><b>${esc(r.title)}</b></a><span class="muted small">${timeFmt.format(new Date(r.created))} · ${esc(r.sha.slice(0, 7))}</span></div><span class="chip ${c}">${esc(t)}</span><span></span></div>`; }).join('')}</div>`;
-      if (runs.some((r) => r.status !== 'completed')) pollTimer = window.setTimeout(draw, 8000);
+      // Ждём, пока сборка только что опубликованного коммита появится и закончится (до 10 минут).
+      const fresh = lastCommit?.sha && Date.now() - lastCommit.at < 10 * 60e3;
+      const mine = fresh ? runs.find((r) => r.sha === lastCommit!.sha) : undefined;
+      if (fresh && !mine) box.insertAdjacentHTML('afterbegin', '<p class="muted small">Сборка нового коммита скоро появится…</p>');
+      if (runs.some((r) => r.status !== 'completed') || (fresh && (!mine || mine.status !== 'completed'))) pollTimer = window.setTimeout(draw, 8000);
     };
     void draw();
   }
