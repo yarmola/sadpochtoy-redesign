@@ -1,0 +1,87 @@
+{
+  "sku": "3062",
+  "slug": "Euonymus europaea",
+  "name": "Бересклет европейский",
+  "latin": "Euonymus europaea",
+  "group": "shrubs",
+  "category": "beresklety",
+  "genus": "Бересклеты",
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Бересклет европейский, Euonymus europaea.\nНебольшое деревце или куст, украшающий сад вторую половину лета и осень. В это время европейский бересклет расцвечен множеством ярко-красных плодов.\n- Используется для одиночных посадок, групп, для создания живых изгородей.\n- Светолюбив, но может расти и в полутени.",
+  "variants": [
+    {
+      "id": "7619",
+      "label": "0,8 литра, 20-35 см",
+      "price": 310,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "4019",
+      "label": "0,8 литра, 55 см",
+      "price": 360,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 55,
+      "spbOnly": false
+    },
+    {
+      "id": "4023",
+      "label": "2 литра, 40-60 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 2,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "8090",
+      "label": "2,5-3 литра, 60-70 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 70,
+      "spbOnly": false
+    },
+    {
+      "id": "9056",
+      "label": "Ящик более 20 растений",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3062-0.jpg",
+    "img/p/3062-1.jpg",
+    "img/p/3062-2.jpg",
+    "img/p/3062-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3062-0.jpg",
+    "img/p/t/3062-1.jpg",
+    "img/p/t/3062-2.jpg",
+    "img/p/t/3062-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/Euonymus%20europaea/",
+  "published": true,
+  "sort": 1370,
+  "seo": {
+    "description": "Небольшое деревце или куст с пробковыми ребрами на побегах и своеобразным летне-осенним \"цветением\", когда куст украшен множеством ярко-красных семенных коробочек, из которых на ниточках свисают оранжевые семена - Отличается высокой зимостойкостью и засухоустойчивостью. - Хорошо переносит стрижку, п"
+  }
+}

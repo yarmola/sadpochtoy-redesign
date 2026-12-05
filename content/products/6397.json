@@ -1,0 +1,50 @@
+{
+  "sku": "6397",
+  "slug": "yel-midiformis",
+  "name": "Ель обыкновенная \"Нидиформис\", Picea abies \"Nidiformis\"",
+  "latin": "Picea abies \"",
+  "group": "shrubs",
+  "category": "yel",
+  "genus": null,
+  "collections": [],
+  "tags": [],
+  "description": "Ель обыкновенная \"Нидиформис\", Picea abies \"Nidiformis\"\nПопулярный карликовый сорт ели с подушкообразной кроной.\n- Растет относительно быстро, до 10 см в год.\n- Молодые приросты светло-зеленые, за счет чего эта ель меняет свой цвет от темно-зеленого осенью и зимой до почти салатового - весной.",
+  "variants": [
+    {
+      "id": "6716",
+      "label": "1 литр, 7-10 см",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "7361",
+      "label": "3 литра, 35 см",
+      "price": 3450,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6397-0.jpg",
+    "img/p/6397-1.jpg",
+    "img/p/6397-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6397-0.jpg",
+    "img/p/t/6397-1.jpg",
+    "img/p/t/6397-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/yel-midiformis/",
+  "published": true,
+  "sort": 5470,
+  "seo": {
+    "description": "Симпатичная карликовая ель с кроной оригинальной формой кроны. - Ветки растут в стороны и вверх, за счет чего крона сверху имеет форму воронки. - Высота старых экземпляров до 1 метра при ширине 2 метра. - При небольших размерах формирует довольно крупные шишки 10-15 см длиной. - Хорошо зимует. Наше "
+  }
+}

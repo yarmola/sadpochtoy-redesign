@@ -1,0 +1,53 @@
+{
+  "sku": "5901",
+  "slug": "astilba-karlikovaya",
+  "name": "Астильба карликовая",
+  "latin": "",
+  "group": "perennials",
+  "category": "astilba",
+  "genus": "Астильба",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Астильба карликовая\nМиниатюрная бело-розовая астильба.",
+  "variants": [
+    {
+      "id": "5541",
+      "label": "0,8 литра",
+      "price": 370,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5542",
+      "label": "3 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5901-0.jpg",
+    "img/p/5901-1.jpg",
+    "img/p/5901-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5901-0.jpg",
+    "img/p/t/5901-1.jpg",
+    "img/p/t/5901-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astilba-karlikovaya/",
+  "published": true,
+  "sort": 4040,
+  "seo": {
+    "description": "Совсем маленькая бело-розовая астильба. - Высота 25-30 см, что редко встречается у астильб. - Зимостойка и устойчива. - Формирует и низкий коврик, зеленый осенью и цветущий во вторую половину лета. - Хорошо смотрится среди почвопокровных растений. Подходит и для переднего плана."
+  }
+}

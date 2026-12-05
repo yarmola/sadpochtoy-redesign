@@ -1,0 +1,48 @@
+{
+  "sku": "6160",
+  "slug": "geran-sadovaya-balerina-geranium-cinereum-ballerina",
+  "name": "Герань садовая \"Балерина\", Geranium cinereum \"Ballerina\"",
+  "latin": "Geranium cinereum \"",
+  "group": "perennials",
+  "category": "geran-otkrytyy-grunt",
+  "genus": "Герань (открытый грунт)",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Герань садовая \"Балерина\", Geranium cinereum \"Ballerina\"\nНеприхотливая садовая герань с изящными цветами относящаяся к группе пепельных гераней.\n- Один из наиболее популярных сортов пепельной герани.",
+  "variants": [
+    {
+      "id": "6938",
+      "label": "1,5 литра",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6425",
+      "label": "3 литра",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6160-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6160-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/geran-sadovaya-balerina-geranium-cinereum-ballerina/",
+  "published": true,
+  "sort": 4730,
+  "seo": {
+    "description": "Зимостойкая невысокая герань с опушенными листьями и нежно-сиреневыми цветками с темно-синими прожилками на лепестках и более темной серединкой. - Высота 15-25 см. - Цветет в середине лета. - Зимует без укрытия."
+  }
+}

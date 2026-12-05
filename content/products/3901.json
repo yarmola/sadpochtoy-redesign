@@ -1,0 +1,48 @@
+{
+  "sku": "3901",
+  "slug": "3901",
+  "name": "Малина \"Гусар\"/\"Патриция\"",
+  "latin": "",
+  "group": "berries",
+  "category": "malina",
+  "genus": "Малина",
+  "collections": [],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Малина \"Гусар\"/\"Патриция\"",
+  "variants": [
+    {
+      "id": "3361",
+      "label": "1 литр",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "3958",
+      "label": "3 литра",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3901-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3901-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3901/",
+  "published": true,
+  "sort": 2180,
+  "seo": {
+    "description": "Малина одного из двух сортов - \"Гусар\" или \"Патриция\", ниже описания этих сортов. Патриция -один из наиболее популярных крупноплодных сортов малины. - Срок созревания ранний - начало июля, основной урожай снимается до начала августа. - Ягоды 3-10г, светло-красные, конические, приятного десертного вк"
+  }
+}

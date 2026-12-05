@@ -1,0 +1,62 @@
+{
+  "sku": "3567",
+  "slug": "iris-borodatyj-zhelto-korichnevyj-263-08-l",
+  "name": "Ирис бородатый, желто-коричневый, (№ 263)",
+  "latin": "",
+  "group": "perennials",
+  "category": "irisy",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Ирис бородатый, желто-коричневый, (№ 263)\nУстойчивый и зимостойкий ирис с крупными, желто-коричневыми цветами.\n- Лучшее время для деления и пересадки - спустя месяц после цветения.\n- После пересадки рекомендуется обрезать листья, оставив 10-15 см.",
+  "variants": [
+    {
+      "id": "4079",
+      "label": "0,8 литра",
+      "price": 260,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6835",
+      "label": "2,5 литра",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5957",
+      "label": "Набор из 3 растений (0,8 литра)",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3567-0.jpg",
+    "img/p/3567-1.jpg",
+    "img/p/3567-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3567-0.jpg",
+    "img/p/t/3567-1.jpg",
+    "img/p/t/3567-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/iris-borodatyj-zhelto-korichnevyj-263-08-l/",
+  "published": true,
+  "sort": 1800,
+  "seo": {
+    "description": "Надежный неприхотливый ирис, давно растущий у нас в саду. - Высота 80-90 см. - Цветы крупные, 6-7 см. - Разрастается за счет ползучего, ветвящегося корневища. - Очень устойчив и зимостоек."
+  }
+}

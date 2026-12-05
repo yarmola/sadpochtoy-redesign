@@ -1,0 +1,52 @@
+{
+  "sku": "6545",
+  "slug": "aqilegia-Nora Barlow",
+  "name": "Аквилегия  \"Нора Барлоу\", Aquilegia vulgaris var. stellata \"Nora Barlow\"",
+  "latin": "Aquilegia vulgaris var. stellata \"",
+  "group": "perennials",
+  "category": "akvilegija",
+  "genus": "Аквилегия",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Аквилегия \"Нора Барлоу\", звездчатая форма аквилегии обыкновенной, Aquilegia vulgaris var. stellata \"Nora Barlow\"\nМощная аквилегия с характерным махровым цветком.\n- Зимостойка.\n- Размножается делением, прикорневыми розетками, ченкованием и семенами.\n- Прикорневые розетки образуются в конце лета вокруг центральных побегов. Весной из можно отделить и укоренить.\n- В качестве черенков используются молодые весенние побеги с не полностью распустившимися листьями. Побеги выламывают максимально низко из основания куста.\n- Сеянцы хорошо наследуют признаки сорта.",
+  "variants": [
+    {
+      "id": "7158",
+      "label": "0,8 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8418",
+      "label": "1,5 литра",
+      "price": 790,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6545-0.jpg",
+    "img/p/6545-1.jpg",
+    "img/p/6545-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6545-0.jpg",
+    "img/p/t/6545-1.jpg",
+    "img/p/t/6545-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/aqilegia-Nora%20Barlow/",
+  "published": true,
+  "sort": 5830,
+  "seo": {
+    "description": "Замечательная гибридная махровая аквилегия. - Высота 60-80 см. - Цветет в июне-июле. - Цветки темно-пурпурные, густо-махровые. - Наилучшее местоположение - полутень, но может расти и на солнце. - Зимостойка."
+  }
+}

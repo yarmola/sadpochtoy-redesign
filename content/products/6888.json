@@ -1,0 +1,46 @@
+{
+  "sku": "6888",
+  "slug": "shipovnik-finskiy-",
+  "name": "Шиповник декоративный из Финляндии",
+  "latin": "",
+  "group": "shrubs",
+  "category": "rozy",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Шиповник декоративный из Финляндии",
+  "variants": [
+    {
+      "id": "7969",
+      "label": "1 литр",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7970",
+      "label": "3 литра, 35 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/shipovnik-finskiy-/",
+  "published": true,
+  "sort": 6700,
+  "seo": {
+    "description": "Шиповник из Финляндии, неприхотливое цветущее растение."
+  }
+}

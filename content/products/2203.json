@@ -1,0 +1,51 @@
+{
+  "sku": "2203",
+  "slug": "spireja-nizkaja-30-50-sm",
+  "name": "Спирея низкая",
+  "latin": "Spiraea humilis",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Спирея низкая, Spiraea humilis.\nВидовая невысокая спирея летнего цветения. Весьма зимостойка и неприхотлива.",
+  "variants": [
+    {
+      "id": "5352",
+      "label": "0,8 литр, 50 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "2349",
+      "label": "10 литр, 70-80 см",
+      "price": 700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 80,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2203-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2203-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/spireja-nizkaja-30-50-sm/",
+  "published": true,
+  "sort": 700,
+  "seo": {
+    "description": "Красивый, относительно невысокий кустарник летнего цветения. - Исключительно зимостойка - встречается даже в Якутии. - Похожа на спирею иволистную, но меньше по высоте - примерно один метр. Соцветия более компактные и яркие. - Цветет спирея низкая летом на побегах текущего года. - Цветы ярко-розовые"
+  }
+}

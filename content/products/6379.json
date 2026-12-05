@@ -1,0 +1,38 @@
+{
+  "sku": "6379",
+  "slug": "tis-sredniy-fgorizontalnaya-taxus-media-t-cuspidnta-kh-t-bassatavarhorizontalis",
+  "name": "Тис средний ф.Горизонтальная (Taxus media (Т. cuspidnta х Т. bассаta)var.Horizontalis)",
+  "latin": "var.Horizontalis",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [],
+  "description": "",
+  "variants": [
+    {
+      "id": "6698",
+      "label": "0,8 литра",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8698",
+      "label": "3 литра,  80 см",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 80,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tis-sredniy-fgorizontalnaya-taxus-media-t-cuspidnta-kh-t-bassatavarhorizontalis/",
+  "published": false,
+  "sort": 5440
+}

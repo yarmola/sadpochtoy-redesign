@@ -1,0 +1,65 @@
+{
+  "sku": "6307",
+  "slug": "rodzhersiya-aesculofolia",
+  "name": "Роджерсия конскокаштанолистная",
+  "latin": "Rodgersia aesculofolia",
+  "group": "perennials",
+  "category": "rodzhersiya",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Роджерсия конскокаштанолистная, Rodgersia aesculofolia\nСредневысокий многолетник с красивыми резными листьями и эффектным цветением.\n- Родина - горные районы Китая.\n- Лучше растет при некотором затенении, но может расти и на солнце.",
+  "variants": [
+    {
+      "id": "8757",
+      "label": "2 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6940",
+      "label": "3 литра",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9100",
+      "label": "6 литров, только Петербург",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6307-0.jpg",
+    "img/p/6307-1.jpg",
+    "img/p/6307-2.jpg",
+    "img/p/6307-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6307-0.jpg",
+    "img/p/t/6307-1.jpg",
+    "img/p/t/6307-2.jpg",
+    "img/p/t/6307-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rodzhersiya-aesculofolia/",
+  "published": true,
+  "sort": 5210,
+  "seo": {
+    "description": "Мощный корневищный многолетник с крупными ажурными листьями и высокими цветоносами. - Высота без цветоносов 50-70 см, с цветами 90-100 см - Цветение конец июня-июль. - Цветы белые в больших метельчатых соцветиях. - Зимостойка без укрытия. - Размножается делением весной и осенью."
+  }
+}

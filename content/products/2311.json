@@ -1,0 +1,64 @@
+{
+  "sku": "2311",
+  "slug": "vejgela-cvetushaja-viktorija-weigela-florida-victoria",
+  "name": "Вейгела цветущая «Виктория», Weigela florida \"Victoria\"",
+  "latin": "Weigela florida \"",
+  "group": "shrubs",
+  "category": "vejgela",
+  "genus": "Вейгелы",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Вейгела цветущая «Виктория», Weigela florida \"Victoria\".\nДекоративный цветущий с темной листвой.",
+  "variants": [
+    {
+      "id": "8979",
+      "label": "0,8 литра, 15 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "7602",
+      "label": "3 литра, 15-20 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8569",
+      "label": "6 литров  30 см ,только Петербург",
+      "price": 1680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 30,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2311-0.jpg",
+    "img/p/2311-1.jpg",
+    "img/p/2311-2.jpg",
+    "img/p/2311-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2311-0.jpg",
+    "img/p/t/2311-1.jpg",
+    "img/p/t/2311-2.jpg",
+    "img/p/t/2311-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/vejgela-cvetushaja-viktorija-weigela-florida-victoria/",
+  "published": true,
+  "sort": 810,
+  "seo": {
+    "description": "Декоративный, темнолистый, красиво цветущий кустарник. - Интересна своеобразной светло-пурпурной листвой и обильным цветением. - Цветы темно-розовые, трубчатые. - В Петербурге лучше зимует с укрытием. - Цветет в третьей декаде мая - начале июня, примерно, 20 дней. - Растет быстро.Наше видео о вейгел"
+  }
+}

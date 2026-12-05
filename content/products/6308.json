@@ -1,0 +1,54 @@
+{
+  "sku": "6308",
+  "slug": "geleniya",
+  "name": "Гилления трехлистная",
+  "latin": "Gillenia trifoliata",
+  "group": "perennials",
+  "category": "gilleniya",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Гилления трехлистная, Gillenia trifoliata\nСреднерослый ажурный многолетник для второго плана цветников и цветовых акцентов на лужайках.\n- Размножается делением.\n- Осенняя окраска листьев - красновато-бронзовая.",
+  "variants": [
+    {
+      "id": "6469",
+      "label": "1 литр",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7437",
+      "label": "3 литра",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6308-0.jpg",
+    "img/p/6308-1.jpg",
+    "img/p/6308-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6308-0.jpg",
+    "img/p/t/6308-1.jpg",
+    "img/p/t/6308-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/geleniya/",
+  "published": true,
+  "sort": 5220,
+  "seo": {
+    "description": "Зимостойкий изящный многолетник с белыми цветами, образующий над собой при цветении прозрачное белое облачко. - Вертикально растущий полукустарник высотой 60-90 см. - Цветет в середине лета белыми цветами в ажурных метельчатых соцветиях. - В средней полосе России зимостойка без укрытия."
+  }
+}

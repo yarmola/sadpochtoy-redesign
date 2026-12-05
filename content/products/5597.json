@@ -1,0 +1,60 @@
+{
+  "sku": "5597",
+  "slug": "3875-1-1-1",
+  "name": "Ива росистая",
+  "latin": "Salix rorida",
+  "group": "shrubs",
+  "category": "shrubs-ivy",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [],
+  "description": "Ива росистая, Salix rorida\nКрасивая быстрорастущая  дальневосточная ива с удлиненными листьями и сизоватой корой.\n- Очень хороша во время цветения.\n- Фото Глеба Камалутдинова с сайта www.plantarium.ru",
+  "variants": [
+    {
+      "id": "9292",
+      "label": "2 литра, 50 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "5506",
+      "label": "3 литра, 170 см, только Петербург",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 170,
+      "spbOnly": true
+    },
+    {
+      "id": "7961",
+      "label": "6 литров, 150-190 см, только Петербург",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 6,
+      "height": 190,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5597-0.jpg",
+    "img/p/5597-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5597-0.jpg",
+    "img/p/t/5597-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3875-1-1-1/",
+  "published": true,
+  "sort": 2970,
+  "seo": {
+    "description": "Оригинальная дальневосточная ива с удлиненными листьями, сизоватой корой и замечательным цветением. - Высота в 12 лет при свободном росте около 4 метров. Обрезкой может формироваться в нужных размерах. - Растет быстро. - Цветет длинными сережками до или одновременно с распусканием листьев. - Вполне "
+  }
+}

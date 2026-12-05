@@ -1,0 +1,41 @@
+{
+  "sku": "6193",
+  "slug": "siren-obyknovennaya-madam-floren-stepman-syringa-vulgaris-mme-florent-stepman",
+  "name": "Сирень обыкновенная \"Мадам Флорен Степман\", Syringa vulgaris \"",
+  "latin": "Mme Florent Stepman\"",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [],
+  "tags": [],
+  "description": "Белая, устойчивая сирень, цветы очень крупные, простые.",
+  "variants": [
+    {
+      "id": "6055",
+      "label": "1 литр, 80-100 см",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 100,
+      "spbOnly": false
+    },
+    {
+      "id": "6056",
+      "label": "10 литров, 130 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 130,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-obyknovennaya-madam-floren-stepman-syringa-vulgaris-mme-florent-stepman/",
+  "published": true,
+  "sort": 4860,
+  "seo": {
+    "description": "Белая, устойчивая сирень, цветы очень крупные, простые."
+  }
+}

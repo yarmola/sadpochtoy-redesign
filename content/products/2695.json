@@ -1,0 +1,63 @@
+{
+  "sku": "2695",
+  "slug": "siren-belaja-obyknovennaja-1l-20-50-sm",
+  "name": "Сирень обыкновенная, махровая, сортовая, белая",
+  "latin": "",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Сирень обыкновенная, махровая, сортовая, белая",
+  "variants": [
+    {
+      "id": "4417",
+      "label": "0,8 литра, 40 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "9254",
+      "label": "6 литров, только Петербург",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    },
+    {
+      "id": "4416",
+      "label": "10 литров, 60-70 см (Если отправка в другой город, только с частью грунта без контейнера)",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 70,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2695-0.jpg",
+    "img/p/2695-1.jpg",
+    "img/p/2695-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2695-0.jpg",
+    "img/p/t/2695-1.jpg",
+    "img/p/t/2695-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-belaja-obyknovennaja-1l-20-50-sm/",
+  "published": true,
+  "sort": 1130,
+  "seo": {
+    "description": "Сирень обыкновенная, махровая, сортовая, белая. - Была приобретена на разведение как сорт \"Красавица Москвы\", но оказалась другим белым махровым сортом. Продается с большой скидкой."
+  }
+}

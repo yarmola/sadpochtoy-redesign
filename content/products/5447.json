@@ -1,0 +1,52 @@
+{
+  "sku": "5447",
+  "slug": "klekachka-trekhlistnaya-staphylea-trifolia-1",
+  "name": "Клекачка перистая, Staphylea pinnata, местная устойчивая форма",
+  "latin": "Staphylea pinnata",
+  "group": "trees",
+  "category": "klekachka",
+  "genus": "Клекачка",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Клекачка перистая, устойчивая местная форма, Staphylea pinnata\nНевысокое декоративное деревце с ажурной листвой.\n- Цветет белыми цветами.\n- После цветения, до осени, растения украшают бело-зеленые \"фонарики\" с семенами внутри.",
+  "variants": [
+    {
+      "id": "3757",
+      "label": "0,8 литра, 10-15  см, сеянцы",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "8075",
+      "label": "2 литра, 20-30 см, сеянцы",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5447-0.jpg",
+    "img/p/5447-1.jpg",
+    "img/p/5447-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5447-0.jpg",
+    "img/p/t/5447-1.jpg",
+    "img/p/t/5447-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klekachka-trekhlistnaya-staphylea-trifolia-1/",
+  "published": true,
+  "sort": 2710,
+  "seo": {
+    "description": "Невысокое декоративное деревце с ажурной листвой и забавными плодами. - Цветет белыми цветами. - После цветения, до осени, растение украшают бело-зеленые \"фонарики\" с семенами внутри. - Исходное растение, с которого брались семена, давно и без проблем зимует в Петербурге."
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Бересклет Форчуна пестролистный “Эмералд Гаети”",
   "latin": "Euonymus fortunei “Emerald Gaiety”",
   "group": "shrubs",
-  "category": null,
+  "category": "beresklety",
   "genus": "Бересклеты",
   "collections": [
     "rare",
@@ -21,7 +21,7 @@
       "label": "0,8 литр, 20-30 см",
       "price": 640,
       "oldPrice": null,
-      "stock": 9,
+      "stock": 1,
       "volume": 0.8,
       "height": 30,
       "spbOnly": false

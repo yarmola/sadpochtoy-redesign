@@ -1,0 +1,68 @@
+{
+  "sku": "3352",
+  "slug": "mozhzhevelnik-kitajskij-meeri-juniperus-chinensis-meery-08-l-25-30-sm",
+  "name": "Можжевельник китайский \"Меери\", Juniperus chinensis \"Meery\"",
+  "latin": "Juniperus chinensis \"",
+  "group": "shrubs",
+  "category": "mozhzhevelniki",
+  "genus": "Можжевельники",
+  "collections": [],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Можжевельник китайский \"Меери\", Juniperus chinensis \"Meery\"\nКрасивый, достаточно устойчивый можжевельник с голубоватой хвоей.\n- На первом фото куст в возрасте примерно 15 лет, на другом фото - этот же куст на 10 лет моложе.",
+  "variants": [
+    {
+      "id": "2905",
+      "label": "0,8 литр, 20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "5114",
+      "label": "0,8 литра, 35 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "9445",
+      "label": "6 литров, 45 см",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 45,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3352-0.jpg",
+    "img/p/3352-1.jpg",
+    "img/p/3352-2.jpg",
+    "img/p/3352-3.jpg",
+    "img/p/3352-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3352-0.jpg",
+    "img/p/t/3352-1.jpg",
+    "img/p/t/3352-2.jpg",
+    "img/p/t/3352-3.jpg",
+    "img/p/t/3352-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/mozhzhevelnik-kitajskij-meeri-juniperus-chinensis-meery-08-l-25-30-sm/",
+  "published": true,
+  "sort": 1630,
+  "seo": {
+    "description": "Красивый, устойчивый можжевельник с голубоватой игольчатой хвоей. - Образует плоскую куртину, разрастаясь в ширину. - Высота 40-50 см. - У нас можжевельник китайский \"Meery\" в возрасте примерно 15 лет имеет высоту 50 см и ширину около 2 м. - Зимостоек."
+  }
+}

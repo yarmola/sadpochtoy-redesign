@@ -1,0 +1,62 @@
+{
+  "sku": "6479",
+  "slug": "leshchina-manchzhurskaya",
+  "name": "Лещина маньчжурская",
+  "latin": "Corylus sieboldiana var. mandshurica",
+  "group": "berries",
+  "category": "oreshnik",
+  "genus": "Орешник",
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Лещина маньчжурская Corylus sieboldiana var. mandshurica\nОрехоплодный дальневосточный кустарник.\n- Образует несколько сильно ветвящихся стволов.\n- Кора трещиноватая, темно серая.\n- Орехи в гроздях, покрыты трубчатой оберткой.",
+  "variants": [
+    {
+      "id": "6957",
+      "label": "3 литра, 30-45 см, только Петербург",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 45,
+      "spbOnly": true
+    },
+    {
+      "id": "8294",
+      "label": "3 литра, 85 см, только Петербург",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 85,
+      "spbOnly": true
+    },
+    {
+      "id": "7406",
+      "label": "6 литров, 90-100 см, только Петербург",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 100,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6479-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6479-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/leshchina-manchzhurskaya/",
+  "published": true,
+  "sort": 5700,
+  "seo": {
+    "description": "Дальневосточный, очень зимостойкий орешник, отличающаяся от обычной лещины формой обертки орехов. - Высота 3-4 метра. - Орехи полностью скрыты в трубчатой обертке. - Фото Андрея Барышенко с сайта plantarium.ru"
+  }
+}

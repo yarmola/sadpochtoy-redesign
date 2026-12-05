@@ -1,0 +1,86 @@
+{
+  "sku": "3814",
+  "slug": "rododendron-japonskij-forma-s-lososevymi-cvetami-rhododendron-japonicum-var-saumon",
+  "name": "Рододендрон японский, форма с лососевыми цветами, Rhododendron japonicum,",
+  "latin": "Rhododendron japonicum",
+  "group": "shrubs",
+  "category": "rododendrony",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Рододендрон японский, форма с лососевыми цветами, Rhododendron japonicum, var. saumon\nЗимостойкий видовой листопадный рододендрон.",
+  "variants": [
+    {
+      "id": "9077",
+      "label": "3 литра, 20 см",
+      "price": 2380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "9078",
+      "label": "3 литра, 45-50 см",
+      "price": 3190,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "9467",
+      "label": "3 литра, 60-65 см",
+      "price": 3480,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 65,
+      "spbOnly": false
+    },
+    {
+      "id": "9062",
+      "label": "6 литров, 25 см, только Петербург",
+      "price": 4560,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 25,
+      "spbOnly": true
+    },
+    {
+      "id": "4339",
+      "label": "6 литров, 45-65 см,  только Петербург",
+      "price": 6480,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 6,
+      "height": 65,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3814-0.jpg",
+    "img/p/3814-1.jpg",
+    "img/p/3814-2.jpg",
+    "img/p/3814-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3814-0.jpg",
+    "img/p/t/3814-1.jpg",
+    "img/p/t/3814-2.jpg",
+    "img/p/t/3814-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rododendron-japonskij-forma-s-lososevymi-cvetami-rhododendron-japonicum-var-saumon/",
+  "published": true,
+  "sort": 2090,
+  "seo": {
+    "description": "Замечательный зимостойкий видовой листопадный рододендрон. Форма с лососевыми цветами. - Высота японского рододендрона в Петербурге около 1 метра. С возрастом растет \"вширь\". - Цветение раннее и обильное - до или одновременно с распусканием листьев - Японский рододендрон хорошо растет, цветет и зиму"
+  }
+}

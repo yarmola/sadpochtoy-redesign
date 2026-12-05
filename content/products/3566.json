@@ -1,0 +1,66 @@
+{
+  "sku": "3566",
+  "slug": "iris-sibirskij-super-ego-261-15-l",
+  "name": "Ирис сибирский \"Super Ego\"",
+  "latin": "Iris sibirica Super Ego",
+  "group": "perennials",
+  "category": "irisy",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Ирис сибирский Super Ego, Iris sibirica Super Ego\nРоскошный сорт с  нежно окрашенными светло-сине‑фиолетовыми цветками и изящной листвой.",
+  "variants": [
+    {
+      "id": "3064",
+      "label": "0,8 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9321",
+      "label": "1,5 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5090",
+      "label": "2 литра",
+      "price": 860,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3566-0.jpg",
+    "img/p/3566-1.jpg",
+    "img/p/3566-2.jpg",
+    "img/p/3566-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3566-0.jpg",
+    "img/p/t/3566-1.jpg",
+    "img/p/t/3566-2.jpg",
+    "img/p/t/3566-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/iris-sibirskij-super-ego-261-15-l/",
+  "published": true,
+  "sort": 1790,
+  "seo": {
+    "description": "Роскошный сорт с выразительными сине‑фиолетовыми цветками и изящной листвой — идеален для эффектных композиций и неприхотливого сада. - Цветёт в мае–июне: нижние лепестки ярко‑голубые с сиреневым отливом, верхние — светло‑голубые. - Крупные цветки до 15 см в диаметре на прочных цветоносах создают пы"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "sku": "6622",
+  "slug": "ochitok-ili-sedum-red-kauli",
+  "name": "Очиток или седум \"Ред Каули\"",
+  "latin": "Sedum \"Red Cauli\"",
+  "group": "perennials",
+  "category": "ochitnik",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Очиток или седум \"Ред Каули\", Sedum \"Red Cauli\"\nЭффектный неприхотливый долгоцветущий суккулент открытого грунта.\n- Лучше растет на солнце.\n- Рекордная продолжительность цветения и бордовые листья.",
+  "variants": [
+    {
+      "id": "7268",
+      "label": "1 литр",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7980",
+      "label": "2 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6622-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6622-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ochitok-ili-sedum-red-kauli/",
+  "published": true,
+  "sort": 6190,
+  "seo": {
+    "description": "Неприхотливый зимостойкий долгоцветущий многолетник с мясистыми бордовыми листьями и малиново-красными цветами. - Высота 30-40 см. - Цветы появляются в середине лета и сохраняются до зимы. - Зимует без укрытия. - Фото Ipola с сайта liveinternet.ru"
+  }
+}

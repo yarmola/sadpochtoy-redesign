@@ -1,0 +1,51 @@
+{
+  "sku": "2278",
+  "slug": "zhimolost-sadovaja-dlinnoplodnaja-2-god-meristema",
+  "name": "Жимолость садовая «Длинноплодная»",
+  "latin": "",
+  "group": "berries",
+  "category": "zhimolost-sadovaja",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Жимолость садовая «Длинноплодная».\nХороший, ранний сорт.",
+  "variants": [
+    {
+      "id": "2381",
+      "label": "1 литр, 20-30 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "4404",
+      "label": "3 литра, 70 см",
+      "price": 650,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 70,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2278-0.jpg",
+    "img/p/2278-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2278-0.jpg",
+    "img/p/t/2278-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zhimolost-sadovaja-dlinnoplodnaja-2-god-meristema/",
+  "published": true,
+  "sort": 750,
+  "seo": {
+    "description": "Сорт ранний, зимостойкий, урожайный, крупноплодный, с ягодами десертного вкуса. Кусты средней величины, широкие, раскидистые, округлой формы. Плоды крупные, темно-синей окраски, со слабым восковым налетом. Осыпаемость плодов слабая."
+  }
+}

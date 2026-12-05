@@ -1,0 +1,89 @@
+{
+  "sku": "5893",
+  "slug": "listvennitsa",
+  "name": "Лиственница сибирская",
+  "latin": "Larix sibirica",
+  "group": "trees",
+  "category": "listvennica",
+  "genus": null,
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Лиственница сибирская, Larix sibirica\nПолностью зимостойкое, неприхотливое хвойное дерево с опадающей хвоей.\n- Фото с лиственницей в небольшой чаше, уже много лет растущей в таких, предельно жестких условиях, показывает исключительную зимостойкость и неприхотливость этого растения.",
+  "variants": [
+    {
+      "id": "5514",
+      "label": "1,9 литра, 25 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.9,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "9383",
+      "label": "1,9 литра, 70 см",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 1.9,
+      "height": 70,
+      "spbOnly": false
+    },
+    {
+      "id": "9384",
+      "label": "3 литра, 75 см, только Петербург",
+      "price": 1480,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 75,
+      "spbOnly": true
+    },
+    {
+      "id": "9385",
+      "label": "6 литров, 80-90 см, только Петербург",
+      "price": 1990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 90,
+      "spbOnly": true
+    },
+    {
+      "id": "9386",
+      "label": "10 литров, 130-140 см, только Петербург",
+      "price": 3290,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 140,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5893-0.jpg",
+    "img/p/5893-1.jpg",
+    "img/p/5893-2.jpg",
+    "img/p/5893-3.jpg",
+    "img/p/5893-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5893-0.jpg",
+    "img/p/t/5893-1.jpg",
+    "img/p/t/5893-2.jpg",
+    "img/p/t/5893-3.jpg",
+    "img/p/t/5893-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/listvennitsa/",
+  "published": true,
+  "sort": 3980,
+  "seo": {
+    "description": "Красивое хвойное дерево с опадающей на зиму хвоей. Популярное парковое растение. - Растет быстро. - Крона коническая, правильной формы. - Абсолютно зимостойка. - При обрезке центрального побега начинает расти в несколько стволов. - На фото - бонсай из лиственницы, Петербург."
+  }
+}

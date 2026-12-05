@@ -1,0 +1,48 @@
+{
+  "sku": "5582",
+  "slug": "2849-1-2",
+  "name": "Спирея монгольская",
+  "latin": "Spiraea mongolica",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [
+    "rare",
+    "sale",
+    "sets"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Спирея монгольская, Spiraea mongolica.\nСеянцы спиреи из китайской Внутренней Монголии.\n- Спирея могольская неприхотлива и зимостойка.\n- Растет быстро.",
+  "variants": [
+    {
+      "id": "4214",
+      "label": "2 литр, 60-80 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 80,
+      "spbOnly": false
+    },
+    {
+      "id": "8925",
+      "label": "Набор ДЛЯ ОЗЕЛЕНЕНИЯ из 5 растений (2 литра 60-80 см) скидка 50 %",
+      "price": 1225,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 80,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/2849-1-2/",
+  "published": true,
+  "sort": 2960,
+  "seo": {
+    "description": "Редкая видовая спирея из китайской Внутренней Монголии. - Неприхотлива и зимостойка. - Коллекционное растение."
+  }
+}

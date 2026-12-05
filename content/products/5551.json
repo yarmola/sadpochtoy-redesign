@@ -1,0 +1,70 @@
+{
+  "sku": "5551",
+  "slug": "3965-3-1-1",
+  "name": "Кипарисовик Лавсона \"Вайт Спот\", Chamaecyparis lawsoniana \"White Spot\"",
+  "latin": "Chamaecyparis lawsoniana \"",
+  "group": "shrubs",
+  "category": "kiparisoviki",
+  "genus": "Кипарисовики",
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Для изгороди"
+  ],
+  "description": "Кипарисовик Лавсона \"Вайт Спот\", Chamaecyparis lawsoniana \"White Spot\"\nНевысокий кипарисовик с белыми пятнами на молодых прироста, постепенно исчезающими в течение лета.",
+  "variants": [
+    {
+      "id": "9320",
+      "label": "2 литра, 30-40 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "3861",
+      "label": "2 литра, 50-60 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 2,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "7446",
+      "label": "6 литров, 50 см, только Петербург",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5551-0.jpg",
+    "img/p/5551-1.jpg",
+    "img/p/5551-2.jpg",
+    "img/p/5551-3.jpg",
+    "img/p/5551-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5551-0.jpg",
+    "img/p/t/5551-1.jpg",
+    "img/p/t/5551-2.jpg",
+    "img/p/t/5551-3.jpg",
+    "img/p/t/5551-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3965-3-1-1/",
+  "published": true,
+  "sort": 2840,
+  "seo": {
+    "description": "Стройная карликовая форма кипарисовика Лавсона в белыми пятнами на молодых приростах. - Растет в виде куста из нескольких вертикальных \"лап\". - Высота около 2 м. - Достаточно хорошо зимует без укрытия. - Лучше чувствует себя при частичном притенении, особенно, весной."
+  }
+}

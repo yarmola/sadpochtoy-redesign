@@ -1,0 +1,54 @@
+{
+  "sku": "5836",
+  "slug": "brunnera-dzhek-frost-brunnera-jack-frost--1",
+  "name": "Бруннера крупнолистная \"Вариегата\", Brunnera macrophylla \"Variegata\"",
+  "latin": "Brunnera macrophylla \"",
+  "group": "perennials",
+  "category": "brunery",
+  "genus": "Бруннеры",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Для тени"
+  ],
+  "description": "Бруннера крупнолистная \"Вариегата\", Brunnera macrophylla \"Variegata\"\nОригинальный сорт бруннеры с белым окаймлением на зеленых листьях и голубыми цветами.",
+  "variants": [
+    {
+      "id": "5221",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6191",
+      "label": "1,9 литра",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5836-0.jpg",
+    "img/p/5836-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5836-0.jpg",
+    "img/p/t/5836-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/brunnera-dzhek-frost-brunnera-jack-frost--1/",
+  "published": true,
+  "sort": 3690,
+  "seo": {
+    "title": "Бруннера крупнолистная \"Вариегата\"",
+    "description": "Бруннера - многолетнее корневищное растение с красивой розеткой бело-зеленых листьев. - Цветет весной в течение месяца. - Цветки голубые, похожи на цветки незабудки, возвышаются над листьями. - Хорошо переносит умеренное затенение. - В Петербурге вполне зимостойка."
+  }
+}

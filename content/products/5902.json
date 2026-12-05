@@ -1,0 +1,51 @@
+{
+  "sku": "5902",
+  "slug": "krasivoplodnik-ili-kallikarpa-",
+  "name": "Красивоплодник или калликарпа  бодинье",
+  "latin": "Callicarpa \"Profusion\"",
+  "group": "shrubs",
+  "category": "kalikarpa",
+  "genus": "Красивоплодник",
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Красивоплодник или калликарпа  бодинье , Callicarpa \"Profusion\"\nДекоративный кустарник с множеством необычных плодов. Плоды - блестящие фиолетовые плодики обильно рассыпанные по ветвям.\n- Высота - около 1 метра.",
+  "variants": [
+    {
+      "id": "5544",
+      "label": "1 литр, 20 см",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6625",
+      "label": "6 литров, 60 см",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5902-0.jpg",
+    "img/p/5902-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5902-0.jpg",
+    "img/p/t/5902-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/krasivoplodnik-ili-kallikarpa-/",
+  "published": true,
+  "sort": 4050,
+  "seo": {
+    "description": "Декоративный кустарник с множеством необычных, симметрично расположенных фиолетовых плодиков. - Плоды - блестящие фиолетовые \"шарики\" обильно рассыпанные по ветвям. - Растет невысоким, распростертым кустом. - Высота около метра. - Зимостойкость данной формы для Петербурга требует проверки."
+  }
+}

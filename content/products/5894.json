@@ -1,0 +1,60 @@
+{
+  "sku": "5894",
+  "slug": "valeriana-lekarstvennaya-valeriana-officinalis",
+  "name": "Валериана лекарственная",
+  "latin": "Valeriana officinalis",
+  "group": "perennials",
+  "category": "valeriana",
+  "genus": "Валериана",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Валериана лекарственная, Valeriana officinalis\nКорневищный зимостойкий многолетник.",
+  "variants": [
+    {
+      "id": "5515",
+      "label": "0,8 литра",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7429",
+      "label": "1,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5894-0.jpg",
+    "img/p/5894-1.jpg",
+    "img/p/5894-2.jpg",
+    "img/p/5894-3.jpg",
+    "img/p/5894-4.jpg",
+    "img/p/5894-5.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5894-0.jpg",
+    "img/p/t/5894-1.jpg",
+    "img/p/t/5894-2.jpg",
+    "img/p/t/5894-3.jpg",
+    "img/p/t/5894-4.jpg",
+    "img/p/t/5894-5.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/valeriana-lekarstvennaya-valeriana-officinalis/",
+  "published": true,
+  "sort": 3990,
+  "seo": {
+    "description": "Зимостойкий корневищный многолетник. Лекарственное растение. - Высота до 1,5 метров. - Цветение длительное, цветки в щитковом соцветии, розовые или белые. - Зимостойка. - Размножить валериану можно собрав и посеяв семена."
+  }
+}

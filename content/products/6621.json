@@ -1,0 +1,52 @@
+{
+  "sku": "6621",
+  "slug": "astra-kustarnikovaya-kassel-kassel",
+  "name": "Астра кустарниковая \"Кассел\", Aster dumosus \"Kassel\"",
+  "latin": "Aster dumosus \"",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра кустарниковая \"Кассел\", Aster dumosus \"Kassel\"\nНевысокая, зимостойкая, обильноцветущая астра.\n- При одиночной посадке формирует плотный, округлый кустик.\n- Хороша в бордюрной посадке - не оголяется низ бордюра.",
+  "variants": [
+    {
+      "id": "7267",
+      "label": "0,8 литра",
+      "price": 340,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8497",
+      "label": "1,5 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6621-0.jpg",
+    "img/p/6621-1.jpg",
+    "img/p/6621-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6621-0.jpg",
+    "img/p/t/6621-1.jpg",
+    "img/p/t/6621-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-kustarnikovaya-kassel-kassel/",
+  "published": true,
+  "sort": 6180,
+  "seo": {
+    "description": "Компактная невысокая бордюрная астра с малиновыми цветами. - Высота 25-40 см. - Обильное цветение в сентябре-октябре. - Цветы полумахровые, малиновые. - Зимостойка, 4 зона. - Засухоусточива."
+  }
+}

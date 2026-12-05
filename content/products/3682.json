@@ -1,0 +1,65 @@
+{
+  "sku": "3682",
+  "slug": "tuja-zapadnaja-tuevikovidnaja-thuja-occidentalis-thuepsoides-08-l-15-20-sm",
+  "name": "Туя западная \"Туевиковидная\", Thuja occidentalis \"Thuepsoides\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Туя западная \"Туевиковидная\", Thuja occidentalis \"Thuepsoides\"\nНовый, редкий сорт туи западной, с хвоей, напоминающей хвою туевика долотовидного.",
+  "variants": [
+    {
+      "id": "6911",
+      "label": "0,8 литр, 40-50 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "9275",
+      "label": "0,8 литра, 60-70 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 70,
+      "spbOnly": false
+    },
+    {
+      "id": "3162",
+      "label": "3 литра, 70-80 см",
+      "price": 1680,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": 80,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3682-0.jpg",
+    "img/p/3682-1.jpg",
+    "img/p/3682-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3682-0.jpg",
+    "img/p/t/3682-1.jpg",
+    "img/p/t/3682-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuja-zapadnaja-tuevikovidnaja-thuja-occidentalis-thuepsoides-08-l-15-20-sm/",
+  "published": true,
+  "sort": 1950,
+  "seo": {
+    "description": "Редкий новый коллекционный сорт туи западной, отличающийся оригинальной формой хвои, напоминающей \"черепитчатую\" хвою туевика долотовидного. - Происхождение сорта - Северная Америка. - Форма кроны коническая или узкопирамидальная. - Ежегодные приросты 15-20 см. - В Петербурге вполне зимостойка."
+  }
+}

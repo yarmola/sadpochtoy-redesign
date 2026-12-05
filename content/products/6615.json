@@ -1,0 +1,56 @@
+{
+  "sku": "6615",
+  "slug": "kupalnitsa-evropeyskaya-superbus",
+  "name": "Купальница европейская \"Супербус\", Trollius europaeus \"Superbus\"",
+  "latin": "Trollius europaeus \"",
+  "group": "perennials",
+  "category": "kupalnica",
+  "genus": "Купальница",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Купальница европейская \"Супербус\", Trollius europaeus \"Superbus\"\n\"Цветок троллей\". Эффектный, неприхотливый многолетник. Яркие цветы на фоне темной, ажурной листвы.\n- Растет на солнце и в полутени.\n- Влаголюбива, но не любит затопления.\n- Размножается делением.",
+  "variants": [
+    {
+      "id": "7257",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7470",
+      "label": "3 литра",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6615-0.jpg",
+    "img/p/6615-1.jpg",
+    "img/p/6615-2.jpg",
+    "img/p/6615-3.jpg",
+    "img/p/6615-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6615-0.jpg",
+    "img/p/t/6615-1.jpg",
+    "img/p/t/6615-2.jpg",
+    "img/p/t/6615-3.jpg",
+    "img/p/t/6615-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kupalnitsa-evropeyskaya-superbus/",
+  "published": true,
+  "sort": 6140,
+  "seo": {
+    "description": "Зимостойкий многолетник с крупными лимонно-желтыми цветами и ажурными листьями. - Высота 40-60 см. - Обильно цветет в июне-июле. - Махровые, шаровидные цветы, возвышающиеся над листьями."
+  }
+}

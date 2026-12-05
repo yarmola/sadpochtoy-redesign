@@ -1,0 +1,52 @@
+{
+  "sku": "6260",
+  "slug": "roza-cubana",
+  "name": "Роза шраб (Modern Shrub) \"Кубана (Cubana)\"",
+  "latin": "Modern Shrub",
+  "group": "shrubs",
+  "category": "rozy",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Роза шраб (Modern Shrub) \"Кубана (Cubana)\"\nОтличная, устойчивая и зимостойкая низкая роза с обильным и продолжительным цветением.\n- Сорт 2001 годы, фирма Kordes Германия. Другие названия: Korpatetof , Merry Maker.\n- Листья небольшие, глянцевые, темно-зеленые.\n- Саженцы корнесобственные, получены черенкованием.",
+  "variants": [
+    {
+      "id": "6307",
+      "label": "0,8 литра",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6550",
+      "label": "10 литров, 50 см, только Петербург",
+      "price": 2990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6260-0.jpg",
+    "img/p/6260-1.jpg",
+    "img/p/6260-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6260-0.jpg",
+    "img/p/t/6260-1.jpg",
+    "img/p/t/6260-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/roza-cubana/",
+  "published": true,
+  "sort": 5080,
+  "seo": {
+    "description": "Низкая кустовая устойчивая роза с абрикосово-розовыми цветами и длительным цветением. - Куст до 50 см. высотой, распростертый, постепенно разрастающийся в ширину. - Цветки махровые, 5-6 см, медно-абрикосовые вначале и розово-кремовые в конце цветения в кистях до 10 цветков. - Обильно цветет с середи"
+  }
+}

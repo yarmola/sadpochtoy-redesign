@@ -1,0 +1,62 @@
+{
+  "sku": "3897",
+  "slug": "3897",
+  "name": "Клен татарский",
+  "latin": "Acer tataricum",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Клен татарский, Acer tataricum\nНадежное декоративное растение.\n- Красив, устойчив и быстро растет.",
+  "variants": [
+    {
+      "id": "8918",
+      "label": "2 литра, 30 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "3357",
+      "label": "3 литра, 35 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "4314",
+      "label": "3 литра, 60 см",
+      "price": 790,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3897-0.jpg",
+    "img/p/3897-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3897-0.jpg",
+    "img/p/t/3897-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3897/",
+  "published": true,
+  "sort": 2170,
+  "seo": {
+    "description": "Устойчивый и популярный декоративный клен с исключительно обильным плодоношением, что, в сочетании с яркими семенами-носиками, делает его весьма нарядным. - Растет быстро. Представляет собой относительно невысокое, часто многоствольное, раскидистое дерево - Обильно цветет белыми цветами. - Плоды - к"
+  }
+}

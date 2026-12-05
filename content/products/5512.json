@@ -1,0 +1,62 @@
+{
+  "sku": "5512",
+  "slug": "yasen--1-litr-10---20-sm",
+  "name": "Ясень обыкновенный",
+  "latin": "Faxinus excelsior",
+  "group": "trees",
+  "category": "yasen",
+  "genus": "Ясень",
+  "collections": [],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Ясень обыкновенный, Faxinus excelsior\nЗимостойкое, быстрорастущее дерево с ажурной кроной.\n- Используется для быстрого заполнения пространства, обсадки границ участка, затенения.\n- Обильно плодоносит, плоды - крылатки долго сохраняются на ветвях.",
+  "variants": [
+    {
+      "id": "3822",
+      "label": "3 литра, 80 см",
+      "price": 560,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 80,
+      "spbOnly": false
+    },
+    {
+      "id": "5151",
+      "label": "1,5 литра, 20 - 30 см",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "9058",
+      "label": "Ящик несколько растений",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5512-0.jpg",
+    "img/p/5512-1.jpg",
+    "img/p/5512-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5512-0.jpg",
+    "img/p/t/5512-1.jpg",
+    "img/p/t/5512-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/yasen--1-litr-10---20-sm/",
+  "published": true,
+  "sort": 2770,
+  "seo": {
+    "description": "Классическое парковое дерево с ажурной кроной. - Растет быстро. - Весной обращают на себя внимание черные почки с бархатистым опушением, а с лета - множество семян крылаток, сохраняющихся на дереве до весны. - Исключительно зимостоек. - Хорошее растение, если необходимо быстро нарастить зеленую масс"
+  }
+}

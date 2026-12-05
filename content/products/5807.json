@@ -1,0 +1,48 @@
+{
+  "sku": "5807",
+  "slug": "zhasmin-chubushnik-lavina-philadelphus-hybrida-avalanche-1l-25-30-sm-1-2",
+  "name": "Жасмин, крупноцветковая полумахровая форма",
+  "latin": "",
+  "group": "shrubs",
+  "category": "zhasmin",
+  "genus": "Чубушники (жасмины)",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Красивый устойчивый чубушник (жасмин) с крупными полумахровыми цветами.\n- Продается дешевле, так как неизвестно точное сортовое название.",
+  "variants": [
+    {
+      "id": "9012",
+      "label": "0,8 литра",
+      "price": 360,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8276",
+      "label": "1,9 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5807-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5807-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zhasmin-chubushnik-lavina-philadelphus-hybrida-avalanche-1l-25-30-sm-1-2/",
+  "published": true,
+  "sort": 3550,
+  "seo": {
+    "description": "Красивый устойчивый чубушник (жасмин) с крупными полумахровыми цветами. - Продается дешевле, так как неизвестно точное сортовое название."
+  }
+}

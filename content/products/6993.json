@@ -1,0 +1,62 @@
+{
+  "sku": "6993",
+  "slug": "lileynik_mix",
+  "name": "Набор сортовых лилейников, микс сортов. 3-5 растений в наборе",
+  "latin": "",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": "Лилейник",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Набор лилейников, сотовой микс -\nЛилейник \"Кондилла\", Hemerocallis  \"Condilla\"/\nЛилейник  \"Найт Эмбэс\", Hemerocallis  \"Night Embers\"/\nЛилейник \"Росуиза\", Hemerocallis \"Roswitha\"\nЛилейник Миддендорфа, Нemerocallis middendorfii\nЭлеонора",
+  "variants": [
+    {
+      "id": "8507",
+      "label": "Набор из 3 растений, 2-3 литра (20% скидка)",
+      "price": 1280,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9241",
+      "label": "Набор из 5 растений, 2-3 литра (25 % скидка)",
+      "price": 1980,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9243",
+      "label": "Набор из 10 растений 2 литра (35% скидка)",
+      "price": 3490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6993-0.jpg",
+    "img/p/6993-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6993-0.jpg",
+    "img/p/t/6993-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lileynik_mix/",
+  "published": true,
+  "sort": 7030,
+  "seo": {
+    "description": "Лилейники - сортовой микс для озеленения - Condilla или Night Embers, Лилейник \"Росуиза\", Hemerocallis \"Roswitha,\"Элеоноре\", Hemerocallis \"Eleonore\" \" ."
+  }
+}

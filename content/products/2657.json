@@ -1,0 +1,51 @@
+{
+  "sku": "2657",
+  "slug": "tradeskancija-tradescantia-concord-grape-08-l",
+  "name": "Традесканция Андерсона \"Конкорд Грэйп\", Tradescantia x andersoniana \"Concord Grape\",",
+  "latin": "Tradescantia x andersoniana \"",
+  "group": "perennials",
+  "category": "tradeskancija",
+  "genus": "Традесканция",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Традесканция, Tradescantia, \"Concord Grape\".\nНеприхотливый и устойчивый красивоцветущий многолетник.\n- Постепенно разрастается в плотную куртину.\n- На цветоносах находятся грозди бутонов, которые постепенно раскрываются.\n- Цветы многочисленные, сине-фиолетовые.\n- В Петербурге зимостойка без укрытия.",
+  "variants": [
+    {
+      "id": "6118",
+      "label": "1,9 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8471",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2657-0.jpg",
+    "img/p/2657-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2657-0.jpg",
+    "img/p/t/2657-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tradeskancija-tradescantia-concord-grape-08-l/",
+  "published": true,
+  "sort": 1090,
+  "seo": {
+    "description": "Зимостойкая традесканция длительного цветения для открытого грунта с сине-фиолетовыми цветами. - Цветение начинается в начале июля и продолжается до сентября. - Разрастается за счет образования новых побегов от корня. - Высота 30-40 см. - Может расти в притенении. - Размножается делением весной и ос"
+  }
+}

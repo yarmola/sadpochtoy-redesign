@@ -1,0 +1,57 @@
+{
+  "sku": "6148",
+  "slug": "dyoren-suprotivnolistnyy-cornus-alternifolia",
+  "name": "Дёрен или свидина супротивнолистный",
+  "latin": "Cornus alternifolia",
+  "group": "shrubs",
+  "category": "deren",
+  "genus": null,
+  "collections": [
+    "big",
+    "new",
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Дёрен или свидина супротивнолистный, Cornus alternifolia\nРедкий американский вид дёрена, отличающийся оригинальными строением и эффектной осенней окраской.\n- Исходное растение происходит из Петрозаводска, расположенного на 450 км севернее Петербурга.\n- Цветки белые, в щитковых соцветиях, плоды - сине-фиолетовые ягоды с семенем внутри.",
+  "variants": [
+    {
+      "id": "5895",
+      "label": "0,8 литр, 25 см",
+      "price": 750,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "7603",
+      "label": "10 литров, 80 см, только Петербург",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 80,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6148-0.jpg",
+    "img/p/6148-1.jpg",
+    "img/p/6148-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6148-0.jpg",
+    "img/p/t/6148-1.jpg",
+    "img/p/t/6148-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/dyoren-suprotivnolistnyy-cornus-alternifolia/",
+  "published": true,
+  "sort": 4690,
+  "seo": {
+    "description": "Редкий цветущий кустарник или многоствольное деревце с оригинальным расположением ветвей и эффектной осенней окраской листьев. - Высота в 5 лет 1,5 м. - Ветви образуют горизонтальные ярусы, из-за чего силуэт растения выглядит весьма оригинально. - В начале лета цветет белыми ароматными цветами. - Ос"
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Вяз карликовый \"Жаклин Хиллер\"",
   "latin": "Ulmus minor \"Jacqueline Hillier\"",
   "group": "trees",
-  "category": null,
+  "category": "vjaz",
   "genus": "Вяз",
   "collections": [
     "rare"
@@ -17,7 +17,7 @@
       "label": "0,8 литра, 15-20 см (черенкование 26 года)",
       "price": 2290,
       "oldPrice": null,
-      "stock": 13,
+      "stock": 1,
       "volume": 0.8,
       "height": 20,
       "spbOnly": false

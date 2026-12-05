@@ -1,0 +1,61 @@
+{
+  "sku": "2969",
+  "slug": "vahta-trehlistnaja-ili-trilistnik-vodjanoj-menyanthes-trifoliata-rastenie-vo-mhu-",
+  "name": "Вахта трехлистная или трилистник водяной",
+  "latin": "Menyanthes trifoliata",
+  "group": "perennials",
+  "category": "vahta",
+  "genus": "Вахта",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Любит влагу"
+  ],
+  "description": "Вахта трехлистная или трилистник водяной, Menyanthes trifoliata\nМноголетник для водоемов.\n- Неприхотлива и зимостойка.\n- Растет как на мелководье, где укореняется, так и свободно плавая на глубине.\n- Растет длинными ветвящимися плетями с приподнимающимися концами побегов.",
+  "variants": [
+    {
+      "id": "2683",
+      "label": "Деленка, (упаковано во влажную материю и пакет)",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7338",
+      "label": "Набор из 3 растений, (упаковано во влажную материю и пакет)",
+      "price": 1250,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2969-0.jpg",
+    "img/p/2969-1.jpg",
+    "img/p/2969-2.jpg",
+    "img/p/2969-3.jpg",
+    "img/p/2969-4.jpg",
+    "img/p/2969-5.jpg",
+    "img/p/2969-6.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2969-0.jpg",
+    "img/p/t/2969-1.jpg",
+    "img/p/t/2969-2.jpg",
+    "img/p/t/2969-3.jpg",
+    "img/p/t/2969-4.jpg",
+    "img/p/t/2969-5.jpg",
+    "img/p/t/2969-6.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/vahta-trehlistnaja-ili-trilistnik-vodjanoj-menyanthes-trifoliata-rastenie-vo-mhu-/",
+  "published": true,
+  "sort": 1350,
+  "seo": {
+    "description": "Цветущий зимостойкий многолетник для водоемов. - Абсолютно неприхотлива и зимостойка. Зимует, вмерзая в лед. - Растет везде, где есть вода или сыро: на мелководье, на берегу и на заболоченных участках. - Может расти, свободно плавая на поверхности водоема среди нимфей и кувшинок. - Цветет в начале л"
+  }
+}

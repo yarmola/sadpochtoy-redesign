@@ -1,0 +1,52 @@
+{
+  "sku": "6253",
+  "slug": "lileynik-nayt-embes-",
+  "name": "Лилейник  \"Найт Эмбэс\",",
+  "latin": "Hemerocallis  \"Night Embers\"",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лилейник  \"НАЙТ ЭМБЭС\", Hemerocallis  \"Night Embers\"\n- Цветки на лилейнике распускаются один за другим, сменяя друг друга.\n- Каждый отдельный цветок цветет 1-2 дня, что и определяет народное название лилейника - красоднев.\n- Размножается делением.",
+  "variants": [
+    {
+      "id": "6286",
+      "label": "3 литра",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6287",
+      "label": "6 литров",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6253-0.jpg",
+    "img/p/6253-1.jpg",
+    "img/p/6253-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6253-0.jpg",
+    "img/p/t/6253-1.jpg",
+    "img/p/t/6253-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lileynik-nayt-embes-/",
+  "published": true,
+  "sort": 5040,
+  "seo": {
+    "description": "Махровый, темноокрашенный лилейник с цветками необычной формы. - Округлые лепестки в несколько ярусов. - Тонкая светлая кайма на внутренних лепестках. - Быстро растет. - Зимостоек."
+  }
+}

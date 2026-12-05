@@ -1,0 +1,78 @@
+{
+  "sku": "5304",
+  "slug": "tuja-zapadnaja-spiralevidnaja-forma-thuja-occidentalis-spiralis-3-l-35-45-sm-1",
+  "name": "Туя западная, спиралевидная форма, Thuja occidentalis \"Spiralis\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "trees",
+  "category": "tui",
+  "genus": null,
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Туя западная, спиралевидная форма, Thuja occidentalis.\nСорт туи со спирально закручивающимися побегами.\n- Отличное, устойчивое растение с оригинальным габитусом.\n- Высота в десять лет 3,5-4 метра.",
+  "variants": [
+    {
+      "id": "7439",
+      "label": "2 литра, 50-70 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 70,
+      "spbOnly": false
+    },
+    {
+      "id": "7854",
+      "label": "6 литров, 140-160 см., только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 6,
+      "height": 160,
+      "spbOnly": true
+    },
+    {
+      "id": "9317",
+      "label": "10 литров, 110-130 см,  только Петербург",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 130,
+      "spbOnly": true
+    },
+    {
+      "id": "9318",
+      "label": "10 литров, 170 см, только Петербург",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 170,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5304-0.jpg",
+    "img/p/5304-1.jpg",
+    "img/p/5304-2.jpg",
+    "img/p/5304-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5304-0.jpg",
+    "img/p/t/5304-1.jpg",
+    "img/p/t/5304-2.jpg",
+    "img/p/t/5304-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuja-zapadnaja-spiralevidnaja-forma-thuja-occidentalis-spiralis-3-l-35-45-sm-1/",
+  "published": true,
+  "sort": 2480,
+  "seo": {
+    "description": "Туя со спирально закручивающимися побегами и плотной хвойной массой на этих побегах. Побеги обычной туи выглядят существенно более рыхлыми. - Отличное, устойчивое растение с оригинальной формой побегов и кроны. - Побеги не плоские, как обычно, а их плоскость закручена относительно оси побега. - Крон"
+  }
+}

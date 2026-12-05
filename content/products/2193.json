@@ -1,0 +1,94 @@
+{
+  "sku": "2193",
+  "slug": "siren-marshal-lann-2-goda-meristema-15-25-sm",
+  "name": "Сирень обыкновенная «Маршал Ланн», Siringa vulgaris \"Marechal Lannes\"",
+  "latin": "Siringa vulgaris \"",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Сирень «Маршал Ланн», Siringa vulgaris \"Marechal Lannes\"\nКлассический сорт, которому уже более 100 лет. Создан в 1910 году.\n- Назван в честь популярного во Франции маршала времен Наполеона.\n- Зимостоек в Петербурге.\n- Корнесобственные саженцы.",
+  "variants": [
+    {
+      "id": "8343",
+      "label": "0,8 литр, 20 см",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8804",
+      "label": "0,8 литра 25-35 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8538",
+      "label": "2 литра, 30 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 2,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8803",
+      "label": "2 литра, 50 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "6124",
+      "label": "3 литра, 25 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8802",
+      "label": "3 литра,  30-35 см",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2193-0.jpg",
+    "img/p/2193-1.jpg",
+    "img/p/2193-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2193-0.jpg",
+    "img/p/t/2193-1.jpg",
+    "img/p/t/2193-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-marshal-lann-2-goda-meristema-15-25-sm/",
+  "published": true,
+  "sort": 660,
+  "seo": {
+    "description": "Первоклассный сорт знаменитого французского селекционера Виктора Лемуана с очень крупными и плотными соцветиями. - Цветы полумахровые, очень крупные, до 3,5 см, сиренево-пурпурные, ароматные. - Соцветия 20-25 см, широкие, плотные, тяжелые. - Кусты выше среднего."
+  }
+}

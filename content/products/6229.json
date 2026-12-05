@@ -1,0 +1,50 @@
+{
+  "sku": "6229",
+  "slug": "malina-kumberlend",
+  "name": "Малина черная \"Кумберленд\"",
+  "latin": "",
+  "group": "berries",
+  "category": "malina",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Малина черная \"Кумберленд\"\n- Американский сорт малины, выведенный более 100 лет назад.\n- Не дает корневых отпрысков, размножается укоренением кончиков побегов или черенкованием.\n- Фото с сайта 7dach.ru",
+  "variants": [
+    {
+      "id": "8126",
+      "label": "6 литра, только Петербург",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    },
+    {
+      "id": "8140",
+      "label": "10 литров, только Петербург",
+      "price": 2380,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6229-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6229-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/malina-kumberlend/",
+  "published": true,
+  "sort": 4980,
+  "seo": {
+    "description": "Необычный, черноплодный сорт малины. - Незрелые ягоды - красные, при созревании чернеют. - Ягоды округлые, вес - 2 грамма. - Фото с сайта 7dach.ru"
+  }
+}

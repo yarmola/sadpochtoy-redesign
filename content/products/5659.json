@@ -1,0 +1,57 @@
+{
+  "sku": "5659",
+  "slug": "cheremuha-kolorata-40-60-sm-2-3-litra-1",
+  "name": "Черемуха Маака",
+  "latin": "Padus maackii",
+  "group": "trees",
+  "category": "cheremuha_ph",
+  "genus": "Черемуха",
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Черемуха Маака, Padus maackii\nОтличается от обычной черемухи красивой блестящей корой и стройной шаровидной кроной. Популярна у садовых дизайнеров.\n- Родина - Приморье, Хабаровский Край, Амурская область.\n- Цветет и плодоносит с 7 лет.",
+  "variants": [
+    {
+      "id": "8068",
+      "label": "3 литра, 30 см",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "4715",
+      "label": "10 литров, 220 см, только Петербург",
+      "price": 7480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 220,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5659-0.jpg",
+    "img/p/5659-1.jpg",
+    "img/p/5659-2.jpg",
+    "img/p/5659-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5659-0.jpg",
+    "img/p/t/5659-1.jpg",
+    "img/p/t/5659-2.jpg",
+    "img/p/t/5659-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/cheremuha-kolorata-40-60-sm-2-3-litra-1/",
+  "published": true,
+  "sort": 3180,
+  "seo": {
+    "description": "Отличается от обычной черемухи красивой блестящей корой и стройной шаровидной кроной. - Чаще других черемух используется в озеленении. - Цветет весной белыми цветами в кистях 7-8 см. - Исключительно зимостойка. - Рекомендована ГБС РАН для озеленения Москвы."
+  }
+}

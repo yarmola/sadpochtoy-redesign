@@ -1,0 +1,45 @@
+{
+  "sku": "5839",
+  "slug": "astra-nizkoroslaya-forma-2",
+  "name": "Астра темно-сиреневая, среднерослая",
+  "latin": "",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра кустовая высота 50-60 см.\n- Цветет сентябрь-октябрь.\n- Цветы темно-сиреневые с желтой серединкой, диаметр 3-4 см.",
+  "variants": [
+    {
+      "id": "5225",
+      "label": "2 литра",
+      "price": 210,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5226",
+      "label": "6 литров",
+      "price": 360,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-nizkoroslaya-forma-2/",
+  "published": true,
+  "sort": 3710,
+  "seo": {
+    "description": "Неприхотливая бордовая астра."
+  }
+}

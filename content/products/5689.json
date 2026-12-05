@@ -1,0 +1,49 @@
+{
+  "sku": "5689",
+  "slug": "3450-1",
+  "name": "Жимолость садовая «Нижегородская ранняя»",
+  "latin": "",
+  "group": "berries",
+  "category": "zhimolost-sadovaja",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Жимолость садовая «Нижегородская ранняя»\nРанний сорт садовой жимолости. Опылитель для других сортов.",
+  "variants": [
+    {
+      "id": "4612",
+      "label": "1 литр, 45 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 45,
+      "spbOnly": false
+    },
+    {
+      "id": "4613",
+      "label": "3 литра, 60 см., плодоносящая",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5689-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5689-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3450-1/",
+  "published": true,
+  "sort": 3360,
+  "seo": {
+    "description": "Ранний сорт. Удлиненная ягода, невысокий куст - около 1,5 м. Опылитель для других сортов жимолости."
+  }
+}

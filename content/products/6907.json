@@ -1,0 +1,71 @@
+{
+  "sku": "6907",
+  "slug": "klen-ostrolistnyy-pestrolistnyy-",
+  "name": "Клен остролистный, местная пестролистная форма",
+  "latin": "Acer platanoides variegatum",
+  "group": "trees",
+  "category": "kleny",
+  "genus": null,
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Клен остролистный, Acer platanoides\nВариегатная форма традиционного паркового растения с изящными пятипалыми листьями и изумительными осенними красками.\n- Красиво выглядит осенью и во время весеннего цветения.\n- Саженцы выращены из семян с дерева, растущего в Петербурге.",
+  "variants": [
+    {
+      "id": "8096",
+      "label": "0,8 литра, 10 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "8097",
+      "label": "1,6 литра, 20 см",
+      "price": 1890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.6,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "9296",
+      "label": "6 литров, 55 см",
+      "price": 2680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 55,
+      "spbOnly": false
+    },
+    {
+      "id": "9297",
+      "label": "6 литров, 90 см",
+      "price": 3290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 90,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6907-0.jpg",
+    "img/p/6907-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6907-0.jpg",
+    "img/p/t/6907-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-ostrolistnyy-pestrolistnyy-/",
+  "published": true,
+  "sort": 6750,
+  "seo": {
+    "description": "Пестролистная форма классического садового клена с ажурными пяти-семипалыми \"кленовыми\" листьями. - Устойчивое и неприхотливое декоративное растение, растет и плодоносит в Петербурге в ботаническом саду. - Цветет в мае, одновременно с распусканием листьев. - Осенью листва окрашивается в разнообразны"
+  }
+}

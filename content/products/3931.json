@@ -1,0 +1,48 @@
+{
+  "sku": "3931",
+  "slug": "rododendron-listopadnyj-golden-lajts-rhododendron-golden-lights-meristema-1-15-litra-60-80-sm",
+  "name": "Рододендрон листопадный \"Голден Лайтс\"  (\"Golden Lights\")",
+  "latin": "Golden Lights\"",
+  "group": "shrubs",
+  "category": "rododendrony",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Рододендрон листопадный \"Голден Лайтc\", Rhododendron \"Golden Lights\"\nЗимостойкий листопадный гибридный рододендрон.",
+  "variants": [
+    {
+      "id": "3389",
+      "label": "1,5 литра, 20-25 см,  меристема",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "4728",
+      "label": "2  литра,  меристема",
+      "price": 1790,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3931-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3931-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rododendron-listopadnyj-golden-lajts-rhododendron-golden-lights-meristema-1-15-litra-60-80-sm/",
+  "published": true,
+  "sort": 2210,
+  "seo": {
+    "description": "Зимостойкий листопадный гибридный рододендрон. - Принадлежит к серии зимостойких рододендронов \"Lights\", полученной американскими селекционерами. - Цветки желто-оранжевые, обильные. - Может расти в полутени. - Как и для других рододендронов, рекомендуется мульчирование на зиму. - Растет на слабокисл"
+  }
+}

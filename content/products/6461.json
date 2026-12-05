@@ -1,0 +1,54 @@
+{
+  "sku": "6461",
+  "slug": "astra-kustarnikovaya-jenny",
+  "name": "Астра кустарниковая \"Дженни\", Aster dumosus \"Jenny\"",
+  "latin": "Aster dumosus \"",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра кустарниковая \"Дженни\", Aster dumosus \"Jenny\"\nНадежная, компактная махровая зимостойкая астра не требующая подвязки.\n- Высокая зимостойкость.\n- Длительно сохраняется в срезке.",
+  "variants": [
+    {
+      "id": "7475",
+      "label": "1,5 литра,",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6826",
+      "label": "2 литра,",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6461-0.jpg",
+    "img/p/6461-1.jpg",
+    "img/p/6461-2.jpg",
+    "img/p/6461-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6461-0.jpg",
+    "img/p/t/6461-1.jpg",
+    "img/p/t/6461-2.jpg",
+    "img/p/t/6461-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-kustarnikovaya-jenny/",
+  "published": true,
+  "sort": 5650,
+  "seo": {
+    "description": "Невысокая, компактная астра с красными махровыми цветами и шаровидной формой куста. - Высота - 40-50 см - Хорошо ветвится, образует густой, крепкий кустик, не требующий подвязки. - Обильно цветет. - В Петербурге зимует без укрытия."
+  }
+}

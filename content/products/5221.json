@@ -4,7 +4,7 @@
   "name": "Вяз приземистый, или мелколистный, или ильмовик",
   "latin": "Ulmus pumila",
   "group": "trees",
-  "category": null,
+  "category": "vjaz",
   "genus": "Вяз",
   "collections": [
     "rare",
@@ -18,7 +18,7 @@
       "label": "6 литров, 120-150 см, только Петербург",
       "price": 250,
       "oldPrice": null,
-      "stock": 8,
+      "stock": 1,
       "volume": 6,
       "height": 150,
       "spbOnly": true

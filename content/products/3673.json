@@ -1,0 +1,60 @@
+{
+  "sku": "3673",
+  "slug": "stefanandra-nadrezannolistnaja-stephanandra-incisa-08-l-10-15-sm",
+  "name": "Стефанандра надрезаннолистная",
+  "latin": "Stephanandra incisa",
+  "group": "shrubs",
+  "category": "stefanandra",
+  "genus": "Стефанандра",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Стефанандра надрезаннолистная, Stephanandra incisa.\nНевысокий раскидистый куст с резной, орнаментальной листвой.\n- На фото - куст стефанандры у нас в саду в конце лета - начале осени. Уже проявилось изменение цвета на некоторых ветках.",
+  "variants": [
+    {
+      "id": "6909",
+      "label": "3 литра, 30 см",
+      "price": 1480,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8696",
+      "label": "6 литров, 50 см, только Петербург",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 6,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3673-0.jpg",
+    "img/p/3673-1.jpg",
+    "img/p/3673-2.jpg",
+    "img/p/3673-3.jpg",
+    "img/p/3673-4.jpg",
+    "img/p/3673-5.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3673-0.jpg",
+    "img/p/t/3673-1.jpg",
+    "img/p/t/3673-2.jpg",
+    "img/p/t/3673-3.jpg",
+    "img/p/t/3673-4.jpg",
+    "img/p/t/3673-5.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/stefanandra-nadrezannolistnaja-stephanandra-incisa-08-l-10-15-sm/",
+  "published": true,
+  "sort": 1920,
+  "seo": {
+    "description": "Невысокий цветущий раскидистый куст с дугообразными ветвями и резной, орнаментальной листвой. - Высота в нашем климате - около 1 метра. - Не путать с карликовой формой этой стефанандры - \"Crispa\", высота которой около 0,5 м. - Цветет в первой половине лета. Цветки белые, собраны в густые метельчатые"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "sku": "3148",
+  "slug": "3148",
+  "name": "Жасмин (чубушник) \"Сноубелле\", Phladelphus (Jasmine) x hybrida \"Snowbelle\"",
+  "latin": "Phladelphus",
+  "group": "shrubs",
+  "category": "zhasmin",
+  "genus": "Чубушники (жасмины)",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Жасмин (чубушник) \"Snowbelle\" (Phladelphus (Jasmine) x hybrida \"Snowbelle\")\nМахровый, обильно цветущий сорт чубушника.",
+  "variants": [
+    {
+      "id": "7395",
+      "label": "0,8 литра, 15 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "8984",
+      "label": "0,8 литра, 40 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3148-0.jpg",
+    "img/p/3148-1.jpg",
+    "img/p/3148-2.jpg",
+    "img/p/3148-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3148-0.jpg",
+    "img/p/t/3148-1.jpg",
+    "img/p/t/3148-2.jpg",
+    "img/p/t/3148-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3148/",
+  "published": true,
+  "sort": 1430,
+  "seo": {
+    "description": "Исключительный, обильно цветущий махровый сорт чубушника. - Высота взрослого растения 1 - 1,5 метра. - Цветки махровые, крупные, белые, ароматные. Форма цветка - округлая, отличная от чубушников со \"звездчатыми\" цветами. - Отличается зимостойкостью и неприхотливостью. Хорошо зимует в условиях Северо"
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Бересклет крылатый",
   "latin": "Euonymus alatus",
   "group": "shrubs",
-  "category": null,
+  "category": "beresklety",
   "genus": "Бересклеты",
   "collections": [
     "recommended"
@@ -29,7 +29,7 @@
       "label": "2 литра, 25-30 см",
       "price": 1190,
       "oldPrice": null,
-      "stock": 7,
+      "stock": 1,
       "volume": 2,
       "height": 30,
       "spbOnly": false

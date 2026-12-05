@@ -1,0 +1,49 @@
+{
+  "sku": "6292",
+  "slug": "lozhnyy-samshit-yeysk",
+  "name": "Бересклет вечнозеленый,  японский (предположительно)",
+  "latin": "Euonymus japonica",
+  "group": "shrubs",
+  "category": "beresklety",
+  "genus": "Бересклеты",
+  "collections": [],
+  "tags": [
+    "Вечнозелёное",
+    "Для изгороди"
+  ],
+  "description": "Бересклет вечнозеленый, японский (предположительно), Euonymus japonica",
+  "variants": [
+    {
+      "id": "6445",
+      "label": "1 литр, 15 см",
+      "price": 810,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "6446",
+      "label": "2 литра",
+      "price": 920,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6292-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6292-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lozhnyy-samshit-yeysk/",
+  "published": true,
+  "sort": 5170,
+  "seo": {
+    "description": "Вечнозеленый кустовидный бересклет с зелеными, плотно посаженными листьями. - Как декоративный кустарник используется в степной части Краснодарского края. - Выдерживает зимние температуры, по меньшей мере, до минус 15-20 градусов. - Листья 2,5-3 см, зеленые, плотно следующие на побегах друг за друго"
+  }
+}

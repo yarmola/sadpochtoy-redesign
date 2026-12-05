@@ -1,0 +1,60 @@
+{
+  "sku": "2183",
+  "slug": "lapchatka-kustarnikovaja-tangerie",
+  "name": "Лапчатка кустарниковая  \"Tangerie\", Potentilla fruticosa \"Tangerie\"",
+  "latin": "Potentilla fruticosa \"",
+  "group": "shrubs",
+  "category": "lapchatka",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лапчатка кустарниковая \"Tangerie\", Potentilla fruticosa \"Tangerie\"\nНевысокий густой кустарник, зимостойкий и неприхотливый.\n- Цветет лапчатка на побегах текущего года.\n- Для более пышного цветения рекомендуется рано весной укорачивать побеги на одну треть. Это стимулирует ветвление и делает куст более плотным.",
+  "variants": [
+    {
+      "id": "2337",
+      "label": "0,8 литра, 25 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "6875",
+      "label": "0,8 литра, 70 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 70,
+      "spbOnly": false
+    },
+    {
+      "id": "8686",
+      "label": "6 литров, 55 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 55,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2183-0.jpg",
+    "img/p/2183-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2183-0.jpg",
+    "img/p/t/2183-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lapchatka-kustarnikovaja-tangerie/",
+  "published": true,
+  "sort": 640,
+  "seo": {
+    "description": "Невысокий кустарник с желто-оранжевыми цветами. - Высота - до одного метра. - Обильно цветет желто-оранжевыми цветами. - Длительное цветение. - Цветки довольно крупные - 3 см. - Зимостойка."
+  }
+}

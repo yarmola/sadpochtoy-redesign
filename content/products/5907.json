@@ -1,0 +1,43 @@
+{
+  "sku": "5907",
+  "slug": "tuya-zapadnaya-alba-thuja-occidentalis-alba",
+  "name": "Туя западная \"Альбоспиката\", Thuja occidentalis \"Albospicata\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "trees",
+  "category": "tui",
+  "genus": "Туи, более 3-4 метров",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Туя западная \"Альбо-спиката\", Thuja occidentalis \"Albospicata\"\nТуя с более светлыми кончиками зеленых побегов.",
+  "variants": [
+    {
+      "id": "5554",
+      "label": "0,8 литра, 20-30 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "5655",
+      "label": "0,8 литра, 40-50 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-alba-thuja-occidentalis-alba/",
+  "published": true,
+  "sort": 4090,
+  "seo": {
+    "description": "Невысокая туя с более светлыми кончиками зеленых побегов. - Высота взрослых растений порядка 5 метров. - Крона широко-пирамидальная с распростертыми побегами. - Более светлая окраска кончиков особенно заметна летом и наиболее выражена у молодых растений. - Зимостойка в Петербурге."
+  }
+}

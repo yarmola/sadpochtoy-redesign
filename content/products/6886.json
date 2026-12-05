@@ -1,0 +1,48 @@
+{
+  "sku": "6886",
+  "slug": "rododendron-listopadnyj-golden-lajts-rhododendron-golden-lights-meristema-1-15-litra-60-80-sm-1",
+  "name": "Рододендрон листопадный \"Мандарин Лайтс\",  \"",
+  "latin": "Mandarin Lights\"",
+  "group": "shrubs",
+  "category": "rododendrony",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Рододендрон листопадный \"Мандарин Лайтс\",  \"Mandarin Lights\"\nЗимостойкий листопадный гибридный рододендрон.\n- Сорт 1990 года. Получен в университете Миннесоты.\n- Соцветия из 7-10 цветков размером 5-7 см.\n- Цветение до распускания листьев.",
+  "variants": [
+    {
+      "id": "7944",
+      "label": "1,5 литра, 25-30 см.,  меристема",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "7945",
+      "label": "1,5 литра, 25-30 см., меристема",
+      "price": 1490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6886-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6886-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rododendron-listopadnyj-golden-lajts-rhododendron-golden-lights-meristema-1-15-litra-60-80-sm-1/",
+  "published": true,
+  "sort": 6680,
+  "seo": {
+    "description": "Зимостойкий листопадный гибридный рододендрон из знаменитой серии Northern Lights Series, полученной американскими селекционерами. - Цветки желто-красно-оранжевые, ароматные, цветение обильное. - Высота 1,5 м, рост вертикальный. - Как и для других рододендронов, рекомендуется мульчирование на зиму, "
+  }
+}

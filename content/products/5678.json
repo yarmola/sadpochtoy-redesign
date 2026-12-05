@@ -1,0 +1,49 @@
+{
+  "sku": "5678",
+  "slug": "3876-3-1-1-1",
+  "name": "Ива каларская",
+  "latin": "Salix kalarica",
+  "group": "shrubs",
+  "category": "shrubs-ivy",
+  "genus": null,
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Ива каларская, Salix kalarica\nДругие названия: Salix divaricata ssp. kalarica и Salix pulchra ssp. kalarica\nВидовая ива из горных районов Восточной Сибири, в частности, района озера Байкал.\n- Фото с сайта plant.depo.msu.ru.",
+  "variants": [
+    {
+      "id": "4584",
+      "label": "1 литр, 20-30 см",
+      "price": 810,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "5495",
+      "label": "10 литров, 80 см, только Петербург",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 80,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5678-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5678-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3876-3-1-1-1/",
+  "published": true,
+  "sort": 3290,
+  "seo": {
+    "description": "Редкая видовая ива из горных районов Восточной Сибири, в частности, района озера Байкал. - Относится к карликовым горным ивам. - Высота около метра."
+  }
+}

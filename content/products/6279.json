@@ -4,7 +4,7 @@
   "name": "Голубика садовая \"Блюкроп\"",
   "latin": "Vaccinium corymbosum \"Bluecrop\"",
   "group": "berries",
-  "category": null,
+  "category": "golubika-sadovaya",
   "genus": "Голубика садовая",
   "collections": [],
   "tags": [
@@ -19,7 +19,7 @@
       "label": "1,5 литра, 20-30 см",
       "price": 840,
       "oldPrice": null,
-      "stock": 10,
+      "stock": 1,
       "volume": 1.5,
       "height": 30,
       "spbOnly": false

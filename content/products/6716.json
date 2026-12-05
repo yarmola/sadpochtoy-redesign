@@ -1,0 +1,50 @@
+{
+  "sku": "6716",
+  "slug": "ochitok-euphorbioides",
+  "name": "Очиток живучий молочаевидный, Sedum aizoon \"Euphorbioides\"",
+  "latin": "Sedum aizoon \"",
+  "group": "perennials",
+  "category": "ochitnik",
+  "genus": "Очитки и очитники",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Очиток живучий молочаевидный, Sedum aizoon \"Euphorbioides\"\nПопулярный сорт очитка живучего.\n- Очиток живучий распространен в Сибири, Японии и Китае.",
+  "variants": [
+    {
+      "id": "7642",
+      "label": "1,5 литр",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7643",
+      "label": "3 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6716-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6716-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ochitok-euphorbioides/",
+  "published": true,
+  "sort": 6440,
+  "seo": {
+    "description": "Наиболее привлекательный сорт очитка живучего с оранжево-желтыми цветами, бронзовеющими листьями и темно-красными стеблями. - Высота 30 см. - Цветет во вторую половину лета. - Может расти как на солнце, так и в полутени.. - Зимостоек"
+  }
+}

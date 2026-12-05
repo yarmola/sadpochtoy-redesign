@@ -1,0 +1,48 @@
+{
+  "sku": "3515",
+  "slug": "3515",
+  "name": "Гейхера  «Меркури», Heuchera micrantha “Mercury”",
+  "latin": "Heuchera micrantha “",
+  "group": "perennials",
+  "category": "gejhery",
+  "genus": null,
+  "collections": [
+    "recommended"
+  ],
+  "tags": [],
+  "description": "Гейхера «Меркури» (Heuchera micrantha “Mercury”).\nОчень зимостойкая гейхера с серебристо-белым симметричным узором.\n- Цветоносы у гейхер довольно высокие - 2-3 раза выше листьев. Эта особенность делает посадки гейхер во время цветения и после него еще более декоративными.\n- Хорошо переносит существенное затенение.",
+  "variants": [
+    {
+      "id": "5076",
+      "label": "1 литр",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "3023",
+      "label": "3 литра",
+      "price": 700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3515-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3515-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3515/",
+  "published": true,
+  "sort": 1760,
+  "seo": {
+    "description": "Гейхера с серебристо-белым симметричным узором на зеленых - Этот сорт исключительно устойчив и неприхотлив, он у нас непрерывно растет без проблем уже более десяти лет. - Листья образуют округлую прикорневую розетку. При цветении образуется множество ажурных цветоносов, усыпанных, множеством небольш"
+  }
+}

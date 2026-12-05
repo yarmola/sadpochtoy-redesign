@@ -1,0 +1,55 @@
+{
+  "sku": "6240",
+  "slug": "kizilnik-prizhatyy-dammeri-anastasiya",
+  "name": "Кизильник Даммера",
+  "latin": "Cotoneaster dammeri",
+  "group": "shrubs",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Вечнозелёное"
+  ],
+  "description": "Кизильник Даммера, Cotoneaster dammeri.\nВечнозеленый стелющийся кустарник, который вполне можно выращивать под Петербургом.\n- Светолюбив, но может расти и в полутени.",
+  "variants": [
+    {
+      "id": "8839",
+      "label": "0,8 литра, 15-20 см (черенкование 2024год)",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6246",
+      "label": "0,8 литра, 20-25 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6240-0.jpg",
+    "img/p/6240-1.jpg",
+    "img/p/6240-2.jpg",
+    "img/p/6240-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6240-0.jpg",
+    "img/p/t/6240-1.jpg",
+    "img/p/t/6240-2.jpg",
+    "img/p/t/6240-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kizilnik-prizhatyy-dammeri-anastasiya/",
+  "published": true,
+  "sort": 5010,
+  "seo": {
+    "description": "Вечнозеленый стелющийся кустарник, который вполне можно выращивать под Петербургом. - Высота до 50 см. - Горизонтальные, распростертые, дугообразные, прижимающиеся к земле побеги. - Растет быстро, годовые приросты порядка 50-70 см. - Особую декоративность кизильнику придают блестящие темно-зеленые л"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "sku": "3798",
+  "slug": "pteleja-trehlistnaja-ili-kozhanka-vjazovnk-rtelea-trifoliata-08-litra-15-20-sm",
+  "name": "Птелея трехлистная, или кожанка (вязовник), Рtelea trifoliata",
+  "latin": "Ptelea trifoliata",
+  "group": "shrubs",
+  "category": "kozhanka",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Птелея трехлистная, или кожанка (вязовнк), Рtelea trifoliata.\n- Родина - Северная Америка.",
+  "variants": [
+    {
+      "id": "4691",
+      "label": "0,8 литра",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "3265",
+      "label": "2 литра, 10-15 см, пикировка 2024г",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 2,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "8708",
+      "label": "3 литра, 15-20 см, пикировка 2024г",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 20,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3798-0.jpg",
+    "img/p/3798-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3798-0.jpg",
+    "img/p/t/3798-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pteleja-trehlistnaja-ili-kozhanka-vjazovnk-rtelea-trifoliata-08-litra-15-20-sm/",
+  "published": true,
+  "sort": 2080,
+  "seo": {
+    "description": "Изящный кустарник или невысокое деревце с характерными трехпалыми плотными, \"кожаными\" листьями и плодами - крылатками. - Высота в Петербурге 2-4 метра. - Плоды напоминают плоды вяза, отчего и происходит другое название птелеи - вязовник. - Плоды-крылатки долго сохраняются на ветках. - Для садового "
+  }
+}

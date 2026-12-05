@@ -1,0 +1,50 @@
+{
+  "sku": "6887",
+  "slug": "topol-taisusu-",
+  "name": "Ива",
+  "latin": "Salix",
+  "group": "trees",
+  "category": "ivy",
+  "genus": "Ивы (более 3-4 метров)",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Тополь тайсуси, Populus taisusu",
+  "variants": [
+    {
+      "id": "7965",
+      "label": "1 литр",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7966",
+      "label": "10 литров, 140-160 см, только Петербург",
+      "price": 790,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 160,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6887-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6887-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/topol-taisusu-/",
+  "published": true,
+  "sort": 6690,
+  "seo": {
+    "description": "Ива, полученная из ботанической коллекции, вид которой вызывает сомнения. Это либо очень редкий вид - не удалось найти такой вид ботанических источниках, либо в название вкралась ошибка."
+  }
+}

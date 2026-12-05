@@ -1,0 +1,64 @@
+{
+  "sku": "6607",
+  "slug": "ochitok-zhivuchiy-molochaynyy-sedum-aizoon",
+  "name": "Очиток или седум живучий",
+  "latin": "Sedum aizoon",
+  "group": "perennials",
+  "category": "ochitnik",
+  "genus": "Очитки и очитники",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Очиток или седум живучий, Sedum aizoon\nНеприхотливое растение для цветников.\n- Растет как на солнце, так и в полутени.\n- Размножается семенами и черенкованием.\n- Срезанные в конце лета побеги с плодами используются для зимних букетов.\n- Лекарственное растение.\n- В природе встречается в Сибири, на Дальнем Востоке, Монголии.",
+  "variants": [
+    {
+      "id": "7249",
+      "label": "1,5 литра",
+      "price": 290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8455",
+      "label": "2,5 литра",
+      "price": 340,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8781",
+      "label": "3 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6607-0.jpg",
+    "img/p/6607-1.jpg",
+    "img/p/6607-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6607-0.jpg",
+    "img/p/t/6607-1.jpg",
+    "img/p/t/6607-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ochitok-zhivuchiy-molochaynyy-sedum-aizoon/",
+  "published": true,
+  "sort": 6080,
+  "seo": {
+    "description": "Многолетник с желтыми цветами, образующий плотную подушку из прямых побегов с цветами на конце. Относится к суккулентам. - Высота 25-40 см. - Цветет в июне-июле. - Цветы многочисленные в щитковых соцветиях на коцах побегов. - Зимостоек. - Фото с сайта plantarium.ru. Автор - Валерий Куделя."
+  }
+}

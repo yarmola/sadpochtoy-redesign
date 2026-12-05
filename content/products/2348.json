@@ -1,0 +1,91 @@
+{
+  "sku": "2348",
+  "slug": "snezhnojagodnik-symphoricarpos-albus-25-35-sm",
+  "name": "Снежноягодник белый",
+  "latin": "Symphoricarpos albus",
+  "group": "shrubs",
+  "category": "snezhnoyagodnik",
+  "genus": "Снежноягодник",
+  "collections": [
+    "sale",
+    "sets"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Снежноягодник белый, Symphoricarpos albus .\nЗимостойкое и неприхотливое декоративное растение с многочисленными белыми ягодами.\n- Первое фото Тамары Риб с сайта plantarium.ru.",
+  "variants": [
+    {
+      "id": "2423",
+      "label": "0,8 литр, 30-40 см",
+      "price": 500,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "4700",
+      "label": "2 лира, 45-50 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "8942",
+      "label": "Набор для озеленения, из 5 растений (0,8 литра 30-40 см), 50 % скидка",
+      "price": 1250,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "8940",
+      "label": "Набор для озеленения, из 5 растений (2 литра 45-50 см), 50 % скидка",
+      "price": 1700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "8941",
+      "label": "Набор для озеленения, из 10 растений (2 литра 45-50 см), 55 % скидка",
+      "price": 3060,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2348-0.jpg",
+    "img/p/2348-1.jpg",
+    "img/p/2348-2.jpg",
+    "img/p/2348-3.jpg",
+    "img/p/2348-4.jpg",
+    "img/p/2348-5.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2348-0.jpg",
+    "img/p/t/2348-1.jpg",
+    "img/p/t/2348-2.jpg",
+    "img/p/t/2348-3.jpg",
+    "img/p/t/2348-4.jpg",
+    "img/p/t/2348-5.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/snezhnojagodnik-symphoricarpos-albus-25-35-sm/",
+  "published": true,
+  "sort": 890,
+  "seo": {
+    "description": "Эффектный и популярный у дизайнеров, зимостойкий декоративный кустарник. Название дано из-за белых ягод, украшающих кусты всю зиму. - Высота 1-1,5 метра. - Обильно цветет розовыми цветами. - После цветения образуются множество белых шаровидных плодов, которые очень долго, до конца зимы, сохраняются "
+  }
+}

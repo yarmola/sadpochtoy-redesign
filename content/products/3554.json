@@ -4,7 +4,7 @@
   "name": "Ива лохолистная или лоховидная",
   "latin": "Salix elaeagnos",
   "group": "trees",
-  "category": null,
+  "category": "ivy",
   "genus": null,
   "collections": [
     "rare",
@@ -18,7 +18,7 @@
       "label": "2 литра, 15-25 см",
       "price": 580,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 2,
       "height": 25,
       "spbOnly": false

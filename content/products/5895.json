@@ -1,0 +1,52 @@
+{
+  "sku": "5895",
+  "slug": "5895",
+  "name": "Трициртис широколистный, Тricyrtis latifolia",
+  "latin": "Tricyrtis latifolia",
+  "group": "perennials",
+  "category": "tritsirtis",
+  "genus": "Трициртис",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Трициртис широколистный, Тricyrtis latifolia = Тricyrtis bakeri\nИнтересный цветущий многолетник с цветками, напоминающими цветки орхидеи.\n- Долго цветет за счет постепенного раскрытия многочисленный бутонов и быстро разрастается.",
+  "variants": [
+    {
+      "id": "5520",
+      "label": "0,8 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5521",
+      "label": "1,9 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5895-0.jpg",
+    "img/p/5895-1.jpg",
+    "img/p/5895-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5895-0.jpg",
+    "img/p/t/5895-1.jpg",
+    "img/p/t/5895-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/5895/",
+  "published": true,
+  "sort": 4000,
+  "seo": {
+    "description": "Зимостойкий многолетник с цветами, напоминающими цветы орхидеи. - Высота около полуметра. - Зацветает в середине лета, раньше других видов трициртиса. - Цветы бело-зеленые с темными пятнами, необычной формы, напоминают цветы орхидеи. - Вполне зимостоек в Петербурге."
+  }
+}

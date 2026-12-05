@@ -1,0 +1,52 @@
+{
+  "sku": "5563",
+  "slug": "brunnera-krupnolistnaja-brunnera-macrophylla-04-l-1",
+  "name": "Бруннера крупнолистная, основная форма",
+  "latin": "Brunnera macrophylla",
+  "group": "perennials",
+  "category": "brunery",
+  "genus": "Бруннеры",
+  "collections": [
+    "sale"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Для тени"
+  ],
+  "description": "Бруннера крупнолистная, Brunnera macrophylla.\nМноголетник, хорошо растущий как на солнце, так и в тени.\n- Образует плотный покров, препятствующий росту сорняков.\n- Очень хороша во время цветения. Куртина покрывается \"туманом\" из множества маленьких голубых цветков в ажурных соцветиях.",
+  "variants": [
+    {
+      "id": "3879",
+      "label": "1,5 литра",
+      "price": 360,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7631",
+      "label": "2,4 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.4,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5563-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5563-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/brunnera-krupnolistnaja-brunnera-macrophylla-04-l-1/",
+  "published": true,
+  "sort": 2880,
+  "seo": {
+    "title": "Бруннера крупнолистная «Джек Фрост» (Brunnera macrophylla \"Jack Frost\")",
+    "description": "Многолетнее мощное корневищное растение с красивой розеткой листьев и голубыми цветами. - Хороший кандидат для посадки как в тенистый участок, так и на солнце. - Разрастается в плотные куртины, вытесняя сорняки. - Цветет в конце апреля - в начале мая в течении месяца. Цветы голубые, в ажурных соцвет"
+  }
+}

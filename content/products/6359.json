@@ -1,0 +1,52 @@
+{
+  "sku": "6359",
+  "slug": "barbaris-tunberga-senseyshn",
+  "name": "Барбарис Тунберга \"Сенсэйшн\", Berberis thunbergii \"Sensation\"",
+  "latin": "Berberis thunbergii \"",
+  "group": "shrubs",
+  "category": "barbaris_2l",
+  "genus": "Барбарисы",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Для изгороди"
+  ],
+  "description": "Барбарис Тунберга \"Сенсэйшн\", Berberis thunbergii \"Sensation\"\nНевысокий зимостойкий кустарник с золотистой листвой.\n- Наиболее декоративен при выращивании на полном солнце.\n- Ежегодные приросты 15-20 см.\n- Используется в групповых и одиночных посадках, для создания невысоких живых изгородей.",
+  "variants": [
+    {
+      "id": "6659",
+      "label": "0,8 литра, 10 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "8549",
+      "label": "1,5 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6359-0.jpg",
+    "img/p/6359-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6359-0.jpg",
+    "img/p/t/6359-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/barbaris-tunberga-senseyshn/",
+  "published": true,
+  "sort": 5400,
+  "seo": {
+    "description": "Декоративный кустарник с золотисто-желто-зелеными листьями. - Высота до 1-1,2 метра. - Цвет листвы зависит от освещенности - притенённые части куста более зеленые, а освещенные - золотисто-желтые. - Обильно цветет в начале лета желтыми цветами. - Ягоды красные, удлинённые, съедобные, сохраняются на "
+  }
+}

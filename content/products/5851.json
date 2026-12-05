@@ -1,0 +1,52 @@
+{
+  "sku": "5851",
+  "slug": "astra-novo-angliyskaya-rubinshtats-aster-novae-angliae-rubinschatz",
+  "name": "Астра ново-английская \"Рубинштац\", Aster novae-angliae \"Rubinschatz\"",
+  "latin": "Aster novae-angliae \"",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра ново-английская \"Рубинштац\", Aster novae-angliae \"Rubinschatz\"\nМноголетняя астра с пурпурно-красными махровыми цветами. Зимостойка.\n- Разрастается за счет идущих от корня боковых подземных столонов, прорастающих новыми вертикальными побегами с цветами на вершине.\n- Простейший способ размножения - делением куста - отделение молодых боковых укоренившихся побегов.\n- Относится к ново-английским астрам, которые в свое время были завезены в Европу из Новой Англии, как тогда называли британские колонии в Северной Америке.",
+  "variants": [
+    {
+      "id": "7630",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5305",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5851-0.jpg",
+    "img/p/5851-1.jpg",
+    "img/p/5851-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5851-0.jpg",
+    "img/p/t/5851-1.jpg",
+    "img/p/t/5851-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-novo-angliyskaya-rubinshtats-aster-novae-angliae-rubinschatz/",
+  "published": true,
+  "sort": 3820,
+  "seo": {
+    "description": "Многолетняя астра с пурпурно-красными махровыми цветами. - Высота до 1,2 метра. - Стебли прямые, прочные светло-коричневые. - Цветы пурпурно-красные, махровые, с оранжевой серединкой. - Используется как садовый акцент и для заднего плана цветников. - Вполне зимостойка в Петербурге."
+  }
+}

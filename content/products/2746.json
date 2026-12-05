@@ -1,0 +1,54 @@
+{
+  "sku": "2746",
+  "slug": "skumpija-kozhevennaja-6-l-60-sm",
+  "name": "Скумпия кожевенная или париковое дерево",
+  "latin": "Cotinus coggygria",
+  "group": "shrubs",
+  "category": "skumpiya-kustarnik",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Скумпия кожевенная или париковое дерево, Cotinus coggygria\nДекоративный кустарник c необычным цветением.\n- При цветении разветвленные и ажурные соцветия создают эффект розоватой \"дымки\" или \"парика\" вокруг растения.\n- Данная форма относительно зимостойка, растет в Москве и, тем более, должна подходить и для Петербурга",
+  "variants": [
+    {
+      "id": "8141",
+      "label": "0,8 литра,15 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "6149",
+      "label": "15 литра, 50 см",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 15,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2746-0.jpg",
+    "img/p/2746-1.jpg",
+    "img/p/2746-2.jpg",
+    "img/p/2746-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2746-0.jpg",
+    "img/p/t/2746-1.jpg",
+    "img/p/t/2746-2.jpg",
+    "img/p/t/2746-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/skumpija-kozhevennaja-6-l-60-sm/",
+  "published": true,
+  "sort": 1160,
+  "seo": {
+    "description": "Декоративный кустарник c необычным цветением - соцветия как бы покрывают растение париком и создают эффект \"дымящегося куста\". Отсюда другие названия - париковое дерево и английское Smoke Bush (Дымящийся Куст). - Высота 2-3 метра. - Растет в открытом грунте в ботанических садах Петербурга и Москвы, "
+  }
+}

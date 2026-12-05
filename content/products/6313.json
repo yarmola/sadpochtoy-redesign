@@ -1,0 +1,48 @@
+{
+  "sku": "6313",
+  "slug": "slivo-vishnevyy-gibrid-piramidalnaya_1",
+  "name": "Сливо-вишневый гибрид \"Пирамидальная\"",
+  "latin": "",
+  "group": "berries",
+  "category": "slivo-vishnevye-gibridy",
+  "genus": "Сливо-вишневые гибриды (СВГ)",
+  "collections": [],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Сливо-вишневый гибрид \"Пирамидальная\"\n- Все сливо-вишневые гибриды хорошо взаимно опыляются.\n- Фото с сайта sib-sad.info",
+  "variants": [
+    {
+      "id": "6475",
+      "label": "10 литров 70 (уценка)",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6476",
+      "label": "10 литров 80 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 80,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6313-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6313-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/slivo-vishnevyy-gibrid-piramidalnaya_1/",
+  "published": true,
+  "sort": 5240,
+  "seo": {
+    "description": "Невысокий пирамидальный куст с желто-зелеными плодами. - Плоды крупные, мякоть плода светло-зеленая, сладкая и сочная. - Вступает в плодоношение на 2-3 год. - Практически не болеет и весьма зимостоек. - Для плодоношения необходимо наличие другого сливо-вишневого гибрида."
+  }
+}

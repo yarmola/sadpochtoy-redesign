@@ -1,0 +1,54 @@
+{
+  "sku": "6442",
+  "slug": "rododendron-japonskij-forma-s-lososevymi-cvetami-rhododendron-japonicum-var-saumon-meristema-25-3-litra-15-20-sm-1",
+  "name": "Рододендрон японский",
+  "latin": "Rhododendron japonicum",
+  "group": "shrubs",
+  "category": "rododendrony",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Рододендрон японский, Rhododendron japonicum\nНеприхотливый и зимостойкий листопадный рододендрон.\n- Обильное цветение.\n- Ежегодные приросты - более 10 см.\n- Может расти в полутени.\n- Как и для других рододендронов, рекомендуется  мульчирование на зиму, а первые 1-2 года - укрытие.\n- Растет на слабокислых и нейтральных почвах.\n- У нас в саду японский рододендрон растет уже более 20 лет. Не подмерзает и обильно цветет. На фото цветение именно этого растения.",
+  "variants": [
+    {
+      "id": "6762",
+      "label": "1,5 литра, 15-25 см., меристема",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "6763",
+      "label": "1,5 литра, 25-35 см., меристема",
+      "price": 1490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6442-0.jpg",
+    "img/p/6442-1.jpg",
+    "img/p/6442-2.jpg",
+    "img/p/6442-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6442-0.jpg",
+    "img/p/t/6442-1.jpg",
+    "img/p/t/6442-2.jpg",
+    "img/p/t/6442-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rododendron-japonskij-forma-s-lososevymi-cvetami-rhododendron-japonicum-var-saumon-meristema-25-3-litra-15-20-sm-1/",
+  "published": true,
+  "sort": 5570,
+  "seo": {
+    "description": "Замечательный зимостойкий видовой обильноцветущий листопадный рододендрон. Окраска цветов различна у разных форм. В основном, это различные оттенки красного цвета. - Высота японского рододендрона в Петербурге около 1 метра. С возрастом растет \"вширь\". - Цветение раннее и обильное - до или одновремен"
+  }
+}

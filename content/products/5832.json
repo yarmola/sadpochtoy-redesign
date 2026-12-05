@@ -1,0 +1,46 @@
+{
+  "sku": "5832",
+  "slug": "myata-perechnaya-1",
+  "name": "Мята перечная \"Ментоловая\"",
+  "latin": "Mentha piperita",
+  "group": "perennials",
+  "category": "myata",
+  "genus": "Мята",
+  "collections": [],
+  "tags": [],
+  "description": "Мята перечная \"Ментоловая\", Mentha piperita\nЗимостойкая, быстрорастущая разновидность мяты перечной, отличающаяся особым вкусом за счет существенно большего содержания ментола.",
+  "variants": [
+    {
+      "id": "5215",
+      "label": "0,8 литра",
+      "price": 190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7639",
+      "label": "2,5 литра",
+      "price": 280,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5832-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5832-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/myata-perechnaya-1/",
+  "published": true,
+  "sort": 3650,
+  "seo": {
+    "description": "Мята со вкусом ментола. Разновидность мяты перечной."
+  }
+}

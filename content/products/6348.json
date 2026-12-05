@@ -1,0 +1,58 @@
+{
+  "sku": "6348",
+  "slug": "astra-rozovo-fioletovaya-sortovaya-sort-neizvesten",
+  "name": "Астра розовая, ранняя",
+  "latin": "",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра розовая, многолетняя, ранняя\nРаннецветущая, устойчивая астра.",
+  "variants": [
+    {
+      "id": "6637",
+      "label": "0,8 литра",
+      "price": 260,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6638",
+      "label": "2 литра,  (часть корня копаем)",
+      "price": 320,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9110",
+      "label": "3 литра,  (часть корня копаем)",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6348-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6348-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-rozovo-fioletovaya-sortovaya-sort-neizvesten/",
+  "published": true,
+  "sort": 5340,
+  "seo": {
+    "description": "Многолетняя ранняя устойчивая астра со светло-розовыми цветами. - Высота около 90-120 см. - Зацветает первой из имеющихся у нас астр. - Цветение обильное и продолжительное - с конца августа по октябрь. - Цветы светло-розовые с желтой серединкой. - Зимостойка без укрытия."
+  }
+}

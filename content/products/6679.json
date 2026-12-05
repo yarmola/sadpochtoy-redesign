@@ -1,0 +1,52 @@
+{
+  "sku": "6679",
+  "slug": "lapchatka-grin-karpet",
+  "name": "Спирея японская, \"Грин Карпет\", Spiraea japonica \"Green Carpet\"",
+  "latin": "Spiraea japonica \"",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [],
+  "tags": [
+    "Для изгороди"
+  ],
+  "description": "Спирея японская, \"Грин Карпет\", Spiraea japonica \"Green Carpet\"\nМиниатюрный кустарник с мелкими листьями и расходящимися побегами. Подходит для создания низких плотных ковриков и бордюров и небольших \"шариков\".\n- Не цветет или цветет очень мало.",
+  "variants": [
+    {
+      "id": "7326",
+      "label": "0,8 литра, 15 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "7383",
+      "label": "0,8 литра, 25 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6679-0.jpg",
+    "img/p/6679-1.jpg",
+    "img/p/6679-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6679-0.jpg",
+    "img/p/t/6679-1.jpg",
+    "img/p/t/6679-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lapchatka-grin-karpet/",
+  "published": true,
+  "sort": 6310,
+  "seo": {
+    "description": "Миниатюрный сорт японской спиреи. - Название переводится как \"Зеленый Ковер\". - Высота взрослого растения - 25 см - Ценится за миниатюрность и используется для низких бордюров, в каменистых садиках, для создания низких зеленых ковриков. - Листья мелкие, 1-2 см. - Первое фото с сайта abies-landshaft."
+  }
+}

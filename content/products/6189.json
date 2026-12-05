@@ -1,0 +1,50 @@
+{
+  "sku": "6189",
+  "slug": "floks-metelchatyy-klassik-klassis-phlox-paniculata-classic-cassis",
+  "name": "Флокс метельчатый \"Классик Кассис\", Phlox paniculata \"Classic Cassis\"",
+  "latin": "Phlox paniculata \"",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [],
+  "description": "Флокс метельчатый \"Классик Кассис\", Phlox paniculata \"Classic Cassis\"\nУстойчивый среднерослый флокс с розово-пурпурными цветами.\n- Постепенно разрастается в плотную куртину.\n- Размножается флокс делением куста и черенкованием.",
+  "variants": [
+    {
+      "id": "6017",
+      "label": "0,8 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6018",
+      "label": "1,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6189-0.jpg",
+    "img/p/6189-1.jpg",
+    "img/p/6189-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6189-0.jpg",
+    "img/p/t/6189-1.jpg",
+    "img/p/t/6189-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/floks-metelchatyy-klassik-klassis-phlox-paniculata-classic-cassis/",
+  "published": true,
+  "sort": 4830,
+  "seo": {
+    "description": "Среднерослый флокс сложной окраски с преобладанием розовых и пурпурных цветов. - Куст прямостоячий, компактный, высота 50-70 см. - Средний размер цветка - 2 см. - Цветение - конец июля - начало августа. - Зимостоек в открытом грунте для Петербурга и Москвы (3 зона)."
+  }
+}

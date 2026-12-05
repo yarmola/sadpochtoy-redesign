@@ -4,7 +4,7 @@
   "name": "Аморфа кустарниковая",
   "latin": "Amorpha fruticosa",
   "group": "shrubs",
-  "category": null,
+  "category": "amorfa",
   "genus": "Аморфа",
   "collections": [
     "rare",
@@ -31,7 +31,7 @@
       "label": "0,8 литра 35-45 см",
       "price": 680,
       "oldPrice": null,
-      "stock": 12,
+      "stock": 1,
       "volume": 0.8,
       "height": 45,
       "spbOnly": false
@@ -71,7 +71,7 @@
       "label": "2 литра, 80-90 см, только Петербург",
       "price": 1090,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 2,
       "height": 90,
       "spbOnly": true

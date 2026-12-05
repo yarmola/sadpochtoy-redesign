@@ -1,0 +1,53 @@
+{
+  "sku": "5577",
+  "slug": "el-koljuchaja-golubaja-forma-picea-pungens-glauca-08-l-15-25-sm-1",
+  "name": "Ель голубая или колючая \"Глаука\", Picea pungens «Glauca»",
+  "latin": "Picea pungens «",
+  "group": "trees",
+  "category": "el",
+  "genus": "Ели",
+  "collections": [],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Ель голубая или колючая \"Глаука\", Picea pungens «Glauca»\nПопулярная ель с голубоватой хвоей.",
+  "variants": [
+    {
+      "id": "4076",
+      "label": "1 литр, 15-20 см",
+      "price": 920,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "4077",
+      "label": "3 литра, 30 см",
+      "price": 1420,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5577-0.jpg",
+    "img/p/5577-1.jpg",
+    "img/p/5577-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5577-0.jpg",
+    "img/p/t/5577-1.jpg",
+    "img/p/t/5577-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/el-koljuchaja-golubaja-forma-picea-pungens-glauca-08-l-15-25-sm-1/",
+  "published": true,
+  "sort": 2940,
+  "seo": {
+    "description": "Сизо-голубая форма ели колючей, обычно называется просто \"голубой елью\". Ели именно этой формы растут у Кремлевской стены и внутри Кремля. - Широко используется в озеленении. - Сизо-голубой цвет имеют молодые, однолетние приросты. - Растет быстро. - Вполне зимостойка, устойчива и неприхотлива."
+  }
+}

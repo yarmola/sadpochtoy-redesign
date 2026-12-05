@@ -1,0 +1,55 @@
+{
+  "sku": "5676",
+  "slug": "spireya-berezolistnaya-spiraea-betulifolia-1",
+  "name": "Спирея березолистная \"Тор\", Spiraea betulifolia \"Tor\"",
+  "latin": "Spiraea betulifolia \"",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [
+    "rare",
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Спирея березолистная \"Тор\", Spiraea betulifolia \"Tor\"\nСортовая спирея летнего цветения с компактной кроной.\n- Первое фото с сайта plants.gertens.com",
+  "variants": [
+    {
+      "id": "4576",
+      "label": "0,8 литр, 50-60 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "4577",
+      "label": "2 -3 литра, 40-50 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5676-0.jpg",
+    "img/p/5676-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5676-0.jpg",
+    "img/p/t/5676-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/spireya-berezolistnaya-spiraea-betulifolia-1/",
+  "published": true,
+  "sort": 3270,
+  "seo": {
+    "description": "Новый, пока редко встречающийся шведский сорт летнего цветения. - Интересен густой, компактной кроной и относительно малой высотой - около 1 метра. - Цветет в середине лета на приростах этого года. - Цветы белые. - Находка для небольших композиций и маленьких садиков. - Хорошо стрижется, годится для"
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Аквилегия сибирская",
   "latin": "Aquilegia sibirica",
   "group": "perennials",
-  "category": null,
+  "category": "akvilegija",
   "genus": "Аквилегия",
   "collections": [
     "new",
@@ -21,7 +21,7 @@
       "label": "0,8 литра",
       "price": 390,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 0.8,
       "height": null,
       "spbOnly": false

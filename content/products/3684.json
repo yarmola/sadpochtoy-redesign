@@ -1,0 +1,67 @@
+{
+  "sku": "3684",
+  "slug": "tuja-zapadnaja-olendorffi-thuja-occidentalis-ohlendorffii-08-l-15-25-sm",
+  "name": "Туя западная \"Олендорффи\", \"Ohlendorffii\"",
+  "latin": "Ohlendorffii",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Туя западная \"Олендорффи\", Thuja occidentalis \"Ohlendorffii\"\nОригинальная туя необычного вида.",
+  "variants": [
+    {
+      "id": "3164",
+      "label": "0,8 литра, 20-30 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "4422",
+      "label": "0,8 литра, 35-45 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 45,
+      "spbOnly": false
+    },
+    {
+      "id": "9269",
+      "label": "0,8 литра, 60 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3684-0.jpg",
+    "img/p/3684-1.jpg",
+    "img/p/3684-2.jpg",
+    "img/p/3684-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3684-0.jpg",
+    "img/p/t/3684-1.jpg",
+    "img/p/t/3684-2.jpg",
+    "img/p/t/3684-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuja-zapadnaja-olendorffi-thuja-occidentalis-ohlendorffii-08-l-15-25-sm/",
+  "published": true,
+  "sort": 1960,
+  "seo": {
+    "description": "Оригинальная туя необычного вида с тонкими, нитевидными побегами, что придает изящество и ажурность всему растению. - Высота около 2-3 м. - Ежегодные приросты 10-15 см. - Вполне зимостойка и неприхотлива."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "sku": "6408",
+  "slug": "gortenziya-kiushu-obi",
+  "name": "Гортензия метельчатая \"Киушу\", Hydrangea paniculata \"Kyushu\"",
+  "latin": "Hydrangea paniculata \"",
+  "group": "shrubs",
+  "category": "gortenzija",
+  "genus": "Гортензии",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Гортензия метельчатая \"Киушу\", Hydrangea paniculata \"Kyushu\"\nЗимостойкая гортензия с ароматными цветами.\n- Лучше растет на кислой почве.\n- Предпочтительно солнечное местоположение, хотя возможна и полутень.\n- Зимостойка в Петербурге\n- Размножается черенкованием и делением куста.",
+  "variants": [
+    {
+      "id": "6727",
+      "label": "0,8 литра, 30 см",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "7504",
+      "label": "10 литров, 70 см",
+      "price": 1560,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 70,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6408-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6408-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/gortenziya-kiushu-obi/",
+  "published": true,
+  "sort": 5490,
+  "seo": {
+    "description": "Устойчивая метельчатая гортензия с ароматными цветами. - Высота регулируется обрезкой, без обрезки 2-3 м. - Цветы в пирамидальных соцветиях, сначала белые, а потом постепенно розовеющие. - Цветы ароматные, что редкость для метельчатых гортензий. - Хорошо переносит обрезку, с помощью которой можно ре"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "sku": "6255",
+  "slug": "lileynik-bembu-bleki",
+  "name": "Лилейник \"Бэмбу Блэки\"",
+  "latin": "Hemerocallis \"Bamboo Blacke\"",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лилейник \"Бэмбу блэки\", Hemerocallis \"Bamboo Blacke\"\nПостепенно разрастается, образуя куртину 50-70 см в диаметре.\n- Цветки на лилейнике распускаются один за другим, сменяя друг друга.\n- Каждый отдельный цветок цветет 1-2 дня, что и определяет народное название лилейника - красоднев.\n- Размножается делением.",
+  "variants": [
+    {
+      "id": "8701",
+      "label": "1,9 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6290",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9187",
+      "label": "6 литров",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 6,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6255-0.jpg",
+    "img/p/6255-1.jpg",
+    "img/p/6255-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6255-0.jpg",
+    "img/p/t/6255-1.jpg",
+    "img/p/t/6255-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lileynik-bembu-bleki/",
+  "published": true,
+  "sort": 5060,
+  "seo": {
+    "description": "Высокорослый лилейник с темноокрашенными цветами. - Высокие и устойчивые цветоносы. - Растет быстро. - Зимостоек."
+  }
+}

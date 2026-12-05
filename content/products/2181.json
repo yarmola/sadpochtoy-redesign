@@ -1,0 +1,66 @@
+{
+  "sku": "2181",
+  "slug": "lapchatka-kustarnikovaja-goldfinger-20-30-sm",
+  "name": "Лапчатка кустарниковая \"Голдфингер\", Potentilla fruticosa \"Goldfinger\"",
+  "latin": "Potentilla fruticosa \"",
+  "group": "shrubs",
+  "category": "lapchatka",
+  "genus": null,
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Лапчатка кустарниковая \"Голдфингер (Золотой Палец)\", Potentilla fruticosa \"Goldfinger\".\nНеприхотливый, быстро растущий декоративный кустарник высотой около 1 метра.\n- Рекомендуется ежегодное ранневесеннее укорачивание прошлогодних приростов. Такая обрезка делает куст более плотным и усиливает цветение, так как цветки у лапчатки расположены на концах приростов текущего года.",
+  "variants": [
+    {
+      "id": "6604",
+      "label": "0,8 литра, 15 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "8729",
+      "label": "0,8 литра, 30-35 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8243",
+      "label": "20 литров, 110-120 см, только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 20,
+      "height": 120,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2181-0.jpg",
+    "img/p/2181-1.jpg",
+    "img/p/2181-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2181-0.jpg",
+    "img/p/t/2181-1.jpg",
+    "img/p/t/2181-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lapchatka-kustarnikovaja-goldfinger-20-30-sm/",
+  "published": true,
+  "sort": 630,
+  "seo": {
+    "description": "Прекрасный декоративный кустарник, цветущий обильно и долго. - Куст широкопирамидальной формы, высота 1-1.5 метра. - Отличается от обычной лапчатки размером цветков, которые крупнее примерно в два раза. - Цветы золотисто-желтые, густо рассыпанные по всему растению. - Цветение длительное - с июня до "
+  }
+}

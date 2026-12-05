@@ -4,7 +4,7 @@
   "name": "Рябина белоплодная кашмирская/цвета слоновой кости",
   "latin": "Sorbus cashmiriana/eburnea",
   "group": "trees",
-  "category": null,
+  "category": "ryabiny",
   "genus": "Рябины",
   "collections": [
     "new"
@@ -20,7 +20,7 @@
       "label": "0,8 литра, 15-20 см",
       "price": 680,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 0.8,
       "height": 20,
       "spbOnly": false

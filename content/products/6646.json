@@ -1,0 +1,65 @@
+{
+  "sku": "6646",
+  "slug": "sinyukha-poleponium-polzuchaya-stairway-to-heaven",
+  "name": "Синюха ползучая пестролистная Старвей ту Хевен",
+  "latin": "Polemonium reptans Stairway to Heaven",
+  "group": "perennials",
+  "category": "sinyukha",
+  "genus": "sinyukha",
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Синюха ползучая пестролистная \"Старвей ту Хевен\", Polemonium reptans \"Stairway to Heaven\".\nСимпатичный и зимостойкий многолетник с голубовато-розовыми цветами и бело-зелено-розовыми листьями.\n- Название \"Stairway to Heaven (Лестница в Небо)\" связывают в названием песни группы Led Zeppelin — «Лестница в небо»",
+  "variants": [
+    {
+      "id": "9342",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7292",
+      "label": "1,5 литра",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9446",
+      "label": "2 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6646-0.jpg",
+    "img/p/6646-1.jpg",
+    "img/p/6646-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6646-0.jpg",
+    "img/p/t/6646-1.jpg",
+    "img/p/t/6646-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/sinyukha-poleponium-polzuchaya-stairway-to-heaven/",
+  "published": true,
+  "sort": 6260,
+  "seo": {
+    "description": "Пестролистный зимостойкий многолетник с голубовато-розовыми цветами и зелено-бело-розовыми листьями. - Высота 25-50 см. - Несмотря на видовое название \"ползучая\", растет компактным опрятным кустиком. - Теневынослива, но растет и на солнце. - Зимостойка."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "sku": "2201",
+  "slug": "siren-zhozifleksa-agnes-smit-25-30-sm",
+  "name": "Сирень жозифлекса \"Агнес Смит\", Siringa josiflexa \"Agnes Smiht\"",
+  "latin": "Siringa josiflexa \"",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Сирень джозифлекса \"Агнес Смит\", Siringa josiflexa \"Agnes Smiht\"\nСущественно отличается по виду и сроку цветения от сирени обыкновенной, соцветие выглядит принципиально иначе - легче и изящней.\n- Корнесобственные растения.",
+  "variants": [
+    {
+      "id": "4207",
+      "label": "3 литра, 50 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "8281",
+      "label": "6 литров, 60-80 см, только Петербург",
+      "price": 1890,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 6,
+      "height": 80,
+      "spbOnly": true
+    },
+    {
+      "id": "8617",
+      "label": "12 литров, 90 см, только Петербург",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 12,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2201-0.jpg",
+    "img/p/2201-1.jpg",
+    "img/p/2201-2.jpg",
+    "img/p/2201-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2201-0.jpg",
+    "img/p/t/2201-1.jpg",
+    "img/p/t/2201-2.jpg",
+    "img/p/t/2201-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-zhozifleksa-agnes-smit-25-30-sm/",
+  "published": true,
+  "sort": 680,
+  "seo": {
+    "description": "Гибридная сирень с белыми ароматными цветами. Интересный и достаточно редкий вид сиреней. - Существенно отличается по виду и сроку цветения от сирени обыкновенной. - Цветки у \"Агнес Смит\" - длиннее и тоньше. В результате, соцветие выглядит принципиально иначе - легче и изящней. - Высота 2 - 2,5 м. -"
+  }
+}

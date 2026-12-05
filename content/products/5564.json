@@ -4,7 +4,7 @@
   "name": "Актинидия коломикта, мужские растения",
   "latin": "Actinidia kolomikta",
   "group": "berries",
-  "category": null,
+  "category": "aktinidija",
   "genus": "Актинидия",
   "collections": [
     "recommended"
@@ -21,7 +21,7 @@
       "label": "0,8 литра, 20-25 см",
       "price": 590,
       "oldPrice": null,
-      "stock": 8,
+      "stock": 1,
       "volume": 0.8,
       "height": 25,
       "spbOnly": false
@@ -31,7 +31,7 @@
       "label": "0,8 литр, 30-35 см",
       "price": 640,
       "oldPrice": null,
-      "stock": 10,
+      "stock": 1,
       "volume": 0.8,
       "height": 35,
       "spbOnly": false

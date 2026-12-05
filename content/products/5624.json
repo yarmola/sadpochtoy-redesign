@@ -1,0 +1,62 @@
+{
+  "sku": "5624",
+  "slug": "siren-bogdan-khmelnitskiy",
+  "name": "Сирень обыкновенная \"Богдан Хмельницкий\"",
+  "latin": "",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Сирень обыкновенная \"Богдан Хмельницкий\"\nХорошая, мощная сирень с длительным цветением.\n- Средние сроки цветения.\n- Саженцы корнесобственные.",
+  "variants": [
+    {
+      "id": "6294",
+      "label": "0,8 литра, 30-40 см",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "6376",
+      "label": "2,5 литра, 40-60 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 2.5,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "7867",
+      "label": "6 литров, 45-50 см, только Петербург",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5624-0.jpg",
+    "img/p/5624-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5624-0.jpg",
+    "img/p/t/5624-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-bogdan-khmelnitskiy/",
+  "published": true,
+  "sort": 3080,
+  "seo": {
+    "description": "Махровая сирень с очень крупными розово-сиреневыми цветами и длительным цветением. - Цветы махровые, душистые, сначала беловато-розовые, потом розовые с сиреневым оттенком. Бутоны красновато-розовые. - Соцветия пирамидальные, 20-25 см длиной. - Кусты сильнорослые, пряморастущие."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "sku": "3503",
+  "slug": "buzulnik-uzkogolovchatyj-raketa-ligularia-stenocephala-the-rocket-08-l",
+  "name": "Бузульник узкоголовчатый \"Ракета\", Ligularia stenocephala «The Rocket»",
+  "latin": "Ligularia stenocephala «",
+  "group": "perennials",
+  "category": "buzulnik",
+  "genus": "Бузульники",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Бузульник узкоголовчатый \"Ракета\", Ligularia stenocephala «The Rocket».\nЭффектное растение до 1,5 и более метров высотой с крупными листьями.\n- Подходит для затененных мест.\n- Может расти в переувлажненных местах.",
+  "variants": [
+    {
+      "id": "4030",
+      "label": "3 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8470",
+      "label": "6 литров, только Петербург",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    },
+    {
+      "id": "8863",
+      "label": "12 литров, только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 12,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3503-0.jpg",
+    "img/p/3503-1.jpg",
+    "img/p/3503-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3503-0.jpg",
+    "img/p/t/3503-1.jpg",
+    "img/p/t/3503-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/buzulnik-uzkogolovchatyj-raketa-ligularia-stenocephala-the-rocket-08-l/",
+  "published": true,
+  "sort": 1740,
+  "seo": {
+    "description": "Эффектный высокий цветущий многолетник с крупными красивыми листьями. - Цветы желтые, в больших соцветиях, возвышающихся над листьями. - Цветет во второй половине лета. - Хорошее растение для заднего плана миксбордеров и для посадки в качестве отдельного садового акцента. - В Петербурге зимостоек бе"
+  }
+}

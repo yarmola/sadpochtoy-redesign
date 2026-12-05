@@ -1,0 +1,52 @@
+{
+  "sku": "6169",
+  "slug": "barbaris-tunberga-rouz-glou-berberis-thunbergii-rose-glow-",
+  "name": "Барбарис тунберга \"Роуз Глоу\", Berberis thunbergii \"Rose Glow\"",
+  "latin": "Berberis thunbergii \"",
+  "group": "berries",
+  "category": "barbaris",
+  "genus": "Барбарисы",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Съедобные плоды",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Барбарис тунберга \"Роуз Глоу\", Berberis thunbergii \"Rose Glow\"\nСреднерослый барбарис с пестрой окраской листьев.\n- Наиболее декоративен при выращивании на полном солнце.\n- Ежегодные приросты 10-15 см.\n- Используется в групповых и одиночных посадках, для создания невысоких живых изгородей.",
+  "variants": [
+    {
+      "id": "5922",
+      "label": "0,8 литра, 20 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8546",
+      "label": "",
+      "price": 560,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6169-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6169-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/barbaris-tunberga-rouz-glou-berberis-thunbergii-rose-glow-/",
+  "published": true,
+  "sort": 4770,
+  "seo": {
+    "description": "Декоративный кустарник с пурпурно-белыми пятнистыми листьями. - Раскидистый кустарник высотой 150 см. - Обильно цветет в начале лета. - Цветки красные снаружи и желтые внутри. - Ягоды красные, сохраняются на кусте до поздней осени. - Зимостоек в Петербурге. - Фото с сайта pocvetam.ru"
+  }
+}

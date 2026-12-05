@@ -1,0 +1,48 @@
+{
+  "sku": "6302",
+  "slug": "volodushka-zolotistaya",
+  "name": "Володушка золотистая",
+  "latin": "Bupleurum aureum",
+  "group": "perennials",
+  "category": "volodushka",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Володушка золотистая, Bupleurum aureum",
+  "variants": [
+    {
+      "id": "6463",
+      "label": "0,8 литра",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7436",
+      "label": "3 литра",
+      "price": 1280,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6302-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6302-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/volodushka-zolotistaya/",
+  "published": true,
+  "sort": 5200,
+  "seo": {
+    "description": "Многолетник с желтыми цветами, используется как декоративное и лекарственное растение. - Высота 50-100 см."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "sku": "3450",
+  "slug": "3450",
+  "name": "Жимолость садовая «Фирменная»",
+  "latin": "",
+  "group": "berries",
+  "category": "zhimolost-sadovaja",
+  "genus": null,
+  "collections": [
+    "big",
+    "sale"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Жимолость садовая «Фирменная».\nИнтересный сорт, отличающийся обильным плодоношением.",
+  "variants": [
+    {
+      "id": "9158",
+      "label": "3 литра, 30-35 см, плодоносящая",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8272",
+      "label": "3 литра, 50-65 см., плодоносящая",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 65,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3450-0.jpg",
+    "img/p/3450-1.jpg",
+    "img/p/3450-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3450-0.jpg",
+    "img/p/t/3450-1.jpg",
+    "img/p/t/3450-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3450/",
+  "published": true,
+  "sort": 1700,
+  "seo": {
+    "description": "Интересный сорт, привезенный нами с Урала. Обратил на себя внимание обильным плодоношением и вполне приличным вкусом ягод. - Компактные кусты. - Высокая зимостойкость."
+  }
+}

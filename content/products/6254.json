@@ -1,0 +1,82 @@
+{
+  "sku": "6254",
+  "slug": "lileynik-kondila",
+  "name": "Лилейник \"Кондилла\"",
+  "latin": "Hemerocallis  \"Condilla\"",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лилейник \"Кондилла\", Hemerocallis  \"Condilla\"\nОтличный, устойчивый лилейник с крупными махровыми цветами.\n- Постепенно разрастается, образуя куртину 50-70 см в диаметре.\n- Цветки на лилейнике распускаются один за другим, сменяя друг друга.\n- Каждый отдельный цветок цветет 1-2 дня, что и определяет народное название лилейника - красоднев.\n- Размножается делением.",
+  "variants": [
+    {
+      "id": "9197",
+      "label": "0,8 литра",
+      "price": 380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9365",
+      "label": "1,5 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7900",
+      "label": "1,9 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8774",
+      "label": "2,5-3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8777",
+      "label": "6 литров, только Петербург",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6254-0.jpg",
+    "img/p/6254-1.jpg",
+    "img/p/6254-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6254-0.jpg",
+    "img/p/t/6254-1.jpg",
+    "img/p/t/6254-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lileynik-kondila/",
+  "published": true,
+  "sort": 5050,
+  "seo": {
+    "description": "Густо-махровый устойчивый лилейник с крупными желто-оранжевыми цветами. - Высота 60 см. - Растет быстро, хороший коэффициент размножения и зимостойкость."
+  }
+}

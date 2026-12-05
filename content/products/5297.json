@@ -1,0 +1,105 @@
+{
+  "sku": "5297",
+  "slug": "3037-1-2-1",
+  "name": "Спирея ниппонская",
+  "latin": "Spiraea nipponica",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Спирея ниппонская, Spiraea nipponica\nОтличная спирея весеннего цветения.",
+  "variants": [
+    {
+      "id": "7410",
+      "label": "0,8 литр, 50-60  см",
+      "price": 370,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "3607",
+      "label": "2 литра, 30 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "4217",
+      "label": "2,5-3 литра, 40-60 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "8289",
+      "label": "2,5-3 литра, 80-90 см, только Петербург",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 90,
+      "spbOnly": true
+    },
+    {
+      "id": "7408",
+      "label": "6 литров, 40-45 см, только Петербург",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 6,
+      "height": 45,
+      "spbOnly": true
+    },
+    {
+      "id": "7407",
+      "label": "10 литров, 80-100 см, только Петербург",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 100,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5297-0.jpg",
+    "img/p/5297-1.jpg",
+    "img/p/5297-2.jpg",
+    "img/p/5297-3.jpg",
+    "img/p/5297-4.jpg",
+    "img/p/5297-5.jpg",
+    "img/p/5297-6.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5297-0.jpg",
+    "img/p/t/5297-1.jpg",
+    "img/p/t/5297-2.jpg",
+    "img/p/t/5297-3.jpg",
+    "img/p/t/5297-4.jpg",
+    "img/p/t/5297-5.jpg",
+    "img/p/t/5297-6.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3037-1-2-1/",
+  "published": true,
+  "sort": 2470,
+  "seo": {
+    "description": "Отличная спирея с роскошным весенним цветением. - Высота и диаметр куста - до 1,5–2 метров. - Крона очень густая, шаровидная, с изящно изогнутыми ветвями. - Цветет весной, цветки белые, собраны в крупные, выпуклые щитки около 7 см в диаметре. Цветение обильное и ежегодное. - Растет быстро. - Соверше"
+  }
+}

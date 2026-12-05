@@ -1,0 +1,85 @@
+{
+  "sku": "7060",
+  "slug": "rododendron-sikhotinskiy",
+  "name": "Рододендрон сихотинский",
+  "latin": "Rhododendron sichotense",
+  "group": "shrubs",
+  "category": "rododendrony",
+  "genus": "Рододендроны",
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Рододендрон сихотинский, Rhododendron sichotense\nВидовой полувечнозеленый рододендрон.\n- Эндемик Дальнего Востока, встречается на восточных склонах требта Сихотэ-Алинь.\n- Благополучно растет, например, в Санкт-Петербурге, в парке Лесотехнической Академии, где в возрасте 25 лет имеет высоту до 3 метров.\n- Размножается семенами (не требуют стратификации) и черенкованием.\n- Сеянцы зацветеют в возрасте 5 лет.",
+  "variants": [
+    {
+      "id": "9033",
+      "label": "2,5 литра, 30 см",
+      "price": 2580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "9468",
+      "label": "2,5 литра, 50-55 см",
+      "price": 2740,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2.5,
+      "height": 55,
+      "spbOnly": false
+    },
+    {
+      "id": "9469",
+      "label": "3 литра, 20 см",
+      "price": 2990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "9034",
+      "label": "3 литра, 45 см",
+      "price": 3190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 45,
+      "spbOnly": false
+    },
+    {
+      "id": "9076",
+      "label": "3 литра, 50-60 см",
+      "price": 3480,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7060-0.jpg",
+    "img/p/7060-1.jpg",
+    "img/p/7060-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7060-0.jpg",
+    "img/p/t/7060-1.jpg",
+    "img/p/t/7060-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/rododendron-sikhotinskiy/",
+  "published": true,
+  "sort": 7390,
+  "seo": {
+    "description": "Полувечнозеленый дальневосточный зимостойкий рододендрон с розово-сиреневыми цветами. - Листья на зиму не опадают. Новые листья отрастают после цветения. - Цветет рано весной. Цветы крупные, до 4-6 см в диаметре. - В благоприятных условиях цветет повторно осенью. - Высота 1-3 в зависимости от услови"
+  }
+}

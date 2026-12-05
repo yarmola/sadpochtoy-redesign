@@ -1,0 +1,50 @@
+{
+  "sku": "5828",
+  "slug": "geran-temnaya-geranium-phaeum-samobor-samobor",
+  "name": "Герань темная \"Самобор\", Geranium phaeum, \"Samobor\"",
+  "latin": "Geranium phaeum",
+  "group": "perennials",
+  "category": "geran-otkrytyy-grunt",
+  "genus": "Герань (открытый грунт)",
+  "collections": [],
+  "tags": [],
+  "description": "Герань темная \"Самобор\", Geranium phaeum, \"Samobor\"\nИнтересный корневищный многолетник для открытого грунта с темно-пурпурным рисунком на листьях и бордово-фиолетовыми цветами.\n- Универсальное садовое растение для миксбордеров, рабаток, травянистых бордюров, заполнения пустот в саду.\n- В пейзажных садах - как травянистое растение для открытых мест.\n- Размножается делением.\n- Может длительно расти на одном месте без пересадки.\n- Хорошо растет как на солнце, так и в полутени.\n- Прекрасно растет и без проблем зимует в Петербурге.",
+  "variants": [
+    {
+      "id": "5210",
+      "label": "0,8 литра",
+      "price": 350,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5358",
+      "label": "2 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5828-0.jpg",
+    "img/p/5828-1.jpg",
+    "img/p/5828-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5828-0.jpg",
+    "img/p/t/5828-1.jpg",
+    "img/p/t/5828-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/geran-temnaya-geranium-phaeum-samobor-samobor/",
+  "published": true,
+  "sort": 3640,
+  "seo": {
+    "description": "Герань для открытого грунта с резными, раскрашенными листьями и фиолетовыми цветами. - Высота - около 40 см. - Листья зеленые, с темно-пурпурным рисунком в центре. - Цветы фиолетово-бордовые, возвышающиеся над листьями. - Вполне зимостойка и неприхотлива."
+  }
+}

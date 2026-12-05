@@ -1,0 +1,52 @@
+{
+  "sku": "5181",
+  "slug": "3142-1",
+  "name": "Гортензия метельчатая \"Тардива\", Hydrangea paniculata \"Tardiva\"",
+  "latin": "Hydrangea paniculata \"",
+  "group": "shrubs",
+  "category": "gortenzija",
+  "genus": "Гортензии",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Гортензия метельчатая \"Тардива\", Hydrangea paniculata \"Tardiva\".\nДекоративный кустарник с обильным и длительным цветением.\n- Лучше растет на умеренно кислых почвах.",
+  "variants": [
+    {
+      "id": "9108",
+      "label": "0,8 литра, 10-20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "3491",
+      "label": "0,8 литра, 30-40 см",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5181-0.jpg",
+    "img/p/5181-1.jpg",
+    "img/p/5181-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5181-0.jpg",
+    "img/p/t/5181-1.jpg",
+    "img/p/t/5181-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3142-1/",
+  "published": true,
+  "sort": 2330,
+  "seo": {
+    "description": "Исключительно эффектный декоративный кустарник. Цветение обильное и длительное. - Зацветает несколько позже других сортов, когда другие сорта гортензий уже отцветают. - Высота 1 – 1,5 м. - Цветки кремово-белые, собраны в метельчатые соцветия. - Растет быстро. - Зимостойка."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "sku": "5906",
+  "slug": "tuya-zapadnaya-malonyana-thuja-occidentalis-maloniana",
+  "name": "Туя западная \"Малониана\", Thuja occidentalis \"Maloniana\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "trees",
+  "category": "tui",
+  "genus": "Туи, более 3-4 метров",
+  "collections": [],
+  "tags": [
+    "Хвойное",
+    "Для изгороди"
+  ],
+  "description": "Туя западная \"Малониана\", Thuja occidentalis \"Maloniana\"\nКолоновидная туя с густой зеленой кроной.\n- Туя западная – один из наиболее устойчивых видов туи хорошо приспособленных для выращивания в холодном климате.\n- Туи прекрасно стригутся и хорошо подходят для формирования зеленых изгородей и кулис.",
+  "variants": [
+    {
+      "id": "8828",
+      "label": "0,8 литра, 25-35 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "5553",
+      "label": "0,8 литр,40-50 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5906-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5906-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-malonyana-thuja-occidentalis-maloniana/",
+  "published": true,
+  "sort": 4080,
+  "seo": {
+    "description": "Туя с плотной зеленой хвоей. - Высота в 20 лет 4-5 м. - Крона - почти колоновидная с небольшим расширением внизу. - Растет быстро - годовые приросты 20-30 см. - Зимостойка."
+  }
+}

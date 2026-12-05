@@ -1,0 +1,51 @@
+{
+  "sku": "6152",
+  "slug": "zhimolost-maksimovicha-lonicera-maximowiczii",
+  "name": "Жимолость Максимовича",
+  "latin": "Lonicera maximowiczii",
+  "group": "shrubs",
+  "category": "zhimolost",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Жимолость Максимовича, Lonicera maximowiczii\nЗимостойкий дальневосточный декоративный кустарник летнего цветения.\n- Может использоваться в затененных участках сада.\n- Фото Аллы Куклиной с сайта greeninfo.ru.",
+  "variants": [
+    {
+      "id": "5905",
+      "label": "1 литр, 20-30 см",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "5964",
+      "label": "2 литра, 60 см",
+      "price": 760,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6152-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6152-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zhimolost-maksimovicha-lonicera-maximowiczii/",
+  "published": true,
+  "sort": 4710,
+  "seo": {
+    "description": "Редкий декоративный кустарник с Дальнего Востока. Цветет в середине лета. Обильно плодоносит. Ягоды ярко-красные, расцвечивающие куст в августе-сентябре. - Куст раскидистый, типичная высота 1,5 метра. - Цветы фиолетовые, ягоды ярко-красные, парами в пазухах каждого листа. - Цветы на длинных ножках, "
+  }
+}

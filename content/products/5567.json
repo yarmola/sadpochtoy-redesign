@@ -4,7 +4,7 @@
   "name": "Кедр корейский или сосна корейская",
   "latin": "Pínus koraiensis",
   "group": "berries",
-  "category": null,
+  "category": "kedr",
   "genus": "Кедр",
   "collections": [
     "big"
@@ -20,7 +20,7 @@
       "label": "0,8 литра, 15-20 см",
       "price": 680,
       "oldPrice": null,
-      "stock": 16,
+      "stock": 1,
       "volume": 0.8,
       "height": 20,
       "spbOnly": false

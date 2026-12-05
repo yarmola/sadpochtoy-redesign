@@ -1,0 +1,50 @@
+{
+  "sku": "6252",
+  "slug": "lileynik-rosuiza-",
+  "name": "Лилейник  \"Росуиза\"",
+  "latin": "Hemerocallis \"Roswitha\"",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лилейник \"Росуиза\", Hemerocallis \"Roswitha\"\nМахровый, сложноокрашенный, устойчивый лилейник.\n- Постепенно разрастается, образуя куртину 50-70 см в диаметре.\n- Цветки на лилейнике распускаются один за другим, сменяя друг друга.\n- Размножается делением.",
+  "variants": [
+    {
+      "id": "6284",
+      "label": "2,5 литра",
+      "price": 520,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6285",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6252-0.jpg",
+    "img/p/6252-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6252-0.jpg",
+    "img/p/t/6252-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lileynik-rosuiza-/",
+  "published": true,
+  "sort": 5030,
+  "seo": {
+    "description": "Махровый, обильно цветущий, невысокий лилейник. - Лепестки волнистые, со сложной окраской, меняющейся от кремового, через бордово-фиолетовый, к бело-зеленому. - Зимостоек."
+  }
+}

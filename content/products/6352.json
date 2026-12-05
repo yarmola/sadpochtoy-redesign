@@ -1,0 +1,38 @@
+{
+  "sku": "6352",
+  "slug": "kiparisovik-gorokhoplodnyy-krispa",
+  "name": "Кипарисовик горохоплодный \"Криспа\"",
+  "latin": "",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [],
+  "description": "",
+  "variants": [
+    {
+      "id": "6652",
+      "label": "0,8 литра, 20-25 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "9268",
+      "label": "2 литра, 30-40",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kiparisovik-gorokhoplodnyy-krispa/",
+  "published": false,
+  "sort": 5370
+}

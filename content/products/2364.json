@@ -1,0 +1,70 @@
+{
+  "sku": "2364",
+  "slug": "klen-mono-ili-melkolistnyj-acer-mono-35-50-sm_37",
+  "name": "Клен моно или мелколистный",
+  "latin": "Acer mono",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Клен моно или мелколистный, Acer mono\nДальневосточный клен с небольшими резными листьями.\n- Дерево среднего размера.\n- Красив летом, как все клены с некрупной, орнаментальной листвой и, особенно, хорош осенью.\n- Высота может контролироваться обрезкой.",
+  "variants": [
+    {
+      "id": "2430",
+      "label": "2 литра, 60-75 см",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": 75,
+      "spbOnly": false
+    },
+    {
+      "id": "5104",
+      "label": "3 литра, 30 см",
+      "price": 2390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8850",
+      "label": "3 литра, 75-90 см, только Петербург",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 90,
+      "spbOnly": true
+    },
+    {
+      "id": "8623",
+      "label": "6 литров 90-95 см, только Петербург",
+      "price": 3580,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 6,
+      "height": 95,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2364-0.jpg",
+    "img/p/2364-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2364-0.jpg",
+    "img/p/t/2364-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-mono-ili-melkolistnyj-acer-mono-35-50-sm_37/",
+  "published": true,
+  "sort": 900,
+  "seo": {
+    "description": "Изящное дерево с пятипалыми, «кленовыми» листьями, но в 2-3 раза меньшего размера, чем у обычного (остролистного) клена. - В природе распространен на Дальнем Востоке - в Приморье, Корее, Японии. - Растет относительно быстро. - Цветет при распускании листьев. Цветки желтоватые, ароматные. - Как и дру"
+  }
+}

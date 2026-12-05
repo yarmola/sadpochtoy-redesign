@@ -1,0 +1,63 @@
+{
+  "sku": "5858",
+  "slug": "iva-tselnolistnaya-salix-integra",
+  "name": "Ива цельнолистная (цельная)",
+  "latin": "Salix integra",
+  "group": "shrubs",
+  "category": "shrubs-ivy",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Ива цельнолистная или цельная, Salix integra\nНевысокая, раскидистая видовая дальневосточная ива.\n- Формирует \"правильный\" куст из побегов, растущих из центра.\n- Может формироваться в штамбовой форме.",
+  "variants": [
+    {
+      "id": "5505",
+      "label": "3 литра, 130 см,  только Петербург",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 130,
+      "spbOnly": true
+    },
+    {
+      "id": "7954",
+      "label": "6 литров, 120-140 см, только Петербург",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 6,
+      "height": 140,
+      "spbOnly": true
+    },
+    {
+      "id": "6182",
+      "label": "10 литров, 70 см, только Петербург",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 70,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5858-0.jpg",
+    "img/p/5858-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5858-0.jpg",
+    "img/p/t/5858-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/iva-tselnolistnaya-salix-integra/",
+  "published": true,
+  "sort": 3850,
+  "seo": {
+    "description": "Невысокая дальневосточная ива, формирующая куст правильной формы. - Растет кустом из нескольких прямых ветвей одинаковой длины. - Высота 1 - 2 метра. - Цветет темно-пурпурными ароматными сережкам, в мае, до распускания листьев. Во время цветения растение издает приятный \"гиацинтовый\" аромат. - Годит"
+  }
+}

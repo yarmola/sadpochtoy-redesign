@@ -1,0 +1,65 @@
+{
+  "sku": "5887",
+  "slug": "thuja-occidentalis-aurea",
+  "name": "Туя западная «Золотистая», Thuja occidentalis \"Aurea\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "trees",
+  "category": "tui",
+  "genus": null,
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Туя западная «Золотистая», Thuja occidentalis \"Aurea\"\nФорма с золотистой окраской всей кроны.\n- Зимостойкое и неприхотливое растение.\n- Растет быстро.",
+  "variants": [
+    {
+      "id": "5490",
+      "label": "0,8 литр, 15-20 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "5491",
+      "label": "0,8 литра, 25-35 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "9266",
+      "label": "0,8 литра, 40-50 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5887-0.jpg",
+    "img/p/5887-1.jpg",
+    "img/p/5887-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5887-0.jpg",
+    "img/p/t/5887-1.jpg",
+    "img/p/t/5887-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/thuja-occidentalis-aurea/",
+  "published": true,
+  "sort": 3950,
+  "seo": {
+    "description": "Форма туи, все ветви которой полностью окрашены в золотистый цвет. - Золотистый цвет сохраняется без изменений в течение всего года. - Узкая, пирамидальная крона. - Хорошо растет в Петербурге. - Растет быстро. Ежегодные приросты около 20 см. - Зимостойка и неприхотлива."
+  }
+}

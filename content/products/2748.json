@@ -1,0 +1,52 @@
+{
+  "sku": "2748",
+  "slug": "hosta-kolor-glori-hosta-color-glory-1-l-",
+  "name": "Хоста \" Колор Глори\", Hosta \"Color Glory\", (№1-1)",
+  "latin": "Hosta \"Color Glory\"",
+  "group": "perennials",
+  "category": "hosty",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Хоста \" Колор Глори\", Hosta \"Color Glory\", (№1-1)\nСимпатичная хоста с проявляющимся рисунком в середине темно-зеленого листа.\n- Как и все хосты - это многолетник с мощным зимующим корневищем и ежегодно отрастающей надземной частью.\n- Постепенно разрастаясь, образует плотную многолистовую куртину.\n- Отличное растение для \"подбивки\" более высоких кустов и деревьев.\n- Как почвопокровное растение, хорошо препятствует росту сорняков.",
+  "variants": [
+    {
+      "id": "2585",
+      "label": "1-1,5 литр",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5149",
+      "label": "2-2,5 литра",
+      "price": 650,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2748-0.jpg",
+    "img/p/2748-1.jpg",
+    "img/p/2748-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2748-0.jpg",
+    "img/p/t/2748-1.jpg",
+    "img/p/t/2748-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/hosta-kolor-glori-hosta-color-glory-1-l-/",
+  "published": true,
+  "sort": 1170,
+  "seo": {
+    "description": "Элегантная хоста с проявляющимся рисунком в середине темно-зеленого листа. - Высота - 30 см. - Цветет в середине лета. - Зимостойка. - Хорошо растет в тени."
+  }
+}

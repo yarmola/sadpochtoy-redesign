@@ -1,0 +1,53 @@
+{
+  "sku": "5921",
+  "slug": "pechenochnitsa-blagorodnaya-nepatica-nobilis",
+  "name": "Печеночница благородная, Нepatica nobilis",
+  "latin": "Hepatica nobilis",
+  "group": "perennials",
+  "category": "pechenochnitsa",
+  "genus": "Печеночница",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Печеночница благородная, Нepatica nobilis (Anemone hepatica)\nНизкорослый, красивоцветущий зимостойкий многолетник с розеткой зимующих листьев и голубыми цветами.\n- Цветет очень рано весной.\n- Наиболее просто размножать печеночницу, отделяя боковые розетки с корешками.\n- Лучше растет на кислых почвах.",
+  "variants": [
+    {
+      "id": "6930",
+      "label": "1,5 литра",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5623",
+      "label": "2-2,5 литра",
+      "price": 2190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5921-0.jpg",
+    "img/p/5921-1.jpg",
+    "img/p/5921-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5921-0.jpg",
+    "img/p/t/5921-1.jpg",
+    "img/p/t/5921-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pechenochnitsa-blagorodnaya-nepatica-nobilis/",
+  "published": true,
+  "sort": 4170,
+  "seo": {
+    "description": "Зимостойкий многолетник с розеткой зимующих листьев и голубыми цветами. - Одно из первых растений, зацветающих весной. - Цветение начинается очень рано весной и продолжается примерно три недели. - Цветки нежно-голубые, по 10-20 на одном растении. - Высота - 15 см. - После цветения листья меняются - "
+  }
+}

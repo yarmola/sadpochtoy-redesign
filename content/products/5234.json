@@ -4,7 +4,7 @@
   "name": "Аралия маньчжурская или высокая",
   "latin": "Aralia mangurica = Aralia elata",
   "group": "shrubs",
-  "category": null,
+  "category": "aralija",
   "genus": "Аралия",
   "collections": [
     "rare"
@@ -22,7 +22,7 @@
       "label": "2 литра, 5-10 см",
       "price": 2090,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 2,
       "height": 10,
       "spbOnly": false
@@ -32,7 +32,7 @@
       "label": "1,5 литра, 45 см",
       "price": 2290,
       "oldPrice": null,
-      "stock": 1,
+      "stock": 0,
       "volume": 1.5,
       "height": 45,
       "spbOnly": false
@@ -62,7 +62,7 @@
       "label": "10 литров, 70-90 только Петербург",
       "price": 5580,
       "oldPrice": null,
-      "stock": 2,
+      "stock": 1,
       "volume": 10,
       "height": null,
       "spbOnly": true

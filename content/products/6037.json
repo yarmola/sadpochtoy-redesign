@@ -1,0 +1,50 @@
+{
+  "sku": "6037",
+  "slug": "roza-blue-for-you",
+  "name": "Роза  \"Блю Фо Ю\" (\"Blue For You\")",
+  "latin": "Blue For You\"",
+  "group": "shrubs",
+  "category": "rozy",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Роза  \"Блю Фо Ю\" (\"Blue For You\")\n- Саженцы корнесобственные, получены черенкованием.",
+  "variants": [
+    {
+      "id": "5778",
+      "label": "8 литров, 40-45, только Петербург",
+      "price": 1990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 8,
+      "height": null,
+      "spbOnly": true
+    },
+    {
+      "id": "6298",
+      "label": "10 литров, 60 см, цвела  только Петербург",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 60,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6037-0.jpg",
+    "img/p/6037-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6037-0.jpg",
+    "img/p/t/6037-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/roza-blue-for-you/",
+  "published": true,
+  "sort": 4460,
+  "seo": {
+    "description": "Одна из наиболее \"голубых\" роз. - Куст компактный, ветвистый, с вертикальными побегами. - Высота 60-90 см. - Ароматные цветы. - Хорошая устойчивость к болезням. - В Петербурге зимует с укрытием, обычным для роз."
+  }
+}

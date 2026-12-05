@@ -1,0 +1,50 @@
+{
+  "sku": "5611",
+  "slug": "topol-lavrolistnyy-ropulus-laurifolia-2-litra-60---70-sm-1",
+  "name": "Тополь бальзамический,  Рopulus balsamifera",
+  "latin": "Populus balsamifera",
+  "group": "trees",
+  "category": "topol",
+  "genus": "Тополь",
+  "collections": [
+    "big"
+  ],
+  "tags": [],
+  "description": "Тополь бальзамический, Рopulus balsamifera\nБыстрорастущий и зимостойкий вид тополя с пахучими клейкими почками.\n- Фото Сергея Одинцова с сайта plantarium.ru",
+  "variants": [
+    {
+      "id": "8728",
+      "label": "0,8 литра, 15-25 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "4421",
+      "label": "Тополь Бальзамически 10 литров, 200 см., только Петербург",
+      "price": 100,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 200,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5611-0.jpg",
+    "img/p/5611-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5611-0.jpg",
+    "img/p/t/5611-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/topol-lavrolistnyy-ropulus-laurifolia-2-litra-60---70-sm-1/",
+  "published": true,
+  "sort": 3050,
+  "seo": {
+    "description": "Назван из-за запаха клейких почек, напоминающего запах бальзамических масел. - Растет очень быстро. - Отлично подходит, если нужно быстро \"озеленить\" пустое пространство или закрыться от чего-то. - Обрезка позволяет держать растение в определенных размерах. - Исключительно зимостоек и неприхотлив. -"
+  }
+}

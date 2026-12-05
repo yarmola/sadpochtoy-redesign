@@ -1,0 +1,48 @@
+{
+  "sku": "6109",
+  "slug": "tuya-zapadnaya-vareana-lyutestsens-thuja-occidentalis-wareana-lutescens",
+  "name": "Туя западная \"Вареана Лютесценс\", Thuja occidentalis \"Wareana Lutescens\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": "Туи менее 3-4 метров",
+  "collections": [],
+  "tags": [
+    "Хвойное"
+  ],
+  "description": "Туя западная \"Вареана Лютесценс\", Thuja occidentalis \"Wareana Lutescens\"\nНевысокая туя, полученная из более высокой туи \"Вареана\".\n- Золотистый оттенок более выражен на открытых местах, которые для этой туи предпочтительны.",
+  "variants": [
+    {
+      "id": "5852",
+      "label": "0,8 литра, 30-40 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "7851",
+      "label": "0,8 литра, 50 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6109-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6109-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-vareana-lyutestsens-thuja-occidentalis-wareana-lutescens/",
+  "published": true,
+  "sort": 4580,
+  "seo": {
+    "description": "Невысокая туя с золотисто-зеленой хвоей. - Высота - до 4 метров. - Форма кроны - широкопирамидальная. - Ежегодные приросты до 15 см. - Зимой хвоя приобретает бронзовый оттенок. - Фото с сайта flickr.com"
+  }
+}

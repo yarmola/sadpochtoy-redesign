@@ -1,0 +1,56 @@
+{
+  "sku": "5578",
+  "slug": "kerrija-japonskaja-kerria-japonica-20-40-sm-1",
+  "name": "Керрия  японская, махровая форма, Кerria japonica",
+  "latin": "Kerria japonica",
+  "group": "shrubs",
+  "category": "kerrija",
+  "genus": "Керрия",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Керрия японская, махровая форма, Кerria japonica.\nКрасивоцветущий листопадный кустарник с желтыми махровыми цветами на длинных побегах с изящными, \"гофрированными\" листьями.",
+  "variants": [
+    {
+      "id": "4091",
+      "label": "0,8 литра",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8563",
+      "label": "3 литра",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5578-0.jpg",
+    "img/p/5578-1.jpg",
+    "img/p/5578-2.jpg",
+    "img/p/5578-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5578-0.jpg",
+    "img/p/t/5578-1.jpg",
+    "img/p/t/5578-2.jpg",
+    "img/p/t/5578-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kerrija-japonskaja-kerria-japonica-20-40-sm-1/",
+  "published": true,
+  "sort": 2950,
+  "seo": {
+    "description": "Красивоцветущий листопадный кустарник с длинными побегами и изящными, \"гофрированными\" листьями. - Высота 1-1,5 м. - Листья летом светло-зеленые, осенью ярко-желтые. - Цветет керрия в первой половине лета. Цветы золотисто-желтые, 4.5 см, махровые, душистые. Продолжительность цветения до 25 дней, час"
+  }
+}

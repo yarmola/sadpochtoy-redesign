@@ -1,0 +1,58 @@
+{
+  "sku": "3264",
+  "slug": "tuja-zapadnaja-zolotye-konchiki",
+  "name": "Туя западная \"Золотые кончики\", Thuja occidentalis \"Aurea Spicata\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "trees",
+  "category": "tui",
+  "genus": null,
+  "collections": [
+    "big",
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое"
+  ],
+  "description": "Туя западная «Золотые кончики», Thuja occidentalis \"Aurea Spicata\"\nЗамечательный сорт туи с ярко окрашенными, золотистыми концами ветвей.\n- Хорошо поддается стрижке.\n- Весьма зимостойка и устойчива, не подмерзает и не подгорает. Это именно то, что нужно от растений, которые используются для создания стриженых фигур.",
+  "variants": [
+    {
+      "id": "7508",
+      "label": "0,8 литра, 30-40 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "2849",
+      "label": "0,8 литра, 45-55 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 55,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3264-0.jpg",
+    "img/p/3264-1.jpg",
+    "img/p/3264-2.jpg",
+    "img/p/3264-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3264-0.jpg",
+    "img/p/t/3264-1.jpg",
+    "img/p/t/3264-2.jpg",
+    "img/p/t/3264-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuja-zapadnaja-zolotye-konchiki/",
+  "published": true,
+  "sort": 1530,
+  "seo": {
+    "description": "Быстрорастущая и устойчивая туя с ярко окрашенными, золотистыми концами ветвей. - В отличие от других золотистых форм туи западной, золотистая окраска наблюдается только на концах ветвей с резким переходом к зеленому на всей остальной части ветви. В результате, растение выглядит весьма оригинально. "
+  }
+}

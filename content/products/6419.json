@@ -1,0 +1,46 @@
+{
+  "sku": "6419",
+  "slug": "sliva-dekorativnaya-krasnaya-lenta",
+  "name": "Слива декоративная с пурпурным листом  \"Красная Лента\"",
+  "latin": "Prunus rossica",
+  "group": "shrubs",
+  "category": "sliva-dekorativnaya",
+  "genus": "Слива декоративная",
+  "collections": [
+    "big",
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Слива декоративная с пурпурным листом \"Красная Лента\"",
+  "variants": [
+    {
+      "id": "6738",
+      "label": "0,8 литр, 30-40 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "8238",
+      "label": "6 литров, 65 см, только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 65,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/sliva-dekorativnaya-krasnaya-lenta/",
+  "published": true,
+  "sort": 5510,
+  "seo": {
+    "description": "Декоративная слива, интересная пурпурной листвой и обильным цветением. - Видимо, это сорт сливы русской, которая является сложным гибридом нескольких видов слив. Генетически устойчива, поэтому выделена в отдельный вид"
+  }
+}

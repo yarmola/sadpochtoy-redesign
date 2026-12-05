@@ -1,0 +1,50 @@
+{
+  "sku": "2368",
+  "slug": "buzina-chernaja-laciniata-sambucus-nigra-laciniata",
+  "name": "Бузина черная \"Лациниата\", Sambucus nigra 'Laciniata\"",
+  "latin": "Sambucus nigra '",
+  "group": "shrubs",
+  "category": "buzina",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Бузина черная \"Лациниата\", Sambucus nigra 'Laciniata'.\nБыстрорастущий листопадный кустарник.\n- Цветки белые, в ажурных зонтичных соцветиях.\n- Бузина черная особенно декоративна во время цветения и плодоношения.\n- Цветение в июне – июле. Цветки молочно-белые, душистые, мелкие, собраны в зонтиковидные соцветия.\n- Медонос.\n- Плоды шаровидные, до 0.8 см в диаметре, фиолетово-черные, созревают в августе – сентябре.",
+  "variants": [
+    {
+      "id": "2432",
+      "label": "1 литр, 10 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "7596",
+      "label": "10 литров, 60 см, только Петербург",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 60,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2368-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2368-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/buzina-chernaja-laciniata-sambucus-nigra-laciniata/",
+  "published": true,
+  "sort": 910,
+  "seo": {
+    "description": "Быстрорастущий листопадный кустарник с ажурными, рассеченными листьями. - Листовые пластинки рассечены на узкие полоски, что придает растению \"прозрачный\", ажурный вид. - Цветки белые, в зонтичных соцветиях 10-20 см. - Растет очень быстро. - Теневынослива. - В Петербурге подмерзает, но быстро восста"
+  }
+}

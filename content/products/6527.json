@@ -1,0 +1,58 @@
+{
+  "sku": "6527",
+  "slug": "steblelist-moshchnyy",
+  "name": "Стеблелист мощный",
+  "latin": "Caulophyllum robustum",
+  "group": "perennials",
+  "category": "steblelist",
+  "genus": "steblelist",
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Стеблелист мощный, Caulophyllum robustum\nЭкзотическое растение дальневосточных лесов.\n- Следуя привычным местам произрастения в природе, рекомендутся размещать в при некотором затенении.\n- Размножается семенами, которые при посеве осенью всходят через год. При весеннем посеве требуется специальная четырехэтапная стратификация.",
+  "variants": [
+    {
+      "id": "8516",
+      "label": "0,8 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7138",
+      "label": "1,9 литра",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6527-0.jpg",
+    "img/p/6527-1.jpg",
+    "img/p/6527-2.jpg",
+    "img/p/6527-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6527-0.jpg",
+    "img/p/t/6527-1.jpg",
+    "img/p/t/6527-2.jpg",
+    "img/p/t/6527-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/steblelist-moshchnyy/",
+  "published": true,
+  "sort": 5800,
+  "seo": {
+    "description": "Редкий дальневосточный цветущий многолетник с декоративной листвой и оригинальным общим строением. - Представляет собой прямой одиночный стебель с ажурными листьями, идущий от мощного горизонтального корневища. - Высота 0,5-1,5 метра. - Цветы желтые, в метельчатом соцветии, расположенном на верху ст"
+  }
+}

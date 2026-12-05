@@ -1,0 +1,51 @@
+{
+  "sku": "5385",
+  "slug": "smorodina-chernaja-sokrovishe-40-60-sm-1-1",
+  "name": "Смородина черная \"Лентяй\"",
+  "latin": "",
+  "group": "berries",
+  "category": "smorodina",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Смородина черная \"Лентяй\".\nСреднепоздний десертный сорт черной смородины.\n- Продлевает сезон сбора ягод.\n- Высокая зимостойкость.\n- Хорошая самоплодность - около 40%.",
+  "variants": [
+    {
+      "id": "3695",
+      "label": "1 литр, 20 см",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "4599",
+      "label": "2 литра, 60-75 см",
+      "price": 700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 75,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5385-0.jpg",
+    "img/p/5385-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5385-0.jpg",
+    "img/p/t/5385-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/smorodina-chernaja-sokrovishe-40-60-sm-1-1/",
+  "published": true,
+  "sort": 2630,
+  "seo": {
+    "description": "Десертный, крупноплодный сорт черной смородины. - Районирован по Северо-Западному, Центральному и Волго-Вятскому регионам. - Ягоды крупные - около 2 грамм. Вкус - сладкий, освежающий. Дегустационная оценка - 4,8 балла. - Отличается высокой самоплодностью. - Куст мощный, среднерослый, густой. - Устой"
+  }
+}

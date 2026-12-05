@@ -1,0 +1,52 @@
+{
+  "sku": "5827",
+  "slug": "3409-1-1",
+  "name": "Алыча \"Несмеяна\"",
+  "latin": "",
+  "group": "berries",
+  "category": "alycha",
+  "genus": "Алыча",
+  "collections": [
+    "sale"
+  ],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Алыча \"Несмеяна\".\nРанний, универсальный  сорт алычи с хорошим вкусом плодов.\n- Высокая зимостойкость.\n- Фото с сайтов udec.ru и ВНИИСПК",
+  "variants": [
+    {
+      "id": "5209",
+      "label": "6 литров, 80 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 80,
+      "spbOnly": false
+    },
+    {
+      "id": "5243",
+      "label": "6 литров, 120 см",
+      "price": 980,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 120,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5827-0.jpg",
+    "img/p/5827-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5827-0.jpg",
+    "img/p/t/5827-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3409-1-1/",
+  "published": true,
+  "sort": 3630,
+  "seo": {
+    "description": "Алыча раннего срока созревания, с крупными вкусными плодами."
+  }
+}

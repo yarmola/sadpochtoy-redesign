@@ -1,0 +1,58 @@
+{
+  "sku": "5967",
+  "slug": "osoka-rzhavaya",
+  "name": "Осока ржавопятнистая, пестролистная форма, Сarex siderosticta \"Variegata\"",
+  "latin": "Carex siderosticta \"",
+  "group": "perennials",
+  "category": "osoka",
+  "genus": "Осока",
+  "collections": [],
+  "tags": [],
+  "description": "Осока ржавопятнистая, пестролистная форма, Сarex siderosticta \"Variegata\"\nЗелено-белый пестролистный многолетник, образующий плотные низкие куртины.\n- По виду напоминает небольшие узколистные хосты.\n- Используется для  создания низких бордюров, цветовых пятен и окантовок в садовых композициях.",
+  "variants": [
+    {
+      "id": "5702",
+      "label": "0,8 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9146",
+      "label": "1,5 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8888",
+      "label": "1,9 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5967-0.jpg",
+    "img/p/5967-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5967-0.jpg",
+    "img/p/t/5967-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/osoka-rzhavaya/",
+  "published": true,
+  "sort": 4320,
+  "seo": {
+    "description": "Забавная низкая многолетняя осочка с белыми полосами на широких зеленых листьях. - Устрашающее название обусловлено красноватым цветом молодых листьев весной, что только повышает декоративность растения. - Высота 20-30 см. - Разрастаясь, образует плотную дернинку серебристо-зеленого цвета. - Использ"
+  }
+}

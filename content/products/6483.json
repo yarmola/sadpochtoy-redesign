@@ -1,0 +1,50 @@
+{
+  "sku": "6483",
+  "slug": "stefanandra-krispa-stephanandra-incisa-crispa",
+  "name": "Стефанандра надрезаннолистная \"Криспа\",  Stephanandra incisa \"Crispa\"",
+  "latin": "Stephanandra incisa \"",
+  "group": "shrubs",
+  "category": "stefanandra",
+  "genus": "Стефанандра",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Стефанандра надрезаннолистная \"Криспа\", Stephanandra incisa \"Crispa\"\nКарликовый сорт со слегка курчавой листвой, что и определяет его название.\n- Растет быстро.\n- В Петербурге зимует без укрытия.",
+  "variants": [
+    {
+      "id": "6991",
+      "label": "2 литра, 25 см",
+      "price": 700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "7588",
+      "label": "6 литров, 30 см",
+      "price": 2480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6483-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6483-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/stefanandra-krispa-stephanandra-incisa-crispa/",
+  "published": true,
+  "sort": 5730,
+  "seo": {
+    "description": "Карликовый сорт стефанандры. Плотный, низкий цветущий раскидистый куст с дугообразными ветвями и резной листвой. - Высота 40-60 см. - Цветет в первой половине лета белыми цветами. - Осенью листва становиться красно-оранжевой."
+  }
+}

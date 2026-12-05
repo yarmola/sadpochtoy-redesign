@@ -1,0 +1,73 @@
+{
+  "sku": "6557",
+  "slug": "veronika-koloskovaya-rotfuchs",
+  "name": "Вероника колосковая \"Ротфучс\"",
+  "latin": "Veronica \"Rotfuchs\"",
+  "group": "perennials",
+  "category": "veronika",
+  "genus": "Вероника",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Вероника колосковая \"Ротфучс\", Veronica \"Rotfuchs\"\nХороший, устойчивый сорт с яркими, малиново-розовыми соцветиями.\n- Нетребователен к почве, но предпочитает солнечное местоположение.\n- Вероники колосковые широко распространены как в европейской части России, так и в Сибири, что и определяет их зимостойкость и приспособленность к различным условиям произрастания.",
+  "variants": [
+    {
+      "id": "7179",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8013",
+      "label": "1,9 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8684",
+      "label": "3 литра",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9452",
+      "label": "10 литров",
+      "price": 1560,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6557-0.jpg",
+    "img/p/6557-1.jpg",
+    "img/p/6557-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6557-0.jpg",
+    "img/p/t/6557-1.jpg",
+    "img/p/t/6557-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/veronika-koloskovaya-rotfuchs/",
+  "published": true,
+  "sort": 5880,
+  "seo": {
+    "description": "Эффектный зимостойкий сорт вероники, выделяющийся в цветниках за счет ярких, колышущихся соцветий. Отличное, жизнерадостное растение. - Высота 30-50 см. - Цветы малиново-розовые, в длинных колосовидных соцветиях. - Цветет в начале лета более месяца. - Быстро разрастается и прекрасно зимует."
+  }
+}

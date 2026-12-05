@@ -1,0 +1,64 @@
+{
+  "sku": "6056",
+  "slug": "yablonya-dekorativnaya-linnanmaki",
+  "name": "Яблоня декоративная \"Линнанмаки\"",
+  "latin": "Malus \"Linnanmaki\"",
+  "group": "trees",
+  "category": "jablonja",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Яблоня декоративная \"Линнанмаки\", Malus \"Linnanmaki\"\nДекоративная  яблоня финской селекции с темно-красными полумахровыми цветами и красновато-зелеными листьями.\n- У нас растет с 2015 года, хорошо зимует, цвет, не болеет.",
+  "variants": [
+    {
+      "id": "5885",
+      "label": "0,8 литр, 15-20 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "9135",
+      "label": "0,8 литра, 50 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "6435",
+      "label": "20 литров, 160 см",
+      "price": 2890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 20,
+      "height": 160,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6056-0.jpg",
+    "img/p/6056-1.jpg",
+    "img/p/6056-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6056-0.jpg",
+    "img/p/t/6056-1.jpg",
+    "img/p/t/6056-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/yablonya-dekorativnaya-linnanmaki/",
+  "published": true,
+  "sort": 4500,
+  "seo": {
+    "description": "Декоративная яблоня финской селекции. - Небольшое деревцо, высота 2-4 метра. - Обильно цветет темно-красными цветами на длинных цветоножках. - Листья красновато-зеленые. - Яблоки 1-1,5 см, темные, винно-красные. - Помимо декоративных качеств, полезна как опылитель для других яблонь."
+  }
+}

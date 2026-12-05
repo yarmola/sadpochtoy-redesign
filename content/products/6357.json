@@ -1,0 +1,75 @@
+{
+  "sku": "6357",
+  "slug": "gravilat-rechnoy-ganov",
+  "name": "Гравилат речной или приручейный",
+  "latin": "Geum rivale",
+  "group": "perennials",
+  "category": "gravilat",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Съедобные плоды",
+    "Красиво цветёт"
+  ],
+  "description": "Гравилат речной или приручейный, Geum rivale\nНеприхотливый, цветущий многолетник. Салатное растение.\n- Корневища можно использовать как пряную приправу к пище, подобную гвоздике.\n- Листья съедобны, используются для приготовления салатов.\n- У гравилата два вида листьев - перистые, отрастающие весной и живущие все лето, и простые, которые отрастают к осени и зимуют.",
+  "variants": [
+    {
+      "id": "8119",
+      "label": "1,9 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7990",
+      "label": "2,5 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6925",
+      "label": "3 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9245",
+      "label": "Набор из 3 растений (1,9 литра), скидка 20 %",
+      "price": 1056,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6357-0.jpg",
+    "img/p/6357-1.jpg",
+    "img/p/6357-2.jpg",
+    "img/p/6357-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6357-0.jpg",
+    "img/p/t/6357-1.jpg",
+    "img/p/t/6357-2.jpg",
+    "img/p/t/6357-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/gravilat-rechnoy-ganov/",
+  "published": true,
+  "sort": 5390,
+  "seo": {
+    "description": "Зимостойкий цветущий многолетник. - Высота 40-60 см. - Листья перистые, на длинных черешках, отрастающие от ползучего корневища. - Цветет в начале лета. - Природное растение Северо-Запада и Центральной России, соответственно, совершенно зимостойко. - Листья съедобные, используются для салатов."
+  }
+}

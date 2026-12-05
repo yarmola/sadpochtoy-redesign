@@ -1,0 +1,51 @@
+{
+  "sku": "6567",
+  "slug": "khosta-pacific-blue-edger",
+  "name": "Хоста гибридная Пацифик Блю Эджер",
+  "latin": "Hosta Pacific Blue Edger",
+  "group": "perennials",
+  "category": "hosty",
+  "genus": "Хосты",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Хоста гибридная Пацифик Блю Эджер, Hosta Pacific Blue Edgerid\nНевысокая бордюрная голубая хоста.\n- Быстро нарастает, образуя невысокие округлые кустики-подушки.\n- Неприхотлива и зимостойка.",
+  "variants": [
+    {
+      "id": "7191",
+      "label": "2 литра",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8486",
+      "label": "3 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6567-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6567-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/khosta-pacific-blue-edger/",
+  "published": true,
+  "sort": 5910,
+  "seo": {
+    "description": "Невысокая, голубая бордюрная хоста. - Один из лучших бордюрных сортов. - Высота - до 25см. - Лист плотный, голубовато-зеленый, с восковым налетом. - Обильно цветет, цветки лавандовые. - Быстро разрастается. - Лучше растет в тенистых и полутенистых местах. - Зимостойка. - Фото с сайта botsad.ru"
+  }
+}

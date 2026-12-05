@@ -1,0 +1,45 @@
+{
+  "sku": "6709",
+  "slug": "smorodina-chernaya-belorusskaya-sladkaya-ot-kadantsevoy",
+  "name": "Смородина черная \"Белорусская сладкая\" от Каданцевой",
+  "latin": "",
+  "group": "berries",
+  "category": "smorodina",
+  "genus": "smorodina",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "Описание в работе",
+  "variants": [
+    {
+      "id": "7553",
+      "label": "0,8 литра, 20-30 см",
+      "price": 560,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "9358",
+      "label": "10 литров, 50-70 см,  только Петербург",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 70,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/smorodina-chernaya-belorusskaya-sladkaya-ot-kadantsevoy/",
+  "published": true,
+  "sort": 6410,
+  "seo": {
+    "description": "Описание в работе"
+  }
+}

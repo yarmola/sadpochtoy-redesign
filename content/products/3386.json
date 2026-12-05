@@ -4,7 +4,7 @@
   "name": "Ива гибридная \"Свердловская Извилистая 2\"",
   "latin": "",
   "group": "trees",
-  "category": null,
+  "category": "ivy",
   "genus": null,
   "collections": [
     "recommended"
@@ -20,7 +20,7 @@
       "label": "0,8 литра, 40-50 см",
       "price": 490,
       "oldPrice": null,
-      "stock": 21,
+      "stock": 1,
       "volume": 0.8,
       "height": 50,
       "spbOnly": false

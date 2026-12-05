@@ -1,0 +1,52 @@
+{
+  "sku": "5606",
+  "slug": "podsolnechnik-desyatilepestnyy-helianthus-decapetalus",
+  "name": "Подсолнечник мелкоголовчатый \"Лемон Квин\", Helianthus microcephalus \"Lemon Queen\"",
+  "latin": "Helianthus microcephalus \"",
+  "group": "perennials",
+  "category": "podsolnechnik-mnogoletniy",
+  "genus": "Подсолнечник многолетний",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Подсолнечник мелкоголовчатый или мелкокорзинковый \"Лемон Квин\", Helianthus microcephalus \"Lemon Queen\"\nМноголетнее цветущее растение из Северной Америки.\n- Образует мощный куст, хорошо смотрящийся как отдельное, акцентное растение, так и как задний план для других, более низких цветов.\n- Размножается делением - отделяются переферийные части куста и сажаются на новое место.\n- Делить куст лучше весной до отрастания побегов или в начале осени.",
+  "variants": [
+    {
+      "id": "9028",
+      "label": "0,8 литра",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8965",
+      "label": "1,5 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5606-0.jpg",
+    "img/p/5606-1.jpg",
+    "img/p/5606-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5606-0.jpg",
+    "img/p/t/5606-1.jpg",
+    "img/p/t/5606-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/podsolnechnik-desyatilepestnyy-helianthus-decapetalus/",
+  "published": true,
+  "sort": 3020,
+  "seo": {
+    "description": "Высокий, обильно цветущий многолетник. - Быстро разрастается в мощный куст. - Высота около метра и более. - Отличается длительным и пышным цветением, которое начинается в середине лета. - На каждом из многочисленных стеблей образуется несколько ярко-желтых цветков. - Цветы корзинкой, 5-7 см в диамет"
+  }
+}

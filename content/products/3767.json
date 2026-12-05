@@ -1,0 +1,82 @@
+{
+  "sku": "3767",
+  "slug": "3767",
+  "name": "Дейция Лемуана",
+  "latin": "Deutzia x Lemoinei",
+  "group": "shrubs",
+  "category": "dejcija",
+  "genus": "Дейция",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Дейция Лемуана, Deutzia x Lemoinei.\nЭффектный, надежный, обильноцветущий кустарник.\n- Цветет начиная с конца мая.\n- В Москве, в ГБС в созрасте 40 лет имеет высоту 1,6 м.\n- Используется как одиночно, так и в группе, подходит для нестригущихся зеленых изгородей.",
+  "variants": [
+    {
+      "id": "9157",
+      "label": "0,8 литра, 20-25 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8264",
+      "label": "0,8 литра, 30-40 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "3238",
+      "label": "1,9 литра, 45-55 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": 55,
+      "spbOnly": false
+    },
+    {
+      "id": "9381",
+      "label": "10 литров, 80 см,  только Петербург",
+      "price": 3290,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 80,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3767-0.jpg",
+    "img/p/3767-1.jpg",
+    "img/p/3767-2.jpg",
+    "img/p/3767-3.jpg",
+    "img/p/3767-4.jpg",
+    "img/p/3767-5.jpg",
+    "img/p/3767-6.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3767-0.jpg",
+    "img/p/t/3767-1.jpg",
+    "img/p/t/3767-2.jpg",
+    "img/p/t/3767-3.jpg",
+    "img/p/t/3767-4.jpg",
+    "img/p/t/3767-5.jpg",
+    "img/p/t/3767-6.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3767/",
+  "published": true,
+  "sort": 2010,
+  "seo": {
+    "description": "Зимостойкая дейция с совершенно роскошным цветением. На фото эта дейция в ботсаду Петербурга. - Гибрид двух видовых дейций - дейции изящной и дейции мелкоцветной, gracilis x parviflora. - По срокам цветения опережает другие виды дейций. - Цветет обильно и продолжительно. Цветы снежно-белые в соцвети"
+  }
+}

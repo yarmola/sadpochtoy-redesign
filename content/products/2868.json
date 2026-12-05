@@ -4,7 +4,7 @@
   "name": "Ива ломкая, форма \"Самостригущаяся\" или \"Буллата\"",
   "latin": "Salix fragilis \"Bullata\"",
   "group": "trees",
-  "category": null,
+  "category": "ivy",
   "genus": null,
   "collections": [
     "recommended"
@@ -19,7 +19,7 @@
       "label": "3 литра, 50-70 см",
       "price": 690,
       "oldPrice": null,
-      "stock": 9,
+      "stock": 1,
       "volume": 3,
       "height": 70,
       "spbOnly": false

@@ -1,0 +1,53 @@
+{
+  "sku": "6934",
+  "slug": "ptitsemlechnik-krupnyy-ornithogalum-magnum",
+  "name": "Птицемлечник крупный",
+  "latin": "Ornithogalum magnum",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Птицемлечник крупный, Ornithogalum magnum\nЛуковичный многолетник, формирующий высокие кистевидные соцветия с белыми звездчатыми цветами.\n- В природе встречается на Кавказе.\n- В выращивании неприхотлив, размножается за счет самопроизвольного деления луковицы.\n- Луковицы некрупные, примерно 2 см в диаметре.\n- Соцветия пирамидальные, 20-25 см.",
+  "variants": [
+    {
+      "id": "8177",
+      "label": "0,8 литра, одна детка",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9112",
+      "label": "1,9 литра детка крупнее",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6934-0.jpg",
+    "img/p/6934-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6934-0.jpg",
+    "img/p/t/6934-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ptitsemlechnik-krupnyy-ornithogalum-magnum/",
+  "published": true,
+  "sort": 6790,
+  "seo": {
+    "description": "Редкий луковичный многолетник, цветущий стройными свечками из белых цветов. - Формирует вертикальные стебли высотой до 50-80 см с небольшими трубчатыми белоснежными звездчатыми цветками. - Цветет поздней весной, цветение длится до четырех недель. - Растет как на солнце, так и в полутени. - В Петербу"
+  }
+}

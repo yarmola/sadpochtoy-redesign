@@ -1,0 +1,51 @@
+{
+  "sku": "5601",
+  "slug": "kariya-serdtsevidnaya-carya-cordiformis",
+  "name": "Кария сердцевидная, сеянцы зимостойкой формы",
+  "latin": "Carya cordiformis",
+  "group": "trees",
+  "category": "kariya",
+  "genus": "Кария",
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Кария сердцевидная, сеянцы зимостойкой формы, Carya cordiformis\nДерево из семейства ореховых. Редкое декоративное коллекционное  растение.",
+  "variants": [
+    {
+      "id": "4350",
+      "label": "3 литра, 30-40 см",
+      "price": 1870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "4351",
+      "label": "10 литров, 130-150 см",
+      "price": 3480,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 150,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5601-0.jpg",
+    "img/p/5601-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5601-0.jpg",
+    "img/p/t/5601-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kariya-serdtsevidnaya-carya-cordiformis/",
+  "published": true,
+  "sort": 2980,
+  "seo": {
+    "description": "Редкое декоративное коллекционное растение из семейсва ореховых. - Родина - Северная Америка. - Огромные листья, похожие на листья других ореховых. - Плоды - орехи, но в пищу не употребляются. - Некоторые формы вполне зимостойки и плодоносят в Петербурге и Москве. - Фото с сайта - www.backyardnature"
+  }
+}

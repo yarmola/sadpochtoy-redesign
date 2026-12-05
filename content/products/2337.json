@@ -1,0 +1,62 @@
+{
+  "sku": "2337",
+  "slug": "hosta-miniatjurnaja-pestrolistnaja-belo-zelenaja-hosta-variegata",
+  "name": "Хоста миниатюрная, пестролистная",
+  "latin": "",
+  "group": "perennials",
+  "category": "hosty",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Хоста миниатюрная, пестролистная, Hosta variegata.\nНевысокая хоста с бело-зеленым волнистым листом. Хорошо подходит для создания оригинального почвопокровного бело-зеленого ковра.\n- Как и все хосты, это многолетник с зимующим корневищем и ежегодно отрастающей надземной частью.\n- Постепенно разрастается за счет новых розеток, образующихся из боковых почек.",
+  "variants": [
+    {
+      "id": "2419",
+      "label": "1-1,5 литр",
+      "price": 370,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7874",
+      "label": "2,5-3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7664",
+      "label": "Набор из 3 растений (0,8-1,5 литр)",
+      "price": 760,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2337-0.jpg",
+    "img/p/2337-1.jpg",
+    "img/p/2337-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2337-0.jpg",
+    "img/p/t/2337-1.jpg",
+    "img/p/t/2337-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/hosta-miniatjurnaja-pestrolistnaja-belo-zelenaja-hosta-variegata/",
+  "published": true,
+  "sort": 880,
+  "seo": {
+    "description": "Невысокая хоста с бело-зеленым волнистым листом. Разрастаясь, образует бело-зеленый участок, непроницаемый для сорняков. - Высота 25-30 см. - Лучше растет и более декоративна на солнце. - Цветет в середине лета. - Вполне зимостойка."
+  }
+}

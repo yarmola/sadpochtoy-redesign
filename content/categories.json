@@ -8,11 +8,1131 @@
       "parent": null
     },
     {
+      "slug": "smorodina",
+      "title": "smorodina",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "ajva-japonskaja",
+      "title": "Айва японская",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "aktinidija",
+      "title": "Актинидия",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "alycha",
+      "title": "Алыча",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "barbaris",
+      "title": "Барбарисы",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "bojaryshnik",
+      "title": "Боярышники",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "vinograd",
+      "title": "Виноград",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "vishnya",
+      "title": "Вишня",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "golubika-sadovaya",
+      "title": "Голубика садовая",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "grusha",
+      "title": "Груша",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "gumi",
+      "title": "Гуми",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "ezhevika",
+      "title": "Ежевика",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "zhimolost-sadovaja",
+      "title": "Жимолости",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "inzhir_or",
+      "title": "Инжир",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "irga",
+      "title": "Ирга",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "kalina",
+      "title": "Калина",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "kedr",
+      "title": "Кедр",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "klyukva",
+      "title": "Клюква",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "knyazhenika",
+      "title": "Княженика",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "kryzhovnik",
+      "title": "Крыжовник",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "limonnik",
+      "title": "Лимонник",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "lokh-zontichnyy",
+      "title": "Лох зонтичный",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "malina",
+      "title": "Малина",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "oblepiha",
+      "title": "Облепиха",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "orehi",
+      "title": "Орехи",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "oreshnik",
+      "title": "Орешник",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "rjabina",
+      "title": "Рябины",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "slivo-vishnevye-gibridy",
+      "title": "Сливо-вишневые гибриды (СВГ)",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "slivy",
+      "title": "Сливы",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "tern",
+      "title": "Тернослива",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "cheremuha",
+      "title": "Черемуха",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
+      "slug": "shelkovitsa",
+      "title": "Шелковица",
+      "icon": "berry",
+      "type": "group",
+      "parent": "berries"
+    },
+    {
       "slug": "perennials",
       "title": "Многолетники",
       "icon": "flower",
       "type": "group",
       "parent": null
+    },
+    {
+      "slug": "iridodiktium",
+      "title": "iridodiktium",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kamnelomka",
+      "title": "kamnelomka",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "sinyukha",
+      "title": "sinyukha",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "steblelist",
+      "title": "steblelist",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "rogoz",
+      "title": "Аир",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "akvilegija",
+      "title": "Аквилегия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "akonit",
+      "title": "Аконит",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "amsoniya",
+      "title": "Амсония",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "anafalis",
+      "title": "Анафалис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "anemona",
+      "title": "Анемона",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "araliya",
+      "title": "Аралия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "arizema",
+      "title": "Аризема",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "astilba",
+      "title": "Астильба",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "astilboides",
+      "title": "Астильбоидес",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "astra",
+      "title": "Астра",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "astrantsiya",
+      "title": "Астранция",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "asfodelyus",
+      "title": "Асфоделюс",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ajuga",
+      "title": "Аюга",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "badan",
+      "title": "Бадан",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "barvinok",
+      "title": "Барвинок",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "bezvremennik",
+      "title": "Безвременник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "belotsvetnik",
+      "title": "Белоцветник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "brimyora",
+      "title": "Бримёра",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "brunery",
+      "title": "Бруннеры",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "buzulnik",
+      "title": "Бузульники",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "valeriana",
+      "title": "Валериана",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "valdshteyniya",
+      "title": "Вальдштейния",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "vahta",
+      "title": "Вахта",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "venechnik",
+      "title": "Венечник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "verbeynik",
+      "title": "Вербейник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "veronika",
+      "title": "Вероника",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "volzhanka",
+      "title": "Волжанка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "volodushka",
+      "title": "Володушка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "galtoniya",
+      "title": "Гальтония",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "gejhery",
+      "title": "Гейхеры или хеухеры",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "geliopsis",
+      "title": "Гелиопсис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "geran-otkrytyy-grunt",
+      "title": "Герань (открытый грунт)",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "giatsinoides",
+      "title": "Гиацинтоидес",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "gilleniya",
+      "title": "Гилления",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "golovchatka",
+      "title": "Головчатка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "gorec",
+      "title": "Горец",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "gravilat",
+      "title": "Гравилат",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "derbejnik",
+      "title": "Дербенник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "dzheffersoniya",
+      "title": "Джефферсония",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ditsentra",
+      "title": "Дицентра",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "dodekateon",
+      "title": "Додекатеон",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "doronikum",
+      "title": "Дороникум",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zantedeskiya",
+      "title": "Зантедеския (калла)",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zigadenus",
+      "title": "Зигаденус",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zlakovye",
+      "title": "Злаковые",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zmeegolovnik",
+      "title": "Змееголовник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zolotarnik",
+      "title": "Золотарник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "iberis",
+      "title": "Иберис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "irisy",
+      "title": "Ирисы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kamassiya",
+      "title": "Камассия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kandyk",
+      "title": "Кандык",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "klematisy",
+      "title": "Клематисы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kolokolchik",
+      "title": "Колокольчик",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kopyten",
+      "title": "Копытень",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "koreopsis",
+      "title": "Кореопсис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kotovnik",
+      "title": "Котовник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "krovokhlebka",
+      "title": "Кровохлебка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kupalnica",
+      "title": "Купальница",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "kupena",
+      "title": "Купена",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "labaznik",
+      "title": "Лабазник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "landysh",
+      "title": "Ландыш",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "liatris",
+      "title": "Лиатрис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "lilejniki",
+      "title": "Лилейник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "likhnis",
+      "title": "Лихнис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "luki",
+      "title": "Луки",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "mannik",
+      "title": "Манник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "mar",
+      "title": "Маргаритка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "medunitsa",
+      "title": "Медуница",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "meum",
+      "title": "Меум",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "miskantus",
+      "title": "Мискантус",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "moliniya",
+      "title": "Молиния",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "molochay",
+      "title": "Молочай",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "monarda",
+      "title": "Монарда",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "muskari",
+      "title": "Мускари",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "myata",
+      "title": "Мята",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "nimfei",
+      "title": "Нимфеи",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ovsyanitsa",
+      "title": "Овсяница",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "orkhidei",
+      "title": "Орхидеи",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "osoka",
+      "title": "Осока",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ochitnik",
+      "title": "Очитки и очитники",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "onokleja",
+      "title": "Папоротники",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "paradiziya",
+      "title": "Парадизия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "pahizandra",
+      "title": "Пахизандра",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "peltefillum",
+      "title": "Пельтефиллум",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "pechenochnitsa",
+      "title": "Печеночница",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "piony",
+      "title": "Пионы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "podofil",
+      "title": "Подофиллы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "podsnezhnik",
+      "title": "Подснежник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "podsolnechnik-mnogoletniy",
+      "title": "Подсолнечник многолетний",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "polyni",
+      "title": "Полыни",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "poskonnik",
+      "title": "Посконник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "primula",
+      "title": "Примула",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "proleska",
+      "title": "Пролеска",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ptitsemlechnik",
+      "title": "Птицемлечник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "pupochnik",
+      "title": "Пупочник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "zlaki",
+      "title": "Райграс",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "re",
+      "title": "Ревень",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "rogoz_1",
+      "title": "Рогоз",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "rodzhersiya",
+      "title": "Роджерсия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "rodiola",
+      "title": "Родиола",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "ryabchik",
+      "title": "Рябчик",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "sinegolovnik",
+      "title": "Синеголовник",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "sineylezis",
+      "title": "Синейлезис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "smilatsina",
+      "title": "Смилацина",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "sofora",
+      "title": "Софора",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "stakhis",
+      "title": "Стахис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "telekiya",
+      "title": "Телекия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "timyan",
+      "title": "Тимьян",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "tradeskancija",
+      "title": "Традесканция",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "tritsirtis",
+      "title": "Трициртис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "tyulpan",
+      "title": "Тюльпан",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "faljaris",
+      "title": "Фалярис",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "fialka",
+      "title": "Фиалка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "fizostegiya",
+      "title": "Физостегия",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "floksy",
+      "title": "Флоксы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "khiastofillum",
+      "title": "Хиастофиллум",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "hosty",
+      "title": "Хосты",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "khokhlatki",
+      "title": "Хохлатки",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "hrizantemy",
+      "title": "Хризантемы",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "cimicifuga",
+      "title": "Цимицифуга",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "chemeritsa",
+      "title": "Чемерица",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "yasenets",
+      "title": "Ясенец",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
+    },
+    {
+      "slug": "yasnotka",
+      "title": "Яснотка",
+      "icon": "flower",
+      "type": "group",
+      "parent": "perennials"
     },
     {
       "slug": "shrubs",
@@ -22,6 +1142,377 @@
       "parent": null
     },
     {
+      "slug": "samshit",
+      "title": "samshit",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "tiss",
+      "title": "tiss",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "akantopanaks",
+      "title": "Акантопанакс",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "akacija",
+      "title": "Акация желтая",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "amorfa",
+      "title": "Аморфа",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "aralija",
+      "title": "Аралия",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "barbaris_2l",
+      "title": "Барбарисы",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "beresklety",
+      "title": "Бересклеты",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "biryuchina",
+      "title": "Бирючина",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "buzina",
+      "title": "Бузина",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "vejgela",
+      "title": "Вейгелы",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "vishni-dekorativnaya",
+      "title": "Вишни декоративные",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "geptakodium",
+      "title": "Гептакодиум",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "gibiskus",
+      "title": "Гибискус",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "gortenzija",
+      "title": "Гортензии",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "dejcija",
+      "title": "Дейция",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "deren",
+      "title": "Дерены",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "diervilla",
+      "title": "Диервилла",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "drok",
+      "title": "Дрок",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "yel",
+      "title": "Ель (до 3-4 м)",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "zhimolost",
+      "title": "Жимолости",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "zveroboy",
+      "title": "Зверобой",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "shrubs-ivy",
+      "title": "Ивы, до 3-4 метров",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kalina-bul-de-nezh",
+      "title": "Калины",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kerrija",
+      "title": "Керрия",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kizilnik",
+      "title": "Кизильник",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kiparisoviki",
+      "title": "Кипарисовики",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kozhanka",
+      "title": "Кожанка",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "kalikarpa",
+      "title": "Красивоплодник",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "lapchatka",
+      "title": "Лапчатки",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "leukotee",
+      "title": "Леукотеэ",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "loh",
+      "title": "Лох",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "magonija",
+      "title": "Магония",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "malina-klen",
+      "title": "Малина-клен",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "mozhzhevelniki",
+      "title": "Можжевельники",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "piony-drevovidnye",
+      "title": "Пионы древовидные",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "puzyreplodnik",
+      "title": "Пузыреплодники",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "rododendrony",
+      "title": "Рододендроны",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "rozy",
+      "title": "Розы",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "sakura-vishnya-melkopilchataya-sady-urala",
+      "title": "Сакура",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "siren",
+      "title": "Сирени",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "skumpiya-kustarnik",
+      "title": "Скумпия",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "sliva-dekorativnaya",
+      "title": "Слива декоративная",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "smorodina-alpijskaja",
+      "title": "Смородина декоративная",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "snezhnoyagodnik",
+      "title": "Снежноягодник",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "spirei",
+      "title": "Спиреи",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "stefanandra",
+      "title": "Стефанандра",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "sumah",
+      "title": "Сумах",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "tuevik",
+      "title": "Туевик",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "tui-nizkie",
+      "title": "Туи менее 3-4 метров",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "forzicija",
+      "title": "Форзиция",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "zhasmin",
+      "title": "Чубушники (жасмины)",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
+      "slug": "eleuterokokk",
+      "title": "Элеутерококк",
+      "icon": "shrub",
+      "type": "group",
+      "parent": "shrubs"
+    },
+    {
       "slug": "trees",
       "title": "Древесные выше 3–4 м",
       "icon": "tree",
@@ -29,11 +1520,270 @@
       "parent": null
     },
     {
+      "slug": "katalpa",
+      "title": "katalpa",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "lirodendron",
+      "title": "lirodendron",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "pavlovniya",
+      "title": "pavlovniya",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "robiniya",
+      "title": "robiniya",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "zolotoy-dozhd",
+      "title": "zolotoy-dozhd",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "barhat",
+      "title": "Бархат",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "bereza",
+      "title": "Береза",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "vishnya-dekorativnaya",
+      "title": "Вишня декоративная",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "vjaz",
+      "title": "Вяз",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "gingko",
+      "title": "Гингко",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "dub",
+      "title": "Дубы",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "el",
+      "title": "Ели",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "ivy",
+      "title": "Ивы (более 3-4 метров)",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "kariya",
+      "title": "Кария",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "kashtan",
+      "title": "Каштаны",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "klekachka",
+      "title": "Клекачка",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "kleny",
+      "title": "Клены",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "lipa",
+      "title": "Липа",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "listvennica",
+      "title": "Лиственница",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "magnolija",
+      "title": "Магнолия",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "metasekvoyya",
+      "title": "Метасеквойя",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "pihta",
+      "title": "Пихты",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "ryabiny",
+      "title": "Рябины",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "sosny",
+      "title": "Сосны",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "topol",
+      "title": "Тополь",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "tui",
+      "title": "Туи, более 3-4 метров",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "cheremuha_ph",
+      "title": "Черемуха",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "jablonja",
+      "title": "Яблони декоративные",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
+      "slug": "yasen",
+      "title": "Ясень",
+      "icon": "tree",
+      "type": "group",
+      "parent": "trees"
+    },
+    {
       "slug": "climbers",
       "title": "Вьющиеся",
       "icon": "vine",
       "type": "group",
       "parent": null
+    },
+    {
+      "slug": "vinograd-devichij",
+      "title": "Виноград девичий",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "drevogubec",
+      "title": "Древогубец",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "klematis",
+      "title": "Клематисы",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "knjazhik",
+      "title": "Княжики",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "kodonopsis",
+      "title": "Кодонопсис",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "lunnosemyannik",
+      "title": "Луносемянник",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "plyushch",
+      "title": "Плющ",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
+    },
+    {
+      "slug": "hmel",
+      "title": "Хмель",
+      "icon": "vine",
+      "type": "group",
+      "parent": "climbers"
     },
     {
       "slug": "water",

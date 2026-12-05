@@ -1,0 +1,54 @@
+{
+  "sku": "2231",
+  "slug": "kalina-gordovina-viburnum-lantana-20-30-sm",
+  "name": "Калина гордовина, золотистая форма (\"Aurea\"), Viburnum lantana \"Aurea\"",
+  "latin": "Viburnum lantana \"",
+  "group": "shrubs",
+  "category": "kalina-bul-de-nezh",
+  "genus": "Калины",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Калина гордовина, золотистая форма (\"Aurea\"), Viburnum lantana \"Aurea\"\nОтличное декоративное растение с плотной и красивой листвой золотисто-желтого оттенка.\n- Зрелые ягоды - черного цвета, по литературе - съедобные.\n- Растет быстро.\n- Зимостойка.",
+  "variants": [
+    {
+      "id": "2362",
+      "label": "0,8 литра, 15-20 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "5967",
+      "label": "3 литра, 40 см",
+      "price": 760,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2231-0.jpg",
+    "img/p/2231-1.jpg",
+    "img/p/2231-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2231-0.jpg",
+    "img/p/t/2231-1.jpg",
+    "img/p/t/2231-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kalina-gordovina-viburnum-lantana-20-30-sm/",
+  "published": true,
+  "sort": 720,
+  "seo": {
+    "description": "Золотистая форма калины гордовины. - Листва у золотистой гордовины, в отличие от основной формы, более светлая, с золотисто-желтым оттенком. - На фоне обычной зелени \"Aurea\" смотрится ярким, выделяющимся пятном. - Цветение - белые цветки в щитковых соцветиях. - Ягоды сначала красные, а после созрева"
+  }
+}

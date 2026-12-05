@@ -1,0 +1,51 @@
+{
+  "sku": "5935",
+  "slug": "klyon-davida-acer-davidii",
+  "name": "Клён Давида или змеекорый клен Давида",
+  "latin": "Acer davidii",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Клён Давида, Acer davidii\nНевысокий раскидистый клен с крупными темно-зелеными листьям и полосатой, \"змеиной\" корой.\n- Фото Владимира Зайцева с сайта plantarium.ru",
+  "variants": [
+    {
+      "id": "5628",
+      "label": "2 литра, 20 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6351",
+      "label": "2 литра, 25 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 25,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5935-0.jpg",
+    "img/p/5935-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5935-0.jpg",
+    "img/p/t/5935-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klyon-davida-acer-davidii/",
+  "published": true,
+  "sort": 4230,
+  "seo": {
+    "title": "Клён Давида,  Acer davidii",
+    "description": "Клён Давида, Acer davidii"
+  }
+}

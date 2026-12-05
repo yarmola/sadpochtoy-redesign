@@ -1,0 +1,50 @@
+{
+  "sku": "2334",
+  "slug": "beresklet-forchuna-pyostrolistnyj-sanspot-euonymus-fortunei-sunspot",
+  "name": "Бересклет Форчуна пёстролистный \"Санспот\" (“Sunspot”)",
+  "latin": "Sunspot",
+  "group": "shrubs",
+  "category": "beresklety",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Вечнозелёное"
+  ],
+  "description": "Бересклет Форчуна пёстролистный \"Санспот\", Еuonymus fortunei “Sunspot” (\"Солнечный блик\").\nНарядный, вечнозеленый пёстролистный стелющийся кустарник.\n- Один из вечнозеленых бересклетов Форчуна, разнообразные формы которые прижились в северных регионах.\n- Весьма декоративен, поэтому есть смысл уделить ему особое внимание.",
+  "variants": [
+    {
+      "id": "2416",
+      "label": "0,8 литр, 10-15 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "5070",
+      "label": "2 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2334-0.jpg",
+    "img/p/2334-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2334-0.jpg",
+    "img/p/t/2334-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/beresklet-forchuna-pyostrolistnyj-sanspot-euonymus-fortunei-sunspot/",
+  "published": true,
+  "sort": 860,
+  "seo": {
+    "description": "Нарядный, вечнозеленый пёстролистный стелющийся кустарник.- Листья - зеленые с золотисто-желтой областью в середине.- Высота взрослого растения 20 – 30 см. - Стелющиеся по земле ветви легко укореняются.- У нас зимует с укрытием, но насколько укрытие действительно надо, пока не ясно."
+  }
+}

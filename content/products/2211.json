@@ -1,0 +1,54 @@
+{
+  "sku": "2211",
+  "slug": "deren-serebristo-okajmlennyj-argenteomarginata",
+  "name": "Дерен белый, серебристо-окаймленный \"Элегантиссима\", Сornus alba  \"Elegantissima\"",
+  "latin": "Cornus alba  \"",
+  "group": "shrubs",
+  "category": "deren",
+  "genus": "Дерены",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Дерен белый, серебристо-окаймленный \"Элегантиссима\", Сornus alba \"Elegantissima\"\nПопулярный декоративный кустарник с серебристо-окаймленными листьями.\n- Старейший французский сорт, известен с 1880‑х гг.\n- Цветки белые, в плоских, щитковидных соцветиях.\n- После цветения завязываются округлые ягоды, 7–8 мм, сизо‑белые, несъедобные, привлекают птиц.\n- Хорошо переносит стрижку.\n- Может использоваться для зеленых бордюров и изгородей.",
+  "variants": [
+    {
+      "id": "8722",
+      "label": "0,8 литра, 50-60 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "6141",
+      "label": "6 литров, 60-70 см., только Петербург",
+      "price": 2090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 70,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2211-0.jpg",
+    "img/p/2211-1.jpg",
+    "img/p/2211-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2211-0.jpg",
+    "img/p/t/2211-1.jpg",
+    "img/p/t/2211-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/deren-serebristo-okajmlennyj-argenteomarginata/",
+  "published": true,
+  "sort": 710,
+  "seo": {
+    "description": "Декоративный кустарник с серебристо-окаймленными листьями."
+  }
+}

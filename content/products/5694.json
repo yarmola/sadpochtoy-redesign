@@ -1,0 +1,60 @@
+{
+  "sku": "5694",
+  "slug": "lilejnik-ili-krasodnev-awesome-blossom-271-272-15-l-1",
+  "name": "Лилейник \"Элеоноре\"",
+  "latin": "Hemerocallis \"Eleonore\"",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Лилейник \"Элеоноре\", Hemerocallis \"Eleonore\"\nОчень красивый и устойчивый  зимостойкий лилейник с розовыми цветами.\n- Цветки на лилейнике распускаются один за другим, сменяя друг друга.\n- Каждый отдельный цветок цветет 1-2 дня, что и определяет народное название лилейника - красоднев.\n- Зимостоек и неприхотлив.",
+  "variants": [
+    {
+      "id": "4630",
+      "label": "1,5 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6210",
+      "label": "2,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8891",
+      "label": "3 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5694-0.jpg",
+    "img/p/5694-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5694-0.jpg",
+    "img/p/t/5694-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lilejnik-ili-krasodnev-awesome-blossom-271-272-15-l-1/",
+  "published": true,
+  "sort": 3390,
+  "seo": {
+    "description": "Отличный розовый лилейник. Вполне устойчив в Петербурге. Растет у нас уже много лет. - Хорошо размножается. - Уверенно зимует без укрытия. - Постепенно разрастается, образуя куртину 50-70 см в диаметре. - Размножается делением. Наше видео о лилейнике \"Элеоноре\":"
+  }
+}

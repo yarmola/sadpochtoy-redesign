@@ -1,0 +1,50 @@
+{
+  "sku": "5602",
+  "slug": "kariya-serdtsevidnaya-carya-cordiformis-1",
+  "name": "Кария водная, сеянцы местной зимостойкой формы",
+  "latin": "Carya aquatica",
+  "group": "trees",
+  "category": "kariya",
+  "genus": "Кария",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Кария водная, Carya aquatica, сеянцы местной зимостойкой формы.\nРедкий североамериканский орех. Коллекционное редкое растение.\n- Фото ветки карии водной - с сайта aggie-horticulture.tamu.edu",
+  "variants": [
+    {
+      "id": "4352",
+      "label": "2 литра, 40-50 см",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "7500",
+      "label": "3 литра, 60 см",
+      "price": 1790,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 60,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5602-0.jpg",
+    "img/p/5602-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5602-0.jpg",
+    "img/p/t/5602-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kariya-serdtsevidnaya-carya-cordiformis-1/",
+  "published": true,
+  "sort": 2990,
+  "seo": {
+    "description": "Редкое декоративное коллекционное ореховое растение. - Кария в переводе - ореховое дерево. - Своими огромными листьями напоминает другие ореховые деревья. - Родина - Северная Америка. - Плоды - орехи, но в пищу непригодны."
+  }
+}

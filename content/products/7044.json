@@ -1,0 +1,49 @@
+{
+  "sku": "7044",
+  "slug": "nabor-iz-zlakov-mnogoletniki--4",
+  "name": "Набор многолетников №4, 5 растений, скидка 30%",
+  "latin": "",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "sale",
+    "sets"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Набор многолетников №4 , 5 растений, скидка 30%\n-\nОчиток или седум ложный, Sedum spurium\n, 0,8 литра, 1 штука.\n-\nМискантус сахароцветный, Miscanthus sacchariflorus\n, 0,8 литра, 1 штука.\n-\nФиалка сиреневая, Viola\n, 0,8 литра, 1 штука.\n-\nГиацинтоидес (пролеска) испанский, Hyacinthoides hispanica\n, 0,8 литра, 1 штука.\n- Фиалка Канадская  0,8 литра, 1 штука",
+  "variants": [
+    {
+      "id": "8878",
+      "label": "",
+      "price": 1280,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7044-0.jpg",
+    "img/p/7044-1.jpg",
+    "img/p/7044-2.jpg",
+    "img/p/7044-3.jpg",
+    "img/p/7044-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7044-0.jpg",
+    "img/p/t/7044-1.jpg",
+    "img/p/t/7044-2.jpg",
+    "img/p/t/7044-3.jpg",
+    "img/p/t/7044-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/nabor-iz-zlakov-mnogoletniki--4/",
+  "published": true,
+  "sort": 7290,
+  "seo": {
+    "description": "Набор многолетников, скидка 30% от цены при покупке поштучно. - Очиток или седум ложный, Sedum spurium, 0,8 литра, 1 штуки. - Мискантус сахароцветный, Miscanthus sacchariflorus, 0,8 литра 1 штука. - Фиалка сиреневая, Viola, 2 литра, 1 штука - Гиацинтоидес (пролеска) испанский, Hyacinthoides hispanic"
+  }
+}

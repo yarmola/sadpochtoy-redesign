@@ -1,0 +1,40 @@
+{
+  "sku": "6590",
+  "slug": "slivo-vishnevyy-gibrid-gayavata",
+  "name": "Сливо-вишневый гибрид \"Гайавата\"",
+  "latin": "",
+  "group": "berries",
+  "category": "slivo-vishnevye-gibridy",
+  "genus": "Сливо-вишневые гибриды (СВГ)",
+  "collections": [],
+  "tags": [
+    "Съедобные плоды"
+  ],
+  "description": "",
+  "variants": [
+    {
+      "id": "7218",
+      "label": "0,8 литра, 7-10 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "9361",
+      "label": "10 литров, 90 см , только Петербург",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/slivo-vishnevyy-gibrid-gayavata/",
+  "published": true,
+  "sort": 6010
+}

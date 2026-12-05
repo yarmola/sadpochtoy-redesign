@@ -1,0 +1,46 @@
+{
+  "sku": "6052",
+  "slug": "topol-alaska",
+  "name": "Тополь волосистоплодный \"Аляска\", Populus trichocarpa \"Alaska\"",
+  "latin": "Populus trichocarpa \"",
+  "group": "trees",
+  "category": "topol",
+  "genus": null,
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Тополь волосистоплодный \"Аляска\", Populus trichocarpa \"Alaska\"\n- Родина - Северная Америка.\n- Хорошо размножается черенкованием и укоренением веток.",
+  "variants": [
+    {
+      "id": "6995",
+      "label": "6 литров, 100 см, только Петербург",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 100,
+      "spbOnly": true
+    },
+    {
+      "id": "7567",
+      "label": "12 литров 200 см, только Петербург",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 12,
+      "height": 200,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/topol-alaska/",
+  "published": true,
+  "sort": 4490,
+  "seo": {
+    "description": "Суперзимостойкая форма североамериканского волосистоплодного тополя. - Редкий коллекционный тополь. - Из коллекции растений, предназначенных для испытаний на Крайнем Севере."
+  }
+}

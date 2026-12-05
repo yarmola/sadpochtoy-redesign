@@ -4,7 +4,7 @@
   "name": "Гуми или лох многоцветковый \"Урожайный Вавилова\"",
   "latin": "Elaeagnus multiflora",
   "group": "berries",
-  "category": null,
+  "category": "gumi",
   "genus": "Гуми",
   "collections": [
     "rare"
@@ -21,7 +21,7 @@
       "label": "0,8 литра, 15-20 см, размножены черенкованием",
       "price": 680,
       "oldPrice": null,
-      "stock": 36,
+      "stock": 1,
       "volume": 0.8,
       "height": 20,
       "spbOnly": false
@@ -31,7 +31,7 @@
       "label": "0,8 литра, 20-30 см, размножены черенкованием",
       "price": 840,
       "oldPrice": null,
-      "stock": 12,
+      "stock": 1,
       "volume": 0.8,
       "height": 30,
       "spbOnly": false

@@ -1,0 +1,59 @@
+{
+  "sku": "3861",
+  "slug": "3861",
+  "name": "Дерен Шпета, Сornus alba \"Spaethii\"",
+  "latin": "Cornus alba \"",
+  "group": "shrubs",
+  "category": "deren",
+  "genus": "Дерены",
+  "collections": [
+    "rare",
+    "recommended"
+  ],
+  "tags": [],
+  "description": "Дерен Шпета (Сornus alba 'Spaethii')\n- Пестролистная форма дерена белого с желтыми полосами и пятнами на зеленых листьях.\n- Неприхотливый и зимостойкий кустарник 1.5 - 2 м высотой.\n- Цветет белыми цветами.",
+  "variants": [
+    {
+      "id": "3323",
+      "label": "0,8 литр, 15-20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "4298",
+      "label": "6 литров, 100 см, только Петербург",
+      "price": 2580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 100,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3861-0.jpg",
+    "img/p/3861-1.jpg",
+    "img/p/3861-2.jpg",
+    "img/p/3861-3.jpg",
+    "img/p/3861-4.jpg",
+    "img/p/3861-5.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3861-0.jpg",
+    "img/p/t/3861-1.jpg",
+    "img/p/t/3861-2.jpg",
+    "img/p/t/3861-3.jpg",
+    "img/p/t/3861-4.jpg",
+    "img/p/t/3861-5.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3861/",
+  "published": true,
+  "sort": 2120,
+  "seo": {
+    "description": "- Пестролистная форма дерена белого с желтыми полосами и пятнами на зеленых листьях.- Неприхотливый и зимостойкий кустарник 1.5 - 2 м высотой. - Цветет белыми цветами. - Годится для стрижки и создания живых изгородей. Наше видео о разных деренах:"
+  }
+}

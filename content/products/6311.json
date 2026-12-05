@@ -1,0 +1,55 @@
+{
+  "sku": "6311",
+  "slug": "kotovnik-kadantseva",
+  "name": "Котовник",
+  "latin": "Nepeta",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Съедобные плоды",
+    "Красиво цветёт"
+  ],
+  "description": "Котовник, Nepeta\nАбсолютно неприхотливый многолетник, используемый, помимо декоративных задач, как пряно-вкусовое растение.\n- В Петербурге зимостоек без укрытия.",
+  "variants": [
+    {
+      "id": "6472",
+      "label": "1 литр",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6941",
+      "label": "3 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6311-0.jpg",
+    "img/p/6311-1.jpg",
+    "img/p/6311-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6311-0.jpg",
+    "img/p/t/6311-1.jpg",
+    "img/p/t/6311-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kotovnik-kadantseva/",
+  "published": false,
+  "sort": 5230,
+  "seo": {
+    "description": "Цветущий многолетник с лимонно-мятным запахом. - Высота 40-80 см. - Длительное цветение. - Зимостоек."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "sku": "3656",
+  "slug": "siren-aleksej-maresev-4-l-60-sm-tolko-peterburg",
+  "name": "Сирень обыкновенная «Алексей Маресьев»",
+  "latin": "",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Сирень обыкновенная «Алексей Маресьев»\nХорошая сирень, давно растущая у нас в саду.\n- Неприхотлива и зимостойка.\n- Названа в честь Героя Советского Союза, летчика-истребителя Алексея Петровича Маресьева.",
+  "variants": [
+    {
+      "id": "7388",
+      "label": "2 литра, 20 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "3140",
+      "label": "3 литра, 35-55 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 55,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3656-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3656-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-aleksej-maresev-4-l-60-sm-tolko-peterburg/",
+  "published": true,
+  "sort": 1890,
+  "seo": {
+    "description": "Надежная невысокая сирень с плотными пурпурно-фиолетовыми соцветиями. - Высота 2 метра. - Цветение в средние сроки. - Соцветия устойчивы к дождю и ветру."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sku": "5553",
+  "slug": "klen-borodatyj-20-30-sm-1-1",
+  "name": "Клен желтый или клен-береза",
+  "latin": "Acer ukurunduense",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Клен желтый или клен-береза, Acer ukurunduense.\nНевысокий кустовой дальневосточный клен с резной листвой.",
+  "variants": [
+    {
+      "id": "3863",
+      "label": "1,9 литра, 15-20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "5103",
+      "label": "1,9 литра, 25-30 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 1.9,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5553-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5553-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-borodatyj-20-30-sm-1-1/",
+  "published": true,
+  "sort": 2850,
+  "seo": {
+    "description": "Кустовой декоративный клен с орнаментальной желто-зеленой листвой. - Родина – Дальний Восток. - Используется в садовом дизайне для создания цветовых контрастов. - Растет кустом или невысоким деревцем. - Крона яйцевидной формы. - Цветет сразу после распускания листьев. - Цветки желтые. - Зимостоек в "
+  }
+}

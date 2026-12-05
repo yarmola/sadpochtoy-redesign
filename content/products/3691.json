@@ -1,0 +1,59 @@
+{
+  "sku": "3691",
+  "slug": "hosta-forchuna-svetlo-zeleaja-hosta-fortunei-5-5-32-l",
+  "name": "Хоста Форчуна, светло-зелёная , Hosta fortunei, (№5-5)",
+  "latin": "Hosta fortunei",
+  "group": "perennials",
+  "category": "hosty",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Для тени"
+  ],
+  "description": "Хоста Форчуна, светло-зелёная, Hosta fortunei\nЗеленолистная хоста с ярко-зеленым цветом листа и рельефными продольными полосами на листьях.\n- Как и все хосты, это многолетник с мощным зимующим корневищем и ежегодно отрастающей надземной частью.\n- Постепенно разрастается за счет образования новых розеток листьев из боковых почек, образующихся на увеличивающемся корневище.\n- Образует, со временем, плотную куртину.\n- Размножается делением корневища. Лучшее время для размножения - весна, до распускания листьев.",
+  "variants": [
+    {
+      "id": "7426",
+      "label": "1 литр",
+      "price": 210,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7427",
+      "label": "1,5 литра",
+      "price": 260,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "4239",
+      "label": "2,5 литра",
+      "price": 320,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3691-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3691-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/hosta-forchuna-svetlo-zeleaja-hosta-fortunei-5-5-32-l/",
+  "published": true,
+  "sort": 1970,
+  "seo": {
+    "description": "Зеленолистная хоста с ярко-зеленым цветом листа и рельефными продольными полосами на листьях. - Высота 30-40 см. - Зимостойка. - Хорошо растет в тени, вытесняя сорняки из затененных мест сада."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "sku": "7042",
+  "slug": "nabor-iz-mnogoletnikov-5-rasteniy-2",
+  "name": "Набор многолетников №2, 5 растений, скидка 30%",
+  "latin": "",
+  "group": "perennials",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "sale",
+    "sets"
+  ],
+  "tags": [],
+  "description": "Набор многолетников №2, 5 растений, скидка 30%\nХоста Крисмас Три  1 шт\n-\nВербейник реснитчатый \"Фаер Крекер\", Lysimachia ciliat (purpurea) \"Fire Cracker\"\n, 0,8 литра, 1 штука\n-\nГравилат речной или приручейный, Geum rivale\n, 2-3 литра, 1 штука\n- Гелиопсис подсолничнековидный 1,9 1 штука\n-\nХоста миниатюрная, пестролистная, Hosta variegata\n1,5 литра, 1 штука.",
+  "variants": [
+    {
+      "id": "8876",
+      "label": "",
+      "price": 1480,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7042-0.jpg",
+    "img/p/7042-1.jpg",
+    "img/p/7042-2.jpg",
+    "img/p/7042-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7042-0.jpg",
+    "img/p/t/7042-1.jpg",
+    "img/p/t/7042-2.jpg",
+    "img/p/t/7042-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/nabor-iz-mnogoletnikov-5-rasteniy-2/",
+  "published": true,
+  "sort": 7270,
+  "seo": {
+    "description": "Набор многолетников, скидка 30% от цены при покупке поштучно. - Вербейник реснитчатый \"Фаер Крекер\", Lysimachia ciliat (purpurea) \"Fire Cracker\", 0,8 литра, 1 штука - Гравилат речной или приручейный, Geum rivale 2 литра, 1 штука - Физостегия виргинская \"Вариегата\", Physostegia virginiana \"Variegata\""
+  }
+}

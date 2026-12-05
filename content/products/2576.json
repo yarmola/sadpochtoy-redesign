@@ -1,0 +1,50 @@
+{
+  "sku": "2576",
+  "slug": "spireja-vangutta-spiraea-x-vanhouttei-1l-20-30-sm",
+  "name": "Спирея Вангутта",
+  "latin": "Spiraea x vanhouttei",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Спирея Вангутта, Spiraea x vanhouttei\nОтличная гибридная спирея весеннего цветения.\n- Совершенно зимостойка в Петербурге.",
+  "variants": [
+    {
+      "id": "2519",
+      "label": "1 литр, 15-20 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6392",
+      "label": "2,5-3 литра, 70-75 см",
+      "price": 650,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 75,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2576-0.jpg",
+    "img/p/2576-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2576-0.jpg",
+    "img/p/t/2576-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/spireja-vangutta-spiraea-x-vanhouttei-1l-20-30-sm/",
+  "published": true,
+  "sort": 1030,
+  "seo": {
+    "description": "Отличная гибридная спирея весеннего цветения. Отличается характерной раскидистой формой за счет длинных, идущих от самой земли, дугообразных ветвей. - Высота 1,5-2 метра. - Цветет весной на прошлогодних побегах. Цветение обильное и длительное. - Цветы белые, в щитковидных соцветиях, направленных вве"
+  }
+}

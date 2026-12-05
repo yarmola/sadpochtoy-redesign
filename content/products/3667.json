@@ -1,0 +1,51 @@
+{
+  "sku": "3667",
+  "slug": "3667",
+  "name": "Смородина черная, без указания сорта",
+  "latin": "",
+  "group": "berries",
+  "category": "smorodina",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Один из наших сортов по более низкой цене.",
+  "variants": [
+    {
+      "id": "3151",
+      "label": "0,8 литра, 20-30 см",
+      "price": 290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "7351",
+      "label": "5 литров, 90 см, только Петербург",
+      "price": 350,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 5,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3667-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3667-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3667/",
+  "published": true,
+  "sort": 1900,
+  "seo": {
+    "description": "Один из наших сортов по более низкой цене."
+  }
+}

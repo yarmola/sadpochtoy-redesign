@@ -1,0 +1,52 @@
+{
+  "sku": "6210",
+  "slug": "zveroboy-khichdok-",
+  "name": "Зверобой \"Хидкоут\", Hypericum х",
+  "latin": "inodorum \"Hidcote\"",
+  "group": "shrubs",
+  "category": "zveroboy",
+  "genus": "Зверобой",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Зверобой \"Хидкоут\", Hypericum х inodorum \"Hidcote\"\nОтносится к кустарниковым зверобоям и его следует отличать от гораздо более известных травянистых видов зверобоя.\n- Достоинство данного гибрида - крупные цветы и длительное цветение.\n- В суровые зимы возможно подмерзание, но растение быстро восстанавливается.",
+  "variants": [
+    {
+      "id": "8789",
+      "label": "0,8 литра, 20-25 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "6505",
+      "label": "0,8 литра, 30-40 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6210-0.jpg",
+    "img/p/6210-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6210-0.jpg",
+    "img/p/t/6210-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zveroboy-khichdok-/",
+  "published": true,
+  "sort": 4910,
+  "seo": {
+    "description": "Низкий быстрорастущий кустарничек с желтыми цветами. Редко встречается в садах. - Высота, в зависимости от условий выращивания, от 0,5 до 1 метра. - Растет быстро. - Крона плотная, раскидистая. - Первое фото с сайта rutvet.ru."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "sku": "2721",
+  "slug": "2721",
+  "name": "Лапчатка кустарниковая «Абботсвуд», Potentilla fruticosa \"Abbotswood\"",
+  "latin": "Potentilla fruticosa \"",
+  "group": "shrubs",
+  "category": "lapchatka",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Лапчатка кустарниковая «Абботсвуд», Potentilla fruticosa \"Abbotswood\".\nНевысокий, до 1,5 м, красивоцветущий зимостойкий кустарник.\n- Цветение обильное, с середины лета до осени.\n- Для усиления цветения рекомендуется ранней весной укорачивать побеги на одну треть.",
+  "variants": [
+    {
+      "id": "8653",
+      "label": "0,8 литр, 30 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "6160",
+      "label": "3 литра, 55-65 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": 65,
+      "spbOnly": false
+    },
+    {
+      "id": "9229",
+      "label": "10 литров, только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2721-0.jpg",
+    "img/p/2721-1.jpg",
+    "img/p/2721-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2721-0.jpg",
+    "img/p/t/2721-1.jpg",
+    "img/p/t/2721-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/2721/",
+  "published": true,
+  "sort": 1150,
+  "seo": {
+    "description": "Красивоцветущий зимостойкий кустарник с белыми цветами. - Классический белоцветковый сорт лапчатки. - Цветение обильное, с середины лета до осени. - Высота - до 1,5 метров. - Хорошо смотрится в виде стриженных фигур. - Подходит для формирования невысоких зеленых бордюров и изгородей. - В Петербурге "
+  }
+}

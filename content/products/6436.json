@@ -1,0 +1,51 @@
+{
+  "sku": "6436",
+  "slug": "beresklet-yaponskiy-marieke",
+  "name": "Бересклет японский \"Марике\", Euonymus japonicus \"Marieke\"",
+  "latin": "Euonymus japonicus \"",
+  "group": "shrubs",
+  "category": "beresklety",
+  "genus": "Бересклеты",
+  "collections": [
+    "sale"
+  ],
+  "tags": [
+    "Вечнозелёное",
+    "Для изгороди"
+  ],
+  "description": "Бересклет японский \"Марике\", Euonymus japonicus \"Marieke\"\nВечнозеленый пестролистный бересклет.\n- Подходит как для свободного роста, образуя округлый невысокий куст, так и для стриженных бордюров, изгородей и фигур.",
+  "variants": [
+    {
+      "id": "6756",
+      "label": "0,8 литра  15-20 см  (черенкование 2024 год)",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8837",
+      "label": "2 литра",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6436-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6436-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/beresklet-yaponskiy-marieke/",
+  "published": true,
+  "sort": 5550,
+  "seo": {
+    "description": "Вечнозеленый пестролистный бересклет. - Высота в умеренном климате 1,5-3 метра. - Плотные зеленые листья с желтой окантовкой. - Хорошо поддается стрижке. - Осенью украшен розоватыми плодиками. - В Петербурге - для испытаний."
+  }
+}

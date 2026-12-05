@@ -1,0 +1,70 @@
+{
+  "sku": "6272",
+  "slug": "siren-maksimovich",
+  "name": "Сирень обыкновенная \"Максимович\", Syringa vulgaris \"Maximowicz\"",
+  "latin": "Syringa vulgaris \"",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": null,
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Сирень обыкновенная \"Максимович\", Syringa vulgaris \"Maximowicz\"\nПроверенный временем и очень удачный сорт сирени.\n- Получен в 1903 году знаменитым французским селекционером Виктором Лемуаном и назван в честь русского ботаника Карла Ивановича Максимовича.",
+  "variants": [
+    {
+      "id": "6382",
+      "label": "1,5 литра, 20 см",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "6383",
+      "label": "2,5 литра, 20-25 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2.5,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8341",
+      "label": "2,5 литра, 35 см",
+      "price": 760,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "7866",
+      "label": "6 литров, 40-50 см, только Петербург",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6272-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6272-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-maksimovich/",
+  "published": true,
+  "sort": 5100,
+  "seo": {
+    "description": "Отличный невысокий сорт с редкой лавандово-дымчато-фиолетовой окраской крупных махровых цветов. Классический сорт, популярный уже более 100 лет. - Кусты невысокие, раскидистые, с формой, оптимальной для небольших участков. - Соцветия конусовидные, плотные, 25 см длиной, с крупными махровыми цветами."
+  }
+}

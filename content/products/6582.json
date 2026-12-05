@@ -1,0 +1,58 @@
+{
+  "sku": "6582",
+  "slug": "geran-krupnokornevishchnaya-album-geranium-macrorrhizum-album",
+  "name": "Герань садовая, крупнокорневищная \"Альбум\", Geranium macrorrhizum \"Album\"",
+  "latin": "Geranium macrorrhizum \"",
+  "group": "perennials",
+  "category": "geran-otkrytyy-grunt",
+  "genus": "Герань (открытый грунт)",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Герань садовая, крупнокорневищная \"Альбум\", Geranium macrorrhizum \"Album\"\nЗимостойкая садовая среднерослая герань с белыми цветами.\n- Универсальное садовое растение для миксбордеров, рабаток, травянистых бордюров, заполнения пустот в саду.\n- В пейзажных садах - как травянистое растение для открытых мест.\n- Размножается делением.\n- Может длительно расти на одном месте без пересадки.",
+  "variants": [
+    {
+      "id": "7210",
+      "label": "0,8 литр",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7419",
+      "label": "1,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8099",
+      "label": "3 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6582-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6582-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/geran-krupnokornevishchnaya-album-geranium-macrorrhizum-album/",
+  "published": true,
+  "sort": 5970,
+  "seo": {
+    "description": "Белоцветковый сорт крупнокорневищной многолетней садовой герани. - Крупнокорневищная герань - вид зимостойкой садовой герани, образующий плотные куртины высотой 20-40 см. - Цветение в июне, 20-30 дней. - Цветы чисто-белые, 3-4 см, возвышаются над листьями. - Листья зеленые, к осени краснеют. - В Пет"
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Акантопанакс или элеутерококк сидячецветковый (Целебник, Стосил)",
   "latin": "Acanthopanax sessiliflorus",
   "group": "shrubs",
-  "category": null,
+  "category": "akantopanaks",
   "genus": "Акантопанакс",
   "collections": [
     "big",
@@ -43,7 +43,7 @@
       "label": "3 литра, 50-60 см",
       "price": 580,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 3,
       "height": 60,
       "spbOnly": false
@@ -73,7 +73,7 @@
       "label": "6 литров, 40-65 см",
       "price": 890,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 6,
       "height": 65,
       "spbOnly": false

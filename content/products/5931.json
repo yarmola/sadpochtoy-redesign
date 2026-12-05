@@ -1,0 +1,52 @@
+{
+  "sku": "5931",
+  "slug": "-roza-morgengruss-morning-greeting",
+  "name": "Роза \"Morgengruss (Morning Greeting)\"",
+  "latin": "Morning Greeting",
+  "group": "shrubs",
+  "category": "rozy",
+  "genus": "Розы",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Роза \"Morgengruss (Morning Greeting)\"\nВысокорослая, устойчивая роза с густомахровыми кораллово-розовыми цветами.\n- Саженцы корнесобственные, получены черенкованием.\n- Происхождение нашего маточного растения - Москва, розы, зимующие в открытом грунте.\n- Для надежной зимовки рекомендуется укрытие на зиму.",
+  "variants": [
+    {
+      "id": "5584",
+      "label": "1 литр",
+      "price": 810,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5640",
+      "label": "8 литров, маточные кусты 12 лет, обрезаны весной 26 года, отросли и цветут, только Петербург",
+      "price": 1990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 8,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5931-0.jpg",
+    "img/p/5931-1.jpg",
+    "img/p/5931-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5931-0.jpg",
+    "img/p/t/5931-1.jpg",
+    "img/p/t/5931-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/-roza-morgengruss-morning-greeting/",
+  "published": true,
+  "sort": 4220,
+  "seo": {
+    "description": "Высокорослая, устойчивая роза с густомахровыми кораллово-розовыми цветами. - Популярный сорт селекции Вильгельма Кордеса (1962 год). - Для роз достаточно зимостойка и мало подвержена болезням. - Высота - до 2 метров. - Цветок 8-9 см. - Относится к повторно цветущим розам, которые цветут несколько ра"
+  }
+}

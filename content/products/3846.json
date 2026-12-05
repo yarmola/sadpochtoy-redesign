@@ -4,7 +4,7 @@
   "name": "Виноград девичий пятилисточковый",
   "latin": "Parthenocissus quinquefolia",
   "group": "climbers",
-  "category": null,
+  "category": "vinograd-devichij",
   "genus": "Виноград девичий",
   "collections": [],
   "tags": [
@@ -30,7 +30,7 @@
       "label": "2,5-3 литра",
       "price": 540,
       "oldPrice": null,
-      "stock": 7,
+      "stock": 1,
       "volume": 2.5,
       "height": null,
       "spbOnly": false

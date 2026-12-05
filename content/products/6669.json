@@ -1,0 +1,48 @@
+{
+  "sku": "6669",
+  "slug": "iva-ledebura",
+  "name": "Ива Ледебура",
+  "latin": "Salix ledebouriana",
+  "group": "shrubs",
+  "category": "shrubs-ivy",
+  "genus": "Ивы, до 3-4 метров",
+  "collections": [
+    "big"
+  ],
+  "tags": [],
+  "description": "Ива Ледебура, Salix ledebouriana\nБыстрорастущий декоративный кустарник с привлекательным цветом коры и листьев.\n- Допускает полную обрезку (посадка на пень), после чего быстро восстанавливается за 2-3 года.\n- Сильная обрезка хорошо переносится и позволяет увеличит густоту кроны.",
+  "variants": [
+    {
+      "id": "8543",
+      "label": "1 литр, 50-60 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "8288",
+      "label": "2 литр, 90 см, только Петербург",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6669-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6669-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/iva-ledebura/",
+  "published": true,
+  "sort": 6300,
+  "seo": {
+    "description": "Декоративный кустарник с раскидистой кроной. - Высота до 4-5 метров. - Небольшие, продолговатые сизовато-зеленые листья. - Ценится за ажурную крону и оригинальный, сизеватый цвет побегов и листьев. - Зимостойка. - Фото с сайта forest.akadem.ru."
+  }
+}

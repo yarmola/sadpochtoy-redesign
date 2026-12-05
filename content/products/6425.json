@@ -1,0 +1,50 @@
+{
+  "sku": "6425",
+  "slug": "pikhta-balzamicheskaya-karlikovaya-brilliant",
+  "name": "Пихта корейская карликовая, \"Бриллиант\", Abies koreana \"Brilliant\"",
+  "latin": "Abies koreana \"",
+  "group": "trees",
+  "category": "pihta",
+  "genus": "Пихты",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Пихта корейская карликовая, \"Бриллиант\", Abies koreana \"Brillant\"\nСимпатичная и беспроблемная карликовая пихта.\n- Для карликовых пихт растет довольно быстро.",
+  "variants": [
+    {
+      "id": "6744",
+      "label": "0,8 литра, 3-5 см (черенкование 2024 год)",
+      "price": 1680,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 5,
+      "spbOnly": false
+    },
+    {
+      "id": "8830",
+      "label": "2 литра",
+      "price": 2290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6425-0.jpg",
+    "img/p/6425-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6425-0.jpg",
+    "img/p/t/6425-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pikhta-balzamicheskaya-karlikovaya-brilliant/",
+  "published": true,
+  "sort": 5520,
+  "seo": {
+    "description": "Подушкообразная карликовая пихта с с мелкой зелено-серебристой хвоей. - Высота взрослого растения 50 см. - Хвоя зеленая сверху и серебристая снизу, растет на побегах не в одной плоскости, как у других пихт, а \"по окружности\". - Растет ежегодные приросты 4-5 см. - Зимостойка в Петербурге и Москве."
+  }
+}

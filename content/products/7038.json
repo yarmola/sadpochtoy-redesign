@@ -4,7 +4,7 @@
   "name": "Гуми или лох многоцветковый, форма из Белоруссии",
   "latin": "Elaeagnus multiflora",
   "group": "berries",
-  "category": null,
+  "category": "gumi",
   "genus": "Гуми",
   "collections": [
     "new",
@@ -22,7 +22,7 @@
       "label": "0,8 литра, 10-15 см, размножены черенкованием",
       "price": 590,
       "oldPrice": null,
-      "stock": 24,
+      "stock": 1,
       "volume": 0.8,
       "height": 15,
       "spbOnly": false
@@ -32,7 +32,7 @@
       "label": "0,8 литра, 20-25 см, размножены черенкованием",
       "price": 640,
       "oldPrice": null,
-      "stock": 11,
+      "stock": 1,
       "volume": 0.8,
       "height": 25,
       "spbOnly": false

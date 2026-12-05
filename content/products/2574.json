@@ -1,0 +1,54 @@
+{
+  "sku": "2574",
+  "slug": "zhasmin-chubushnik-lavina-philadelphus-hybrida-avalanche-1l-25-30-sm",
+  "name": "Жасмин (чубушник) \"Лавина\", Philadelphus hybrida \"Avalanche\"",
+  "latin": "Philadelphus hybrida \"",
+  "group": "shrubs",
+  "category": "zhasmin",
+  "genus": "Чубушники (жасмины)",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Жасмин (чубушник) гибридный \"Лавина \", Philadelphus hybrida \"Avalanche\".\nСоздан знаменитым французским оригинатором Лемуаном.\n- Сочетает неприхотливость и высокую декоративность - обильное цветение, почему и назван \"Лавина\", и редкосный аромат.\n- Наш многолетний опыт выращивания в Ленинградской области полностью подтверждает устойчивость и зимостойкость этого сорта.",
+  "variants": [
+    {
+      "id": "4300",
+      "label": "1 литр, 30 см",
+      "price": 760,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "2518",
+      "label": "10 литров 50 см,  только Петербург",
+      "price": 750,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 10,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2574-0.jpg",
+    "img/p/2574-1.jpg",
+    "img/p/2574-2.jpg",
+    "img/p/2574-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2574-0.jpg",
+    "img/p/t/2574-1.jpg",
+    "img/p/t/2574-2.jpg",
+    "img/p/t/2574-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zhasmin-chubushnik-lavina-philadelphus-hybrida-avalanche-1l-25-30-sm/",
+  "published": true,
+  "sort": 1020,
+  "seo": {
+    "description": "Замечательный сорт чубушника с необычным, \"земляничным\" запахом цветов, обильным и продолжительным цветением. - Создан знаменитым французским селекционером Виктором Лемуаном. - Высота около 1,5 м. - Цветки белые, с яркими желтыми тычинками, с сильным \"земляничным\" ароматом. - В Петербурге хорошо зим"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sku": "6116",
+  "slug": "tis-sredniy-aureya-",
+  "name": "Тис средний \"Аурея\", Taxus x media, T. baccata x T. cuspidata \"Aurea\"",
+  "latin": "Taxus x media",
+  "group": "shrubs",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Для изгороди"
+  ],
+  "description": "Тис средний \"Аурея\", Taxus x media, T. baccata x T. cuspidata \"Aurea\"",
+  "variants": [
+    {
+      "id": "5859",
+      "label": "2 литра, 50 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "9421",
+      "label": "6 литров, 100 только Петербург (пока один ствол)",
+      "price": 1560,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tis-sredniy-aureya-/",
+  "published": true,
+  "sort": 4600,
+  "seo": {
+    "description": "Межвидовой гибрид с золотистой хвоей тиса ягодного и тиса остроконечного."
+  }
+}

@@ -4,7 +4,7 @@
   "name": "Адиантум стоповидный (папоротник)",
   "latin": "Adiantum pedatum",
   "group": "perennials",
-  "category": null,
+  "category": "onokleja",
   "genus": null,
   "collections": [
     "new"
@@ -29,7 +29,7 @@
       "label": "2 литра",
       "price": 1290,
       "oldPrice": null,
-      "stock": 9,
+      "stock": 1,
       "volume": 2,
       "height": null,
       "spbOnly": false

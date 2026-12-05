@@ -1,0 +1,61 @@
+{
+  "sku": "5843",
+  "slug": "astilba-yaponskaya-maynts-astilbe-japonica-mainz-26-litra-1-1",
+  "name": "Астильба Арендса \"Радиус\", Astilbe arendsii \"Radius\"",
+  "latin": "Astilbe arendsii \"",
+  "group": "perennials",
+  "category": "astilba",
+  "genus": "Астильба",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Астильба Арендса \"Радиус\", Astilbe arendsii \"Radius\"\nКорневищный зимостойкий многолетник высотой 80 - 100  см, красными цветами и зеленой ажурной листвой.\n- Одна из наиболее красивых, устойчивых и хорошо размножающихся астильб в нашем ассортименте.",
+  "variants": [
+    {
+      "id": "5253",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5254",
+      "label": "1,9 литра",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8779",
+      "label": "3 литра",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5843-0.jpg",
+    "img/p/5843-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5843-0.jpg",
+    "img/p/t/5843-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astilba-yaponskaya-maynts-astilbe-japonica-mainz-26-litra-1-1/",
+  "published": true,
+  "sort": 3740,
+  "seo": {
+    "description": "Отличная, мощная астильба с красными цветами и зелеными ажурными листьями. - Быстро и хорошо растет, не болеет. - Высота - 80 - 100 см. - Листва - блестящая, темно-зеленая, ажурная.- Соцветия - метельчатые, красные. - Цветение - вторая половина лета. - Наилучшее местоположение - полутень."
+  }
+}

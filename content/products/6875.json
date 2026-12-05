@@ -1,0 +1,50 @@
+{
+  "sku": "6875",
+  "slug": "cheremsha-chernaya-",
+  "name": "Чемерица черная",
+  "latin": "Veratrum nigrum",
+  "group": "perennials",
+  "category": "chemeritsa",
+  "genus": "Чемерица",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Чемерица черная, Veratrum nigrum\nЭффектный многолетник, привлекающий внимание как необычными листьями, так и цветением.\n- Используется в народной медицине, но не признается официальной как весьма токсичное.\n- Природное растение для европейской части России и Сибири.\n- Размножается делением корневищ и семенами.",
+  "variants": [
+    {
+      "id": "7884",
+      "label": "1 литр",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7885",
+      "label": "2,5 литра",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6875-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6875-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/cheremsha-chernaya-/",
+  "published": true,
+  "sort": 6640,
+  "seo": {
+    "description": "Мощный цветущий многолетник с почти черными цветами и гофрированными листьями. - Высота 80-130 см. - Цветет во второй половине лета. - Цветы черновато-красные в высоких метельчатых соцветиях. - Зимостойка. - Фото Марины Скотниковой с сайта plantarium.ru"
+  }
+}

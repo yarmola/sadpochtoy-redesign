@@ -1,0 +1,48 @@
+{
+  "sku": "6145",
+  "slug": "vishnya-kurilskaya-leva",
+  "name": "Вишня курильская",
+  "latin": "Cerasus kurilensis",
+  "group": "trees",
+  "category": "vishnya-dekorativnaya",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Вишня курильская, Cerasus kurilensis",
+  "variants": [
+    {
+      "id": "5892",
+      "label": "1 литр, 15-25 см",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "7055",
+      "label": "6 литров, 30 см, только Петербург",
+      "price": 1630,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 30,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6145-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6145-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/vishnya-kurilskaya-leva/",
+  "published": true,
+  "sort": 4680,
+  "seo": {
+    "description": "Декоративная вишня, один из видов, известных как сакура. - Типичная высота в природе - до 3 метров. - Цветки 2-2,5 см в щитковых соцветиях, обычно розовые. - Фото Виктора Солодухина с сайта plantarium.ru"
+  }
+}

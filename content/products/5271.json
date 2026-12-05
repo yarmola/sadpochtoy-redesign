@@ -1,0 +1,53 @@
+{
+  "sku": "5271",
+  "slug": "oreh-sercevidnyj-16-l-35-50-sm-1",
+  "name": "Орех сердцевидный",
+  "latin": "Juglans cordiformis",
+  "group": "berries",
+  "category": "orehi",
+  "genus": "Орехи",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Съедобные плоды",
+    "Красиво цветёт"
+  ],
+  "description": "Орех сердцевидный, Juglans cordiformis\n- Раскалывать \"серцевидные\" орехи гораздо проще.\n- В Петербурге вполне зимостоек.",
+  "variants": [
+    {
+      "id": "4688",
+      "label": "2 литра, 25 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "7816",
+      "label": "2 литра, 30-40 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5271-0.jpg",
+    "img/p/5271-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5271-0.jpg",
+    "img/p/t/5271-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/oreh-sercevidnyj-16-l-35-50-sm-1/",
+  "published": true,
+  "sort": 2440,
+  "seo": {
+    "description": "Отличное плодово-декоративное растение. По декоративным качествам подобен ореху маньчжурскому и Зибольда, однако, более интересен как плодовое растение. - Ядро извлекается достаточно легко и занимает существенно больший процент объема по сравнению с орехом маньчжурским и орехом Зибольда. - По легкос"
+  }
+}

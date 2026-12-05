@@ -1,0 +1,87 @@
+{
+  "sku": "2246",
+  "slug": "birjuchina-ligustrum-vulgare-25-35-sm",
+  "name": "Бирючина",
+  "latin": "Ligustrum vulgare",
+  "group": "shrubs",
+  "category": "biryuchina",
+  "genus": null,
+  "collections": [
+    "big",
+    "sale",
+    "sets"
+  ],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Бирючина, Ligustrum vulgare, 1 л, 25 - 40 см.\n- Листопадный, густоветвистый кустарник.\n- Зимостойка, но в суровые зимы может несколько подмерзать.\n- Переносит засуху и временный застой влаги.\n- Светолюбива, но переносит небольшое затенение.",
+  "variants": [
+    {
+      "id": "2368",
+      "label": "2 литр, 40-50 см",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "8393",
+      "label": "12 литров 80 см, только Петербург",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 12,
+      "height": 80,
+      "spbOnly": true
+    },
+    {
+      "id": "8930",
+      "label": "Набор для озеленения, из 5 растений (2 литра 40-50 см), 50 % скидка",
+      "price": 1170,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "8931",
+      "label": "Набор для озеленения, из 10 растений (2 литра 40-50 см), 55 % скидка",
+      "price": 1950,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "6971",
+      "label": "Ящик (более 20 небольших растений), только Петербург",
+      "price": 980,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": null,
+      "height": null,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2246-0.jpg",
+    "img/p/2246-1.jpg",
+    "img/p/2246-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2246-0.jpg",
+    "img/p/t/2246-1.jpg",
+    "img/p/t/2246-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/birjuchina-ligustrum-vulgare-25-35-sm/",
+  "published": true,
+  "sort": 730,
+  "seo": {
+    "description": "Листопадный, густоветвистый кустарник. - Высота 1 – 1,5 м. - Растет быстро, образует плотные, добротные кусты, подходящие для стрижки. - Цветет в июне – июле белыми цветами в плотных стоячих метелках. - Во вторую половину лета стоит с блестящими, черными ягодами. - Листья кожистые, заостренные, сохр"
+  }
+}

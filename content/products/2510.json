@@ -1,0 +1,62 @@
+{
+  "sku": "2510",
+  "slug": "2510",
+  "name": "Гортензия метельчатая, без указания сорта",
+  "latin": "",
+  "group": "shrubs",
+  "category": "gortenzija",
+  "genus": "Гортензии",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Гортензия метельчатая\nОдна из имеющихся сортовых метельчатых гортензий.",
+  "variants": [
+    {
+      "id": "7930",
+      "label": "0,8 литра,",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "2489",
+      "label": "0,8 литра,",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8947",
+      "label": "3 литра, 40-45 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": 45,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2510-0.jpg",
+    "img/p/2510-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2510-0.jpg",
+    "img/p/t/2510-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/2510/",
+  "published": true,
+  "sort": 980,
+  "seo": {
+    "description": "Одна из имеющихся сортовых метельчатых гортензий."
+  }
+}

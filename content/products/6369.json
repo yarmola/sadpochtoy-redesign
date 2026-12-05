@@ -1,0 +1,45 @@
+{
+  "sku": "6369",
+  "slug": "finskie-dekorativnye-yabloni-helen",
+  "name": "Яблоня декоративная \"Хелена\"",
+  "latin": "Malus \"Helena\"",
+  "group": "trees",
+  "category": "jablonja",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Яблоня декоративная \"Хелена\", Malus \"Helena\"",
+  "variants": [
+    {
+      "id": "6687",
+      "label": "0,8 литра, 10-15 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "9408",
+      "label": "10 литров, 140 см,  только Петербург",
+      "price": 2480,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 140,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/finskie-dekorativnye-yabloni-helen/",
+  "published": true,
+  "sort": 5420,
+  "seo": {
+    "description": "Компактная декоративная зимостойкая яблоня с красными цветами и пурпурной листвой. - Высота до 4 метров. - Цветет обильно, цветы розово-красные. - Листва с пурпурным оттенком."
+  }
+}

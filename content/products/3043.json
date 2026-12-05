@@ -1,0 +1,54 @@
+{
+  "sku": "3043",
+  "slug": "bojaryshnik-peristonadrezannyj-crataegus-pinnatifida-17-2-l-35-50-sm-",
+  "name": "Боярышник перистонадрезанный",
+  "latin": "Crataegus pinnatifida",
+  "group": "berries",
+  "category": "bojaryshnik",
+  "genus": "Боярышники",
+  "collections": [
+    "big",
+    "rare",
+    "sale"
+  ],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды",
+    "Для изгороди"
+  ],
+  "description": "Боярышник перистонадрезанный, Crataegus pinnatifida\nКрасивый, коллекционный  дальневосточный боярышник.",
+  "variants": [
+    {
+      "id": "6330",
+      "label": "4 литра, 70-90 см, только Петербург",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 4,
+      "height": 90,
+      "spbOnly": true
+    },
+    {
+      "id": "8397",
+      "label": "8 литров, 120 см, только Петербург",
+      "price": 1590,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 8,
+      "height": 120,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/3043-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3043-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/bojaryshnik-peristonadrezannyj-crataegus-pinnatifida-17-2-l-35-50-sm-/",
+  "published": true,
+  "sort": 1360,
+  "seo": {
+    "description": "Один из наиболее красивых и зимостойких боярышников. - Родина - Дальний Восток. - Сильноветвистое дерево, хорошо переносит стрижку. - Плоды красные, кисловатого вкуса, довольно крупные, употребляются для различных заготовок. - Без формовки достигает высоты 4 - 6 м. - Путем обрезки можно формировать "
+  }
+}

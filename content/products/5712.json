@@ -1,0 +1,53 @@
+{
+  "sku": "5712",
+  "slug": "topol-lavrolistnyy-ropulus-laurifolia-2-litra-60---70-sm-1-1-1",
+  "name": "Тополь душистый",
+  "latin": "Populus suaveolens",
+  "group": "trees",
+  "category": "topol",
+  "genus": "Тополь",
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Тополь душистый, Populus suaveolens\nЗимостойкий быстрорастущий тополь с ароматными листьями.\n- Фото Юлии Борисовой (общий вид тополя) и Марины Скотниковой с сайта plantarium.ru",
+  "variants": [
+    {
+      "id": "4742",
+      "label": "0.8 литр, 50 см",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "5647",
+      "label": "10 литров, 40 см (подрезан)",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 10,
+      "height": 40,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5712-0.jpg",
+    "img/p/5712-1.jpg",
+    "img/p/5712-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5712-0.jpg",
+    "img/p/t/5712-1.jpg",
+    "img/p/t/5712-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/topol-lavrolistnyy-ropulus-laurifolia-2-litra-60---70-sm-1-1-1/",
+  "published": true,
+  "sort": 3490,
+  "seo": {
+    "description": "Ценится за исключительную зимостойкость, быстрый рост и ароматические вещества, выделяемые листьями. - Родина Восточная Сибирь. - Растет быстро. - Цветет одновременно с распусканием листьев. - Исключительно зимостоек. - Дезинфицирует воздух выделяемыми ароматическими веществами."
+  }
+}

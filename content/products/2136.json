@@ -1,0 +1,60 @@
+{
+  "sku": "2136",
+  "slug": "labaznik-dlanelistnyj-",
+  "name": "Лабазник дланевидный",
+  "latin": "Filipendula palmata",
+  "group": "perennials",
+  "category": "labaznik",
+  "genus": "Лабазник",
+  "collections": [
+    "big"
+  ],
+  "tags": [],
+  "description": "Лабазник дланевидный. Filipendula palmata.\nМноголетнее корневищное растение до 100 см высотой.\n- Абсолютно зимостоек и неприхотлив.\n- В саду можно использовать как одиночное крупное акцентное растение, на заднем плане как фон для других растений или прикрыть его резной листвой что-либо неинтересное.",
+  "variants": [
+    {
+      "id": "2312",
+      "label": "0,8 литра",
+      "price": 190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6975",
+      "label": "1,9 литра",
+      "price": 290,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8331",
+      "label": "3 литра",
+      "price": 340,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2136-0.jpg",
+    "img/p/2136-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2136-0.jpg",
+    "img/p/t/2136-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/labaznik-dlanelistnyj-/",
+  "published": true,
+  "sort": 600,
+  "seo": {
+    "description": "Многолетнее корневищное растение до 100 см высотой. - Цветки белые, собраны в метельчатые соцветия до 25 см длиной. - Дальневосточный вид. - Лабазник получил свое название за пятипалую форму листьев, напоминающих ладонь."
+  }
+}

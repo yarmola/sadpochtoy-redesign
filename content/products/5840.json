@@ -1,0 +1,54 @@
+{
+  "sku": "5840",
+  "slug": "astra-nizkoroslaya-forma-1-2-1-1",
+  "name": "Астра ново-английская \"Анденкен ан Алма Потшке\", Aster noviangliae \"",
+  "latin": "Andenken an Alma Potschke\"",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра ново-английская \"Анденкен ан Алма Потшке\", Aster noviangliae \"Andenken an Alma Potschke\"\nНадежная, зимостойкая астра с карминовыми цветами.\n- Название преводится как \"Памяти Алмы Птошке\".\n- Образует мощный куст, который хорошо смотрится весь летний сезон, как с цветами, так и до цветения.\n- Используется либо как одиночное, акцентное растение, так и растение второго-третьего плана в цветниках.",
+  "variants": [
+    {
+      "id": "5228",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5586",
+      "label": "2 литра, часть корня копаем под заказ",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5840-0.jpg",
+    "img/p/5840-1.jpg",
+    "img/p/5840-2.jpg",
+    "img/p/5840-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5840-0.jpg",
+    "img/p/t/5840-1.jpg",
+    "img/p/t/5840-2.jpg",
+    "img/p/t/5840-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-nizkoroslaya-forma-1-2-1-1/",
+  "published": true,
+  "sort": 3720,
+  "seo": {
+    "description": "Многолетняя зимостойкая астра с карминовыми цветами. - Высота 0,9-1,2 метра. - Цветение с конца августа-сентября, продолжительное и обильное. - Зимует без проблем."
+  }
+}

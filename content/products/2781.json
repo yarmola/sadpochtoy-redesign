@@ -1,0 +1,56 @@
+{
+  "sku": "2781",
+  "slug": "mozhzhevelnik-kitayskiy-mint-dzhulep-juniperus-chinensis-mint-julep-08-l-15---25-sm",
+  "name": "Можжевельник китайский \"Минт Джулеп\", Juniperus chinensis \"Mint Julep\"",
+  "latin": "Juniperus chinensis \"",
+  "group": "shrubs",
+  "category": "mozhzhevelniki",
+  "genus": "Можжевельники",
+  "collections": [],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Можжевельник китайский \"Минт Джулеп\", Juniperus chinensis \"Mint Julep\".\nКуст правильной формы, разрастающийся вширь и вверх, что достигается за счет роста ветвей в определенных направлениях.\n- Прекрасное, устойчивое растение.\n- В петербургском климате практически не подгорает  весной, в отличие от многих других сортов.\n- Выведен в США. В Европе с 1960 года.\n- Хорошо растет как на солнце, так и при затенении. Пример - наши Минт Джулепы, один из которых растет в тени большого ореха, а два других - на полном солнце.",
+  "variants": [
+    {
+      "id": "5035",
+      "label": "0,8 литра, 20-25 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "2597",
+      "label": "0,8 литра, 25-35 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2781-0.jpg",
+    "img/p/2781-1.jpg",
+    "img/p/2781-2.jpg",
+    "img/p/2781-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2781-0.jpg",
+    "img/p/t/2781-1.jpg",
+    "img/p/t/2781-2.jpg",
+    "img/p/t/2781-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/mozhzhevelnik-kitayskiy-mint-dzhulep-juniperus-chinensis-mint-julep-08-l-15---25-sm/",
+  "published": true,
+  "sort": 1200,
+  "seo": {
+    "description": "Невысокий кустарник с плоской вершиной, разрастающийся вширь и вверх, что достигается за счет роста ветвей ярусами. - Отличное, устойчивое растение. - В процессе свободного роста формирует массив с плоской вершиной. - У нас в возрасте около 20 лет имеет высоту 1 метр при ширине около 2,5-3 метров. -"
+  }
+}

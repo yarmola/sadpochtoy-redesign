@@ -1,0 +1,68 @@
+{
+  "sku": "5247",
+  "slug": "3965-1",
+  "name": "Кипарисовик горохоплодный \"Плюмоза Аурея\", Chamaecyparis pisifera \"Plumosa Aurea\"",
+  "latin": "Chamaecyparis pisifera \"",
+  "group": "shrubs",
+  "category": "kiparisoviki",
+  "genus": "Кипарисовики",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Хвойное"
+  ],
+  "description": "Кипарисовик горохоплодный \"Плюмоза Аурея\", Chamaecyparis pisifera \"Plumosa Aurea\"\nВечнозеленое хвойное растение c золотистой хвоей.\n- Форма кипарисовика горохоплодного \"Плюмоза\". Обнаружена в Японии.",
+  "variants": [
+    {
+      "id": "8049",
+      "label": "0,8 литра, 10-20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8829",
+      "label": "0,8 литра, 25-35см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "8660",
+      "label": "10 литров, 200 см, только Петербург (акция 50% скидка от цены)",
+      "price": 2400,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 200,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5247-0.jpg",
+    "img/p/5247-1.jpg",
+    "img/p/5247-2.jpg",
+    "img/p/5247-3.jpg",
+    "img/p/5247-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5247-0.jpg",
+    "img/p/t/5247-1.jpg",
+    "img/p/t/5247-2.jpg",
+    "img/p/t/5247-3.jpg",
+    "img/p/t/5247-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3965-1/",
+  "published": true,
+  "sort": 2410,
+  "seo": {
+    "description": "Красивое вечнозеленое хвойное растение с золотистой хвоей и \"перистыми\" ветвями. Золотистая форма кипарисовика горохоплодного \"Плюмоза\". - Устойчивый кипарисовик ширококонической формы. Высота обычно в 1,5 - 2 раза больше ширины. - Хвоя золотисто-желтая, зимой окраска становится ярче. - В Петербурге"
+  }
+}

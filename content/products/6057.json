@@ -1,0 +1,53 @@
+{
+  "sku": "6057",
+  "slug": "klen-s-girlyandami-bin",
+  "name": "Клен Генри",
+  "latin": "Acer henryi",
+  "group": "trees",
+  "category": "kleny",
+  "genus": null,
+  "collections": [
+    "new",
+    "rare"
+  ],
+  "tags": [],
+  "description": "Клен Генри, Acer henryi\nНевысокий декоративный клен.\n- Родина - Центральный Китай.\n- Осенью листва окрашивается в золотисто-желтые цвета.",
+  "variants": [
+    {
+      "id": "5798",
+      "label": "1,9 литра, 60-80 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": 80,
+      "spbOnly": false
+    },
+    {
+      "id": "6347",
+      "label": "3 литра, 40-55 см",
+      "price": 1990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 55,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6057-0.jpg",
+    "img/p/6057-1.jpg",
+    "img/p/6057-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6057-0.jpg",
+    "img/p/t/6057-1.jpg",
+    "img/p/t/6057-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-s-girlyandami-bin/",
+  "published": true,
+  "sort": 4510,
+  "seo": {
+    "description": "Оригинальный невысокий клен с оранжево-желтой корой и гирляндами семян-крылаток. - Высота 8-10 м. - Кора оранжево-желтая со светлыми полосками. - Цветы и семена-крылатки в длинных свисающих гирляндах. - Растет и плодоносит в ботаническом саду Петербурга."
+  }
+}

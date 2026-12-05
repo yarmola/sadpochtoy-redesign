@@ -1,0 +1,48 @@
+{
+  "sku": "6316",
+  "slug": "buzina-pestrolistnaya",
+  "name": "Бузина черная \"Ауреомаргината\", Sambucus nigra \"Aureomarginata\"",
+  "latin": "Sambucus nigra \"",
+  "group": "shrubs",
+  "category": "buzina",
+  "genus": "Бузина",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Бузина черная \"Ауреомаргината\", Sambucus nigra \"Aureomarginata\"\nПёстролистная бузина с желто-белым окаймлением на листьях.\n- Хорошо переносит короткую обрезку, которая используется для создания более плотной и компактной кроны.",
+  "variants": [
+    {
+      "id": "7099",
+      "label": "6 литров, 30 см",
+      "price": 1890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8355",
+      "label": "10 литров, 50 см, только Петербург",
+      "price": 2990,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 50,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6316-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6316-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/buzina-pestrolistnaya/",
+  "published": true,
+  "sort": 5260,
+  "seo": {
+    "description": "Зимостойкая форма бузины с желто-белым краем зеленого листа. - Высота 1,5-2,5 метра. - Растет быстро. - Сильная побегообразовательная способность. - Цветы белые, в зонтиковидных соцветиях."
+  }
+}

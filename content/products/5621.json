@@ -1,0 +1,53 @@
+{
+  "sku": "5621",
+  "slug": "lipa-melkolistnaja-ili-serdcevidnaja-tilia-cordata-08-l-30-60-sm-1",
+  "name": "Липа маньчжурская, Тilia mandshurica",
+  "latin": "Tilia mandshurica",
+  "group": "trees",
+  "category": "lipa",
+  "genus": "Липа",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Липа маньчжурская, Тilia mandshurica\nОтличное устойчивое садовое растение.",
+  "variants": [
+    {
+      "id": "4443",
+      "label": "1 литр, 30 см",
+      "price": 620,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "4442",
+      "label": "1,5 литра, 100 см",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": 100,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5621-0.jpg",
+    "img/p/5621-1.jpg",
+    "img/p/5621-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5621-0.jpg",
+    "img/p/t/5621-1.jpg",
+    "img/p/t/5621-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/lipa-melkolistnaja-ili-serdcevidnaja-tilia-cordata-08-l-30-60-sm-1/",
+  "published": true,
+  "sort": 3070,
+  "seo": {
+    "description": "Дальневосточная липа, красивое дерево с густой кроной правильной формы. - Листва с серебристым оттенком. - По размерам заметно меньше липы европейской. - В Петербурге вполне зимостойка. - Теневынослива."
+  }
+}

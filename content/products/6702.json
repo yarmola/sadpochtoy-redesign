@@ -1,0 +1,48 @@
+{
+  "sku": "6702",
+  "slug": "ovsyanitsa-sizaya-kadantseva",
+  "name": "Овсяница сизая",
+  "latin": "Festuca glauca",
+  "group": "perennials",
+  "category": "ovsyanitsa",
+  "genus": "Овсяница",
+  "collections": [
+    "new"
+  ],
+  "tags": [],
+  "description": "Овсяница сизая, Festuca glauca\nСимпатичное травянистое растение с сизой листвой.\n- Рекомендуется периодически, раз в 3-4 года, делить.\n- Цветет в мае-июне.\n- Почва проницаемая, сухая или умеренно влажная с малым содержанием органики.\n- Более холодостойки молодые экземпляры.\n- Может расти на известковых почвах.",
+  "variants": [
+    {
+      "id": "7520",
+      "label": "0,8 литр",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7859",
+      "label": "2 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6702-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6702-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ovsyanitsa-sizaya-kadantseva/",
+  "published": true,
+  "sort": 6400,
+  "seo": {
+    "description": "Травянистый многолетник с тонкими сине-серыми листьями, образующими полукруглый кустик. - Высота 30-60 см. - Хорошо смотрится как при одиночной посадке, так и группами. - Лучше растет на открытых местах с легкой, проницаемой почвой."
+  }
+}

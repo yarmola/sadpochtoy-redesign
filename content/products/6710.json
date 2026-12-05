@@ -1,0 +1,98 @@
+{
+  "sku": "6710",
+  "slug": "pterokariya-rhoifolia",
+  "name": "Птерокария сумахолистная , Pterocarya rhoifolia, сеянцы из местных семян",
+  "latin": "Pterocarya rhoifolia",
+  "group": "trees",
+  "category": null,
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Птерокария узкокрылая , Pterocarya rhoifolia, сеянцы из местных семян\n- Семейство ореховых.\n- Растет и плодоносит в Петербурге. Есть, например, в парке Ботанического сада БИН РАН.\n- Растет быстро.\n- В отличие от птерокарии узкокрылой, семена заключены в округлые крылатки (у узкокрылой это носики, похожие на кленовые) и черешок листьев без крылообразных наростов.",
+  "variants": [
+    {
+      "id": "7559",
+      "label": "0,8 литр, 15-25 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "7560",
+      "label": "0,8 литр, 30-40 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "9081",
+      "label": "0,8 литр, 45-50 см",
+      "price": 940,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "9392",
+      "label": "1,6 литра, 20-30",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.6,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9393",
+      "label": "1,6 литра, 45-60 см",
+      "price": 940,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.6,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "9394",
+      "label": "1,6 литра, 75-80 см, только Петербург",
+      "price": 990,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 1.6,
+      "height": 80,
+      "spbOnly": true
+    },
+    {
+      "id": "9395",
+      "label": "3 литра, 75-95 см, только Петербург",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 95,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/6710-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6710-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pterokariya-rhoifolia/",
+  "published": true,
+  "sort": 6420,
+  "seo": {
+    "description": "Растение из семейства ореховых с большими оригинальными листьями и необычными гирляндами плодов. - Зимостойка в Петербурге. - В десятилетнем возрасте - дерево около 5 метров. - После цветения на ветках образуются длинные гирлянды плодиков, которые постепенно меняют свой цвет. - Ажурные листья на дли"
+  }
+}

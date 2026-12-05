@@ -1,0 +1,70 @@
+{
+  "sku": "5957",
+  "slug": "tuya-zapadnaya-stolwijk",
+  "name": "Туя западная  \"Столвик\", Thuja occidentalis \"Stolwijk\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Туя западная \"Столвик\", Thuja occidentalis \"Stolwijk\"\nКомпактная туя с бело-желтыми концапи зеленых побегов.\n- Выведена в Голландии в 1986 году.\n- Характер роста - вертикальный, форма с возрастом меняется.\n- Фото с сайта sad2.info.",
+  "variants": [
+    {
+      "id": "5692",
+      "label": "0,8 литра, 10-15 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 15,
+      "spbOnly": false
+    },
+    {
+      "id": "9267",
+      "label": "0,8 литра, 30-40 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "6022",
+      "label": "0,8 литра, 60 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "9434",
+      "label": "10 литров 140 см, только Петербург (Акция - 50% скидка)",
+      "price": 2480,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 10,
+      "height": 140,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5957-0.jpg",
+    "img/p/5957-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5957-0.jpg",
+    "img/p/t/5957-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-stolwijk/",
+  "published": true,
+  "sort": 4290,
+  "seo": {
+    "description": "Карликовая туя с высотой в 10 лет около метра. Интересна плотной нерегулярной кроной и оригинальной расцветкой за счет желто-кремовых кончиков зеленых ветвей. - Нижняя часть кроны более плотная по сравнению с верхней, в то время как обычно у туй бывает наоборот. - Форма кроны может варьироваться. - "
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "sku": "5848",
+  "slug": "astra-nizkoroslaya-forma-1-4-1",
+  "name": "Астра кустарниковая \"Элис Хэслем \", Aster dumosus \"Alice Haslam\"",
+  "latin": "Aster dumosus \"",
+  "group": "perennials",
+  "category": "astra",
+  "genus": "Астра",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астра кустарниковая \"Элис Хэслем \", Aster dumous \"Alice Haslam\"\nНадежная зимостойкая астра, давно выращиваемая в нашем саду.",
+  "variants": [
+    {
+      "id": "5296",
+      "label": "0,8 литра",
+      "price": 360,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5298",
+      "label": "1,9 литра,",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.9,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5848-0.jpg",
+    "img/p/5848-1.jpg",
+    "img/p/5848-2.jpg",
+    "img/p/5848-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5848-0.jpg",
+    "img/p/t/5848-1.jpg",
+    "img/p/t/5848-2.jpg",
+    "img/p/t/5848-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astra-nizkoroslaya-forma-1-4-1/",
+  "published": true,
+  "sort": 3790,
+  "seo": {
+    "description": "Многолетняя махровая невысокая астра. - Высота - 50-60 см - Цветки махровые, розовые. - Цвет в сентябре-октябре. - Зимостойка в Петербурге."
+  }
+}

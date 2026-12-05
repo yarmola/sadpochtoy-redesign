@@ -1,0 +1,60 @@
+{
+  "sku": "6117",
+  "slug": "kiparisovik-lavsona-columnaris",
+  "name": "Кипарисовик Лавсона \" Колумнарис\", Chamaecyparis lawsoniana \"Columnaris\"",
+  "latin": "Chamaecyparis lawsoniana \"",
+  "group": "shrubs",
+  "category": "kiparisoviki",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Хвойное"
+  ],
+  "description": "Кипарисовик Лавсона \" Колумнарис\", Chamaecyparis lawsoniana \"Columnaris\"\nФормирует средневысокую, ярко-зеленую колонну.\n- Можно сажать в тени от полуденного солнца.\n- Второе фото с сайта ekosad-vsem.ru",
+  "variants": [
+    {
+      "id": "8980",
+      "label": "0,8 литра, 20 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "7366",
+      "label": "0,8 литра, 30-40 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 0.8,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "9453",
+      "label": "0,8 литра, 50 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6117-0.jpg",
+    "img/p/6117-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6117-0.jpg",
+    "img/p/t/6117-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/kiparisovik-lavsona-columnaris/",
+  "published": true,
+  "sort": 4610,
+  "seo": {
+    "description": "Колоновидный кипарисовик с ярко-зеленой хвоей. - Высота многолетних растений - до 5 м. - Крона узко-колоновидная. - Нормально растет при частичном затенении. - Зимостоек."
+  }
+}

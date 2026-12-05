@@ -1,0 +1,53 @@
+{
+  "sku": "6980",
+  "slug": "tuya-zapadnaya-nitevidnaya-filiformisthuja-occidentalis-filiformis",
+  "name": "Туя западная нитевидная \"Филиформис\",Thuja occidentalis \"Filiformis\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": "Туи менее 3-4 метров",
+  "collections": [
+    "new",
+    "recommended"
+  ],
+  "tags": [],
+  "description": "Растущая вширь беспроблемная туя с плакучими побегами.\n- Не требует пдрезки, формирования.\n- Каждая ветвь, постепенно обрастая побегами, образует очередной уступ общей зеленой подушки, которую формирует эта туя.",
+  "variants": [
+    {
+      "id": "8414",
+      "label": "0,8 литра, 15-25 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "8415",
+      "label": "3 литра",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6980-0.jpg",
+    "img/p/6980-1.jpg",
+    "img/p/6980-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6980-0.jpg",
+    "img/p/t/6980-1.jpg",
+    "img/p/t/6980-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-nitevidnaya-filiformisthuja-occidentalis-filiformis/",
+  "published": true,
+  "sort": 6980,
+  "seo": {
+    "description": "Зимостойкая низкая туя с нитевидными плакучими побегами, растущая в стороны. - Высота в 20 лет 60см при ширине 2 м. - Разрастается в стороны образуя зеленую подушку неправильной форы. - По результатам двадцатилетнего выращивания в Ленинградской области полностью зимостойка и не подгорает весной."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "sku": "2643",
+  "slug": "fialka-kanadskaja-viola-canadensis-1-l",
+  "name": "Фиалка канадская",
+  "latin": "Viola canadensis",
+  "group": "perennials",
+  "category": "fialka",
+  "genus": "Фиалка",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Фиалка канадская, Viola canadensis\nНебольшое изящное многолетнее цветущее растение.\n- Родина - горные районы Канады.\n- Хорошо растет и зимует в Петербурге.",
+  "variants": [
+    {
+      "id": "2537",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "6934",
+      "label": "1,5 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9151",
+      "label": "2,5 литра",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9150",
+      "label": "3 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2643-0.jpg",
+    "img/p/2643-1.jpg",
+    "img/p/2643-2.jpg",
+    "img/p/2643-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2643-0.jpg",
+    "img/p/t/2643-1.jpg",
+    "img/p/t/2643-2.jpg",
+    "img/p/t/2643-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/fialka-kanadskaja-viola-canadensis-1-l/",
+  "published": true,
+  "sort": 1060,
+  "seo": {
+    "description": "Невысокое изящное ползучее многолетнее цветущее растение. - Образует низкие, цветущие коврики. - Высота - 10-15 см. - Длительно и обильно цветет. - Цветы белые, возвышающиеся над зелеными листьями. - Может расти в полутени. - Растение для переднего плана цветников, приствольных кругов и оживления тр"
+  }
+}

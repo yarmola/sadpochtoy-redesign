@@ -1,0 +1,84 @@
+{
+  "sku": "2935",
+  "slug": "klen-ginnala-ili-prirechnyj-acer-ginnala-1-l-15-20-sm",
+  "name": "Клен Гиннала или приречный",
+  "latin": "Acer ginnala",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [
+    "recommended"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Клен Гиннала или приречный,Acer ginnala\nДизайнерский кустовой клен с красными декоративными семенами-носиками и интересной осенней окраской листьев.\n- Зимостоек и неприхотлив.",
+  "variants": [
+    {
+      "id": "8949",
+      "label": "2 литра, 25-40 см",
+      "price": 590,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": 40,
+      "spbOnly": false
+    },
+    {
+      "id": "6871",
+      "label": "2 литра, 65-85 см, только Петербург",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 2,
+      "height": 85,
+      "spbOnly": true
+    },
+    {
+      "id": "7399",
+      "label": "3 литра, 30 см",
+      "price": 840,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8751",
+      "label": "3 литра, 90 см, только Петербург",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/2935-0.jpg",
+    "img/p/2935-1.jpg",
+    "img/p/2935-2.jpg",
+    "img/p/2935-3.jpg",
+    "img/p/2935-4.jpg",
+    "img/p/2935-5.jpg",
+    "img/p/2935-6.jpg",
+    "img/p/2935-7.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2935-0.jpg",
+    "img/p/t/2935-1.jpg",
+    "img/p/t/2935-2.jpg",
+    "img/p/t/2935-3.jpg",
+    "img/p/t/2935-4.jpg",
+    "img/p/t/2935-5.jpg",
+    "img/p/t/2935-6.jpg",
+    "img/p/t/2935-7.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-ginnala-ili-prirechnyj-acer-ginnala-1-l-15-20-sm/",
+  "published": true,
+  "sort": 1310,
+  "seo": {
+    "description": "Один из наиболее популярных и красивых кустовых кленов. - Особенно красив осенью, после покраснения листвы, когда выделяется огненно-красным пятном на фоне окружающей зелени. - Цветет в начале лета. - Завязывает много семян-носиков, красными гроздями рассыпанных по всему дереву и украшающих клен. - "
+  }
+}

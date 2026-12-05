@@ -1,0 +1,61 @@
+{
+  "sku": "6609",
+  "slug": "astrantsiya-krupnaya-lars-astrantia-major-lars",
+  "name": "Астранция крупная «Ларс», Astrantia major «Lars»",
+  "latin": "Astrantia major «",
+  "group": "perennials",
+  "category": "astrantsiya",
+  "genus": "Астранция",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Астранция крупная «Ларс», Astrantia major «Lars»\nУстойчивый сорт астранции с розово-красными цветами.\n- Предпочитает полутень.\n- Хороший кандидат для цветников в тенистой части участка.\n- Разрастается в куртину, но не агрессивна.",
+  "variants": [
+    {
+      "id": "7251",
+      "label": "1,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8488",
+      "label": "2 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7516",
+      "label": "3 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6609-0.jpg",
+    "img/p/6609-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6609-0.jpg",
+    "img/p/t/6609-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astrantsiya-krupnaya-lars-astrantia-major-lars/",
+  "published": true,
+  "sort": 6100,
+  "seo": {
+    "description": "Зимостойкий цветущий средневысокий многолетник для второго ряда цветника и куртин в тенистых местах. - Высота 50-70 см. - Цветет в течение месяца с конца июня. - Цветки с бледно-розовым центром и красным окаймлением. - В Петербурге зимует без укрытия."
+  }
+}

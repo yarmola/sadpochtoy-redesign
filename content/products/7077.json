@@ -1,0 +1,57 @@
+{
+  "sku": "7077",
+  "slug": "nabor-sortovykh-irisov-miks-sortov---kondillanayt-embesrosuiza",
+  "name": "Набор сортовых лилейников,  микс сортов - Кондилла/Найт Эмберс/Росуиза/ Бамбу Блэки, Элеонора",
+  "latin": "",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": "Лилейник",
+  "collections": [
+    "sale",
+    "sets"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Набор для озеленения, лилейники - сортовой микс\nКондилла/Найт Эмберс/Росуиза/ Бамбу Блэки, Элеонора",
+  "variants": [
+    {
+      "id": "9240",
+      "label": "2-3 литра, (Набор из 3 растений) скидка 20 %",
+      "price": 1280,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9242",
+      "label": "2-3 литра, (Набор из 5 растений) скидка 20 %",
+      "price": 1980,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7077-0.jpg",
+    "img/p/7077-1.jpg",
+    "img/p/7077-2.jpg",
+    "img/p/7077-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7077-0.jpg",
+    "img/p/t/7077-1.jpg",
+    "img/p/t/7077-2.jpg",
+    "img/p/t/7077-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/nabor-sortovykh-irisov-miks-sortov---kondillanayt-embesrosuiza/",
+  "published": true,
+  "sort": 7480,
+  "seo": {
+    "description": "В наборе представлен микс из нескольких сортов лилейников - Кондилла, Найт Эмбес, Росуиза, Бамбу Блэкки - Можно выбрать наборы, состоящие из трех, четырех и пяти штук лилейников. - Сорта в наборах распределены случайным образом. - Фото этих сортов лилейников можно посмотреть пролистав фото на страни"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "sku": "6695",
+  "slug": "ochitnik-stardast-stardust",
+  "name": "Очиток или седум \"Стардаст\"",
+  "latin": "Sedum \"Stardust\"",
+  "group": "perennials",
+  "category": "ochitnik",
+  "genus": "Очитки и очитники",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Очиток или седум \"Стардаст\", Sedum \"Stardust\"\nНеприхотливый, компактный суккулент с мясистыми листьями, образующий живописные цветущие подушки.\n- Используется для зимних букетов.\n- Побеги, срезанные осенью, укореняются в воде.",
+  "variants": [
+    {
+      "id": "7430",
+      "label": "1 литр",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7431",
+      "label": "2 литра",
+      "price": 700,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6695-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6695-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/ochitnik-stardast-stardust/",
+  "published": true,
+  "sort": 6360,
+  "seo": {
+    "description": "Суккулент, образующий подушкообразные \"кочки\" с многочисленными белыми цветами наверху. - Сортовой признак - зеленовато-белые разводы на листьях. - Высота 40-50 см. - Цветки белые, в щитковых соцветиях на концах побегов. - После цветения щитки с семенами остаются до зимы, создавая иллюзию продолжающ"
+  }
+}

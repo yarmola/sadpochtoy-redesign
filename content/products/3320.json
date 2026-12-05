@@ -1,0 +1,49 @@
+{
+  "sku": "3320",
+  "slug": "zhimolost-sadovaja-chernichka-08-l-15-20-sm",
+  "name": "Жимолость садовая «Черничка»",
+  "latin": "",
+  "group": "berries",
+  "category": "zhimolost-sadovaja",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Съедобные плоды"
+  ],
+  "description": "Жимолость садовая «Черничка».\nЯгоды по вкусу напоминают чернику.",
+  "variants": [
+    {
+      "id": "2887",
+      "label": "1 литр, 15-20 см",
+      "price": 750,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "7060",
+      "label": "3 литра, 20-30 см",
+      "price": 1120,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3320-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3320-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/zhimolost-sadovaja-chernichka-08-l-15-20-sm/",
+  "published": true,
+  "sort": 1590,
+  "seo": {
+    "description": "Название определяется вкусом ягод. Они, действительно, по вкусу напоминают чернику. - Высота кустов около метра. - Зимостойка и неприхотлива."
+  }
+}

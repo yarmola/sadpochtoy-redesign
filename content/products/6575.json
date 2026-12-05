@@ -1,0 +1,62 @@
+{
+  "sku": "6575",
+  "slug": "astrantsiya-naibolshaya-astrantia-maxima-1",
+  "name": "Астранция крупная \"Мулен Руж\"",
+  "latin": "Astrantia major",
+  "group": "perennials",
+  "category": "astrantsiya",
+  "genus": "Астранция",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Астранция крупная, Astrantia major\nНеприхотливый и зимостойкий быстрорастущий многолетник с многочисленными изящными цветами.",
+  "variants": [
+    {
+      "id": "7202",
+      "label": "0,8 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9331",
+      "label": "1,5 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9332",
+      "label": "3 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6575-0.jpg",
+    "img/p/6575-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6575-0.jpg",
+    "img/p/t/6575-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astrantsiya-naibolshaya-astrantia-maxima-1/",
+  "published": true,
+  "sort": 5930,
+  "seo": {
+    "description": "Быстро растущий зимостойкий многолетник с необычными изящными цветами. - Высота 40-60 см. - Обильно и длительно цветет в июне-июле. - Быстро разрастается. - Зимует без укрытия."
+  }
+}

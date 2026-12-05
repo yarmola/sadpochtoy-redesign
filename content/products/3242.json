@@ -1,0 +1,56 @@
+{
+  "sku": "3242",
+  "slug": "pahizandra-verhushechnaja-rachysandra-terminalis-05-1-l-",
+  "name": "Пахизандра верхушечная, Рachysandra terminalis",
+  "latin": "Pachysandra terminalis",
+  "group": "perennials",
+  "category": "pahizandra",
+  "genus": "Пахизандра",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Вечнозелёное"
+  ],
+  "description": "Пахизандра верхушечная, Рachysandra terminalis\nВечнозеленый полукустарничек образующий за счет ползучего корня плотные куртины, зеленые, во все времена года.\n- Размножается делением - отделяются боковые побеги с отросшими корнями.\n- Деление лучше проводить ранней весной.\n- В более южных регионах возможно семенное размножение. В Петербурге семена не образуются.\n- Как почвопокровное растение, особенно полезна в сухих и затененных местах, где чувствует себя вполне комфортно.\n- Нормально зимует у нас в саду уже более десяти лет.",
+  "variants": [
+    {
+      "id": "2838",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5118",
+      "label": "3 литра",
+      "price": 870,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3242-0.jpg",
+    "img/p/3242-1.jpg",
+    "img/p/3242-2.jpg",
+    "img/p/3242-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3242-0.jpg",
+    "img/p/t/3242-1.jpg",
+    "img/p/t/3242-2.jpg",
+    "img/p/t/3242-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pahizandra-verhushechnaja-rachysandra-terminalis-05-1-l-/",
+  "published": true,
+  "sort": 1510,
+  "seo": {
+    "description": "Вечнозеленый лиственный полукустарничек с ползучим корнем, образующий плотные куртины из вертикальных побегов. - Высота 30 — 35 см - Темно-зеленые кожистые листья живут по три года, каждый год образуя на побеге новый ярус. В результате, покров из пахизандры верхушечной получается достаточно плотный,"
+  }
+}

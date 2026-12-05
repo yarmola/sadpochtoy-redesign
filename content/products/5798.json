@@ -1,0 +1,60 @@
+{
+  "sku": "5798",
+  "slug": "klen-borodatyj-nabor-1",
+  "name": "Клен бородатый или уссурийский",
+  "latin": "Acer barbinerve",
+  "group": "trees",
+  "category": "kleny",
+  "genus": "Клены",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Для изгороди"
+  ],
+  "description": "Клен бородатый или уссурийский, Acer barbinerve\nКрасивый невысокий клен с раскидистой кроной.",
+  "variants": [
+    {
+      "id": "7401",
+      "label": "1 литр, 20-25 см",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "5043",
+      "label": "3,5 литра, 60-100 см, только Петербург",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3.5,
+      "height": 100,
+      "spbOnly": true
+    },
+    {
+      "id": "5044",
+      "label": "6 литров, 45 см, только Петербург",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 6,
+      "height": 45,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5798-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5798-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/klen-borodatyj-nabor-1/",
+  "published": true,
+  "sort": 3540,
+  "seo": {
+    "description": "Кустовой декоративный клен с раскидистой кроной и резными листьями. - Родина – Дальний Восток. - Декоративен в течение всего года. - Растет быстро, хорошо переносит обрезку, дает поросль от пня. - Светолюбив. - Зимостоек в Петербурге. - Нетребователен к почве."
+  }
+}

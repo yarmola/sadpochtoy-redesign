@@ -1,0 +1,56 @@
+{
+  "sku": "5687",
+  "slug": "3419-1",
+  "name": "Жасмин (чубушник) венечный, Philadelfus coronarius, местная зимостойкая форма",
+  "latin": "Philadelfus coronarius",
+  "group": "shrubs",
+  "category": "zhasmin",
+  "genus": "Чубушники (жасмины)",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Жасмин (чубушник) венечный, Philadelfus coronarius\nНеприхотливый красивоцветущий кустарник. Весьма зимостоек. Хороший медонос.",
+  "variants": [
+    {
+      "id": "4606",
+      "label": "1 литр, 50 см",
+      "price": 750,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "4607",
+      "label": "3 литра",
+      "price": 890,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5687-0.jpg",
+    "img/p/5687-1.jpg",
+    "img/p/5687-2.jpg",
+    "img/p/5687-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5687-0.jpg",
+    "img/p/t/5687-1.jpg",
+    "img/p/t/5687-2.jpg",
+    "img/p/t/5687-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3419-1/",
+  "published": true,
+  "sort": 3340,
+  "seo": {
+    "description": "Великолепный весенне-цветущий зимостойкий кустарник. - Исходное растение - местная форма, давно и очень хорошо цветущая и зимующая в Петербурге. - Высота куста - 2-3 метра. - Цветки белые, ароматные, до 3-4 см в диаметре, по 3-7 в кистевидных соцветиях. - Растет быстро. - Вполне подходит для стрижки"
+  }
+}

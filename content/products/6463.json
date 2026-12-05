@@ -1,0 +1,60 @@
+{
+  "sku": "6463",
+  "slug": "geran-gimalayskaya-baby-blue-",
+  "name": "Герань гималайская \"Бэби Блю\", Geranium himalayense \"Baby Blue\"",
+  "latin": "Geranium himalayense \"",
+  "group": "perennials",
+  "category": "geran-otkrytyy-grunt",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Герань гималайская \"Бэби Блю\", Geranium himalayense \"Baby Blue\"\nНеприхотливый зимостойкий многолетник с длительным цветением во второй половине лета.\n- Местоположение - солнце или легкая полутень.",
+  "variants": [
+    {
+      "id": "6828",
+      "label": "0,8 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7008",
+      "label": "2 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 5,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "9186",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6463-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6463-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/geran-gimalayskaya-baby-blue-/",
+  "published": true,
+  "sort": 5670,
+  "seo": {
+    "description": "Невысокий устойчивый многолетник с резными листьями и сине-фиолетовыми цветами. - Высота 25-35 см. - Цветет в июле-сентябре. - Стебли ветвистые, оканчивающиеся цветами 4-5 см. - Зимует без укрытия."
+  }
+}

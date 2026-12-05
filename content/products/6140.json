@@ -1,0 +1,49 @@
+{
+  "sku": "6140",
+  "slug": "deytsiya-amurskaya-leva",
+  "name": "Дейция мелкоцветковая, или амурская, Deutzia parviflora, Deutzia amurensis",
+  "latin": "Deutzia parviflora",
+  "group": "shrubs",
+  "category": "dejcija",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Дейция мелкоцветковая, или амурская, Deutzia parviflora, Deutzia amurensis\nНеприхотливый устойчивый цветущий кустарник.\n- Одна из наиболее зимостойких дейций.\n- Дает корневую поросль.\n- Подходит для нестригущихся зеленых изгородей.",
+  "variants": [
+    {
+      "id": "5887",
+      "label": "0,8 литра, 10 см",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "6817",
+      "label": "0,8 литра, 50 см",
+      "price": 1480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6140-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6140-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/deytsiya-amurskaya-leva/",
+  "published": true,
+  "sort": 4670,
+  "seo": {
+    "description": "Зимостойкий, обильно цветущий раскидистый кустарник, пригодный для зеленых изгородей. - Высота - 2 метра. - Цветет весной белыми цветами в щитковых соцветиях. - Растет быстро и рано вступает в плодоношение. - Фото Лиды Онищенко сайта plantarium.ru"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "sku": "5616",
+  "slug": "pontsirus-tryokhlistochkovyy-citrus-trifoliata-ili-poncirus-trifoliata",
+  "name": "Понцирус трёхлисточковый, Citrus trifoliata или",
+  "latin": "Poncirus trifoliata",
+  "group": "tubs",
+  "category": null,
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Понцирус трёхлисточковый, Citrus trifoliata или Poncirus trifoliata\nСамое зимостойкое цитрусовое растение необычного вида с большими желтыми ароматными плодами.\n- В плодах основное место занимают крупные косточки, похожие на косточки лимона. Мякоти и сока мало.\n- Основная ценность плодов - аромат.\n- Широко используется как зимостойкий подвой для цитрусовых.\n- Хорошее растение для\nкадочной культуры\nи домашнего выращивания.",
+  "variants": [
+    {
+      "id": "6173",
+      "label": "1 литр, 7-10 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "6999",
+      "label": "3 литра, 10-15 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 15,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5616-0.jpg",
+    "img/p/5616-1.jpg",
+    "img/p/5616-2.jpg",
+    "img/p/5616-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5616-0.jpg",
+    "img/p/t/5616-1.jpg",
+    "img/p/t/5616-2.jpg",
+    "img/p/t/5616-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/pontsirus-tryokhlistochkovyy-citrus-trifoliata-ili-poncirus-trifoliata/",
+  "published": true,
+  "sort": 3060,
+  "seo": {
+    "description": "Самое зимостойкое и необычное по виду цитрусовое растение. - В природе кустарник или небольшое листопадное деревце. - Выглядит весьма экзотично за счет своеобразного строения колючих побегов. - Родина - Гималаи и Центральный Китай. - Переносит отрицательные температуры до минус 18 - 20 градусов. - Ц"
+  }
+}

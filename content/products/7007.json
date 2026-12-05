@@ -1,0 +1,50 @@
+{
+  "sku": "7007",
+  "slug": "belotsvetnik-vesenniy-leucojum-vernum",
+  "name": "Белоцветник весенний",
+  "latin": "Leucojum vernum",
+  "group": "perennials",
+  "category": "belotsvetnik",
+  "genus": "Белоцветник",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Белоцветник весенний, Leucojum vernum\nЗимостойкий луковичный первоцвет, не боящийся весенних заморозков.\n- Классическое раннецветущее растение - выращивается в садах более 600 лет.\n- Зацветает в конце марта и цветет 20-30 дней.\n- После цветения образуется мясистая коробочка с семенами.",
+  "variants": [
+    {
+      "id": "8601",
+      "label": "0,8 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8602",
+      "label": "1,5  литра",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7007-0.jpg",
+    "img/p/7007-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7007-0.jpg",
+    "img/p/t/7007-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/belotsvetnik-vesenniy-leucojum-vernum/",
+  "published": true,
+  "sort": 7090,
+  "seo": {
+    "description": "Раннецветущее луковичное растение с белыми цветами. - Цветет рано весной. - Цветы - белые колокольчики с желтыми концами лепестков. - Высота 15-20 см. - Цветоносы высотой 25-30 см. - Размножается за счет образования дочерних луковиц и посева семян. - Зимует без укрытия."
+  }
+}

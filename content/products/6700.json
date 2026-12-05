@@ -1,0 +1,64 @@
+{
+  "sku": "6700",
+  "slug": "tuya-zapadnaya-litl-dzhem-thuja-occidentalis-little-gem",
+  "name": "Туя западная \"Литл Джем\", Thuja occidentalis \"Little Gem\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": "Туи менее 3-4 метров",
+  "collections": [],
+  "tags": [
+    "Хвойное",
+    "Для изгороди"
+  ],
+  "description": "Туя западная \"Литл Джем\", Thuja occidentalis \"Little Gem\"",
+  "variants": [
+    {
+      "id": "7512",
+      "label": "0,8 литра, 7-10 см",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "9280",
+      "label": "2 литра, 10 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": 10,
+      "spbOnly": false
+    },
+    {
+      "id": "7513",
+      "label": "3 литра, 35 см",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "9414",
+      "label": "6 литров, 35 см, только Петербург",
+      "price": 1380,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 35,
+      "spbOnly": true
+    }
+  ],
+  "images": [],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuya-zapadnaya-litl-dzhem-thuja-occidentalis-little-gem/",
+  "published": true,
+  "sort": 6390,
+  "seo": {
+    "description": "Карликовая туя подушкообразной формы. - Высота в 10 лет 40-60см при диаметре 60-70 см. - Хвоя светло-зеленая. - Зимой хвоя приобретает бронзовый оттенок."
+  }
+}

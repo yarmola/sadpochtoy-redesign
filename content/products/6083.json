@@ -1,0 +1,48 @@
+{
+  "sku": "6083",
+  "slug": "spireya-krispa",
+  "name": "Спирея японская \"Криспа\", Spiraea japonica \"Crispa\"",
+  "latin": "Spiraea japonica \"",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Спирея японская \"Криспа\", Spiraea japonica \"Crispa\"\nОтличный, необычного вида сорт японской спиреи.\n- Хорошо зимует.\n- Высота 50-60 см.\n- Формирует компактный куст, особенно, если помогать этому весенней обрезкой.\n- Полезно раз в 3-4 года для омоложения куста обрезать весной побеги на высоте 20-30 см от земли.\n- Фото с сайта onetwoclick.ru",
+  "variants": [
+    {
+      "id": "5824",
+      "label": "0,8 литра, 40-50 см",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "6214",
+      "label": "3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6083-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6083-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/spireya-krispa/",
+  "published": true,
+  "sort": 4520,
+  "seo": {
+    "description": "Весьма оригинальный сорт японской спиреи. - Необычные \"курчавые\" листья с более частыми зубчиками по краю, небольшая высота, очень плотные, пурпурно-розовые соцветия. - Высота 50-60 см. - Листва красновато-бордовая весной и темно-зеленая осенью."
+  }
+}

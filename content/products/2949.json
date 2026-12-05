@@ -4,7 +4,7 @@
   "name": "Плющ \"Конгломерата Эректа\"",
   "latin": "Hedera helix \"Conglomerata Erecta\"",
   "group": "climbers",
-  "category": null,
+  "category": "plyushch",
   "genus": "Плющ",
   "collections": [
     "rare"
@@ -17,7 +17,7 @@
       "label": "0,8 литра, 15-25 см",
       "price": 440,
       "oldPrice": null,
-      "stock": 8,
+      "stock": 1,
       "volume": 0.8,
       "height": 25,
       "spbOnly": false
@@ -27,7 +27,7 @@
       "label": "0,8 литра, 30-40 см",
       "price": 490,
       "oldPrice": null,
-      "stock": 11,
+      "stock": 1,
       "volume": 0.8,
       "height": 40,
       "spbOnly": false

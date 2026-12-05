@@ -4,7 +4,7 @@
   "name": "Жимолость садовая \"Амфора\"",
   "latin": "",
   "group": "berries",
-  "category": null,
+  "category": "zhimolost-sadovaja",
   "genus": "Жимолости",
   "collections": [],
   "tags": [
@@ -18,7 +18,7 @@
       "label": "0,8 литр, 10-15 см",
       "price": 490,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 0.8,
       "height": 15,
       "spbOnly": false

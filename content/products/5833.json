@@ -1,0 +1,59 @@
+{
+  "sku": "5833",
+  "slug": "floks-kustovoj-gibridnyj-belyj-1-l-1-1-2-2",
+  "name": "Флокс метельчатый \"Голубой карлик\"",
+  "latin": "",
+  "group": "perennials",
+  "category": "floksy",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт"
+  ],
+  "description": "Флокс гибридный \"Голубой карлик\"\n- Зимостоек и неприхотлив.",
+  "variants": [
+    {
+      "id": "8124",
+      "label": "0,8 литра",
+      "price": 390,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5217",
+      "label": "1,5 литр",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5218",
+      "label": "2,5-3 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5833-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5833-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/floks-kustovoj-gibridnyj-belyj-1-l-1-1-2-2/",
+  "published": true,
+  "sort": 3660,
+  "seo": {
+    "description": "Невысокий, устойчивый флокс со светло-голубыми цветами. - Высота 50-60 см. - Постепенно разрастается в плотную куртину. - Размножается делением и черенкованием. - В Петербурге зимостоек без укрытия."
+  }
+}

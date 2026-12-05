@@ -1,0 +1,52 @@
+{
+  "sku": "6598",
+  "slug": "molochay-griffita-dikster-euphorbia-griffithii-dixter",
+  "name": "Молочай Гриффита или \"огненный\", \"Дикстер\", Euphorbia griffithii \"Dixter\"",
+  "latin": "Euphorbia griffithii \"",
+  "group": "perennials",
+  "category": "molochay",
+  "genus": "Молочай",
+  "collections": [
+    "rare"
+  ],
+  "tags": [],
+  "description": "Молочай Гриффита или \"огненный\" \"Дикстер\", Euphorbia griffithii \"Dixter\"\nРедкий многолетник с ярко окрашенными верхушками побегов.\n- В средней полосе России растет как корневищный многолетник.\n- Размножается делением.\n- Корневые отпрыски после отрастания корней можно отделять в любое время.",
+  "variants": [
+    {
+      "id": "7232",
+      "label": "0,8 литр, часть корня",
+      "price": 580,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7517",
+      "label": "2 литра",
+      "price": 790,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6598-0.jpg",
+    "img/p/6598-1.jpg",
+    "img/p/6598-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6598-0.jpg",
+    "img/p/t/6598-1.jpg",
+    "img/p/t/6598-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/molochay-griffita-dikster-euphorbia-griffithii-dixter/",
+  "published": true,
+  "sort": 6040,
+  "seo": {
+    "description": "Редкий сорт молочая, отличающийся яркой окраской прицветников и листьев, которая еще и меняется в течение лета. - Основной декоративный элемент - яркие, огненно-красные прицветники на концах побегов. - Высота 40-70 см. - В средней полосе отрастает от корня каждый год заново, что делает его более ком"
+  }
+}

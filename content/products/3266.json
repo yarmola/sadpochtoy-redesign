@@ -1,0 +1,71 @@
+{
+  "sku": "3266",
+  "slug": "tuja-zapadnaja-elvangera-zolotistaja-thuja-occidentalis-ellwangeriana-aurea-08-l-18-23-sm",
+  "name": "Туя западная «Эльвангера золотистая», \"",
+  "latin": "Ellwangeriana Aurea\"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": null,
+  "collections": [
+    "big",
+    "rare"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Туя западная «Эльвангера золотистая», Thuja occidentalis \"Ellwangeriana Aurea\".\nЗолотистая карликовая форма туи Эльвангера.\n- Исключительно зимостойка и неприхотлива.\n- Давно и без проблем растет у нас в саду. На солнце золотистый цвет ярче.",
+  "variants": [
+    {
+      "id": "6447",
+      "label": "1 литр, 20-30 см",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "2851",
+      "label": "1 литр, 40-50 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "6277",
+      "label": "6 литров, 100-120 см",
+      "price": 1890,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 6,
+      "height": 120,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/3266-0.jpg",
+    "img/p/3266-1.jpg",
+    "img/p/3266-2.jpg",
+    "img/p/3266-3.jpg",
+    "img/p/3266-4.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/3266-0.jpg",
+    "img/p/t/3266-1.jpg",
+    "img/p/t/3266-2.jpg",
+    "img/p/t/3266-3.jpg",
+    "img/p/t/3266-4.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/tuja-zapadnaja-elvangera-zolotistaja-thuja-occidentalis-ellwangeriana-aurea-08-l-18-23-sm/",
+  "published": true,
+  "sort": 1540,
+  "seo": {
+    "description": "Карликовая туя с золотистой хвоей. Отличается от других золотистых форм более насыщенной золотистой окраской, которая распространяется практически на все растение. У других золотистых форм золотистая окраска обычно на концах ветвей и соседствует с зеленой частью. - Высота растения в 10 лет - менее м"
+  }
+}

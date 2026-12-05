@@ -1,0 +1,54 @@
+{
+  "sku": "6206",
+  "slug": "sisyurinkhiy-sort-neizvesten-poka-miks",
+  "name": "Лилейник миниатюрный, Нemerocallis",
+  "latin": "Hemerocallis",
+  "group": "perennials",
+  "category": "lilejniki",
+  "genus": "Лилейник",
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Лилейник миниатюрный, Нemerocallis\nМиниатюрный лилейник с желтыми цветками.\n- Ценится за раннее цветение и небольшой размер, примерно в два раза меньше обычных лилейников. Можно посадить там, где обычные лилейники великоваты.\n- Листья узкие, до 1 см шириной, подчеркивают миниатюрность этого растения\n- Размножается.",
+  "variants": [
+    {
+      "id": "7418",
+      "label": "1,5 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 1.5,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7625",
+      "label": "3 литра",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6206-0.jpg",
+    "img/p/6206-1.jpg",
+    "img/p/6206-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6206-0.jpg",
+    "img/p/t/6206-1.jpg",
+    "img/p/t/6206-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/sisyurinkhiy-sort-neizvesten-poka-miks/",
+  "published": true,
+  "sort": 4900,
+  "seo": {
+    "description": "Невысокий, 25-30 см лилейник с желтыми цветками. - Цветы ярко-желтые, цветение 3-4 недели. - Высота с цветоносами 25-30 см. - Цветки 5-7 см. - Изящные, узкие листья фонтаном вокруг цветоносов. - В Петербурге хорошо зимует в открытом грунте."
+  }
+}

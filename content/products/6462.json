@@ -1,0 +1,55 @@
+{
+  "sku": "6462",
+  "slug": "valdshteyniya-troychataya-waldsteinia-ternata",
+  "name": "Вальдштейния тройчатая или сибирская",
+  "latin": "Waldsteinia ternata",
+  "group": "perennials",
+  "category": "valdshteyniya",
+  "genus": "Вальдштейния",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Вальдштейния тройчатая или сибирская, Waldsteinia ternata\nХорошо подходит для задернения теневых участков сада.\n- Размножается делением корневища весной или осенью.",
+  "variants": [
+    {
+      "id": "6827",
+      "label": "0,8 литра",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8125",
+      "label": "2 литра",
+      "price": 1190,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6462-0.jpg",
+    "img/p/6462-1.jpg",
+    "img/p/6462-2.jpg",
+    "img/p/6462-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6462-0.jpg",
+    "img/p/t/6462-1.jpg",
+    "img/p/t/6462-2.jpg",
+    "img/p/t/6462-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/valdshteyniya-troychataya-waldsteinia-ternata/",
+  "published": true,
+  "sort": 5660,
+  "seo": {
+    "description": "Быстро разрастающийся почвопокровный многолетник для тенистых мест. Образует плотный цветущий коврик. - Высота - 15 см. - Лучше растет в тени, в том числе и при сильном затенении. - Цветет в мае многочисленными желтыми цветами. - Зимостойка. - Фото Натальи Гамовой с сайта plantarium.ru Наше видео о "
+  }
+}

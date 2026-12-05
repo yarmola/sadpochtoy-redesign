@@ -1,0 +1,48 @@
+{
+  "sku": "7057",
+  "slug": "mozhzhevelnik-gorizontalnyy-blyu-chip-juniperus-horisontalis-blue-chip",
+  "name": "Можжевельник горизонтальный  Блю Чип",
+  "latin": "Juniperus horisontalis Blue Chip",
+  "group": "shrubs",
+  "category": "mozhzhevelniki",
+  "genus": "Можжевельники",
+  "collections": [
+    "new"
+  ],
+  "tags": [],
+  "description": "Можжевельник горизонтальный Блю Чип, Juniperus horisontalis Blue Chip\nКарликовый, стелющийся можжевельник с голубовато-сизой хвоей.",
+  "variants": [
+    {
+      "id": "8998",
+      "label": "0,8 литра, 20-30 см",
+      "price": 1290,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "8999",
+      "label": "2 литра",
+      "price": 1870,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/7057-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/7057-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/mozhzhevelnik-gorizontalnyy-blyu-chip-juniperus-horisontalis-blue-chip/",
+  "published": true,
+  "sort": 7380,
+  "seo": {
+    "description": "Низкий, стелющийся кустарник с голубоватой хвоей. - Образует плотную подушку высотой 30 см. - Наилучшее место для посадки - горки, откосы и любые слегка приподнятые места. - Зимостоек."
+  }
+}

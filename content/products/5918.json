@@ -1,0 +1,51 @@
+{
+  "sku": "5918",
+  "slug": "astilbe-simplicifolia-touch-of-pink",
+  "name": "Астильба простолистная \"Тач оф Пинк\", Astilbe simplicifolia \"Touch of Pink\"",
+  "latin": "Astilbe simplicifolia \"",
+  "group": "perennials",
+  "category": "astilba",
+  "genus": "Астильба",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Астильба простолистная \"Тач оф Пинк\", Astilbe simplicifolia \"Touch of Pink\"\nКорневищный зимостойкий многолетник с розовыми цветами и высотой около 30 см .",
+  "variants": [
+    {
+      "id": "5567",
+      "label": "0,8 литра",
+      "price": 440,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "5568",
+      "label": "2,4 литра",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.4,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5918-0.jpg",
+    "img/p/5918-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5918-0.jpg",
+    "img/p/t/5918-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/astilbe-simplicifolia-touch-of-pink/",
+  "published": true,
+  "sort": 4160,
+  "seo": {
+    "description": "Миниатюрная неприхотливая астильба с нежно-розовыми цветами в пирамидальной метелке и зелеными листьями.- Высота - около 30 см.- Листва - блестящая, темно-зеленая, с зубчиками по краю. - Цветение июнь-июль.- Соцветия - метельчатые, розовые. - Замечательное свойство астильб - способность хорошо цвест"
+  }
+}

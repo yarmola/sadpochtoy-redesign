@@ -1,0 +1,61 @@
+{
+  "sku": "6586",
+  "slug": "smilatsina-kistevishchnaya-smilacina-racemosa",
+  "name": "Смилацина кистевидная",
+  "latin": "Smilacina racemosa",
+  "group": "perennials",
+  "category": "smilatsina",
+  "genus": "Смилацина",
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для тени"
+  ],
+  "description": "Смилацина кистевидная, Smilacina racemosa\nХороший цветущий многолетник для тенистых\nучастков.\n- Растение северной части Северной Америки.\n- Цветки с нежным запахом.\n- В природе растет в лесах, поэтому хорошо переносит затенение.\n- Размножается делением и семенами.",
+  "variants": [
+    {
+      "id": "7214",
+      "label": "0,8 литра",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7485",
+      "label": "2 литра",
+      "price": 640,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "8773",
+      "label": "3 литра",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6586-0.jpg",
+    "img/p/6586-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6586-0.jpg",
+    "img/p/t/6586-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/smilatsina-kistevishchnaya-smilacina-racemosa/",
+  "published": true,
+  "sort": 6000,
+  "seo": {
+    "description": "Корневищный многолетник, цветущий белыми цветами в метельчатых соцветиях. Наиболее декоративная из всех смилацин. - Высота 40-70см. - Цветение продолжительное, начинается с конца весны. - Цветы белые, соцветия метелки, расположенные наверху побегов. - Быстро разрастается, образую плотную куртину. - "
+  }
+}

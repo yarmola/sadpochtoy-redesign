@@ -1,0 +1,74 @@
+{
+  "sku": "5864",
+  "slug": "siren-giatsintovaya-byuffon",
+  "name": "Сирень гиацинтовая \"Бюффон\", Syringa  hyacinthiflora \"Buffon\"",
+  "latin": "Syringa  hyacinthiflora \"",
+  "group": "shrubs",
+  "category": "siren",
+  "genus": "Сирени",
+  "collections": [
+    "big"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Сирень гиацинтовая \"Бюффон\", Syringa hyacinthiflora \"Buffon\"\nКлассический сорт французской селекции.\n- Саженцы корнесобственные.",
+  "variants": [
+    {
+      "id": "5387",
+      "label": "2,5 литра, 15-20 см., меристема",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 2.5,
+      "height": 20,
+      "spbOnly": false
+    },
+    {
+      "id": "8342",
+      "label": "2,5-3 литра, 25-35 см., меристема",
+      "price": 690,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 3,
+      "height": 35,
+      "spbOnly": false
+    },
+    {
+      "id": "9003",
+      "label": "2,5 литра, 50 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2.5,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "7864",
+      "label": "6 литров, 70-90 см, только Петербург",
+      "price": 1090,
+      "oldPrice": null,
+      "stock": 3,
+      "volume": 6,
+      "height": 90,
+      "spbOnly": true
+    }
+  ],
+  "images": [
+    "img/p/5864-0.jpg",
+    "img/p/5864-1.jpg",
+    "img/p/5864-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5864-0.jpg",
+    "img/p/t/5864-1.jpg",
+    "img/p/t/5864-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/siren-giatsintovaya-byuffon/",
+  "published": true,
+  "sort": 3870,
+  "seo": {
+    "description": "Мощная раннецветущая неприхотливая розовая сирень. - Высота до 2,5 метра. - Цветет одна из первых. - Цветы розово-сиреневые в густых метёлках до 30 см. - Высокая зимостойкость. - Фото с сайта m.nn.ru."
+  }
+}

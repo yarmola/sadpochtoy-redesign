@@ -1,0 +1,61 @@
+{
+  "sku": "6454",
+  "slug": "roza-shipovnik-makhrovaya-mga",
+  "name": "Роза (шиповник) махровая, розовые цветы",
+  "latin": "",
+  "group": "shrubs",
+  "category": "rozy",
+  "genus": null,
+  "collections": [],
+  "tags": [
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Роза (шиповник) махровая, розовые цветы.\nЦветет обильно, не требует укрытия.",
+  "variants": [
+    {
+      "id": "6795",
+      "label": "2 литра, 30 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "9008",
+      "label": "2 литра, 50 см",
+      "price": 540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": 50,
+      "spbOnly": false
+    },
+    {
+      "id": "7062",
+      "label": "3 литра, 30 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 30,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6454-0.jpg",
+    "img/p/6454-1.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6454-0.jpg",
+    "img/p/t/6454-1.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/roza-shipovnik-makhrovaya-mga/",
+  "published": true,
+  "sort": 5610,
+  "seo": {
+    "description": "Зимостойкий кустарник с махровыми розовыми цветами. - Высота 1,5 метра. - Хорошо стрижется. - Можно использовать для зеленых изгородей и бордюров. - Зимостойка."
+  }
+}

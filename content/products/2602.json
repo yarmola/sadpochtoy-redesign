@@ -1,0 +1,54 @@
+{
+  "sku": "2602",
+  "slug": "Нedera-helix-baltica",
+  "name": "Плющ обыкновенный \"Балтика\", Нedera helix var. baltica, зимостойкая форма",
+  "latin": "Hedera helix var. baltica",
+  "group": "climbers",
+  "category": "plyushch",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Вечнозелёное"
+  ],
+  "description": "Плющ обыкновенный \"Балтика\", Нedera helix var. baltica, зимостойкая форма\nЗимостойкая форма плюща из хельсинского ботанического сада, где он растет в открытом грунте.\n- Молодые растения рекомендуется выращивать для начала в стелющейся форме.\n- Возможность зимовать на высоких опорах в климате Петербурга требует проверки.",
+  "variants": [
+    {
+      "id": "2528",
+      "label": "0,8 литра",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 0.8,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "4145",
+      "label": "2 литр,",
+      "price": 1540,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 2,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/2602-0.jpg",
+    "img/p/2602-1.jpg",
+    "img/p/2602-2.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/2602-0.jpg",
+    "img/p/t/2602-1.jpg",
+    "img/p/t/2602-2.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/%D0%9Dedera-helix-baltica/",
+  "published": true,
+  "sort": 1040,
+  "seo": {
+    "description": "Быстрорастущее вечнозеленое вьющееся растение. Зимостойкая форма из ботанического сада г. Хельсинки, Финляндия. - В Хельсинки растет и зимует в открытом грунте. - По-видимому, одна из наиболее зимостойких форм плюща. - Похожая зимостойкая форма есть и в Ботаническом Саду АН РАН в Петербурге. - Расте"
+  }
+}

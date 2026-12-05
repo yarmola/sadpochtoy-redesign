@@ -4,7 +4,7 @@
   "name": "Вишня разрезная (сакура) Фудзи, сеянцы из местных семян",
   "latin": "Prunus incisa",
   "group": "trees",
-  "category": null,
+  "category": "vishnya-dekorativnaya",
   "genus": "Вишня",
   "collections": [
     "new"
@@ -23,7 +23,7 @@
       "label": "0,8 литра 10-20",
       "price": 680,
       "oldPrice": null,
-      "stock": 6,
+      "stock": 1,
       "volume": 0.8,
       "height": null,
       "spbOnly": false

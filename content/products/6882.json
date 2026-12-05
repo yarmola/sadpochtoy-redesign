@@ -1,0 +1,50 @@
+{
+  "sku": "6882",
+  "slug": "byeryeza-kamchatskaya-3-litra-15-sm-3-sht",
+  "name": "Береза камчатская или Эрмана или каменная",
+  "latin": "Betula kamtschatica",
+  "group": "trees",
+  "category": "bereza",
+  "genus": "Береза",
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Зимостойкое"
+  ],
+  "description": "Береза камчатская , Betula kamtschatica\nВидовая дальневосточная береза.\n- Иначе эта береза называется каменной или березой Эрмана. Еще одно название - береза японская.",
+  "variants": [
+    {
+      "id": "7938",
+      "label": "1 литр",
+      "price": 480,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7942",
+      "label": "3 литра, 15 см",
+      "price": 650,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": 15,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6882-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6882-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/byeryeza-kamchatskaya-3-litra-15-sm-3-sht/",
+  "published": true,
+  "sort": 6660,
+  "seo": {
+    "description": "Видовая береза, произрастающая на Дальнем Востоке. - Растет деревом. - Кора преимущественно белая."
+  }
+}

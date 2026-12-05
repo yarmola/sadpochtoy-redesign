@@ -1,0 +1,56 @@
+{
+  "sku": "5207",
+  "slug": "spireja-bummalda-1-l-40-50-sm-1",
+  "name": "Спирея Билларда",
+  "latin": "Spiraea x billardii",
+  "group": "shrubs",
+  "category": "spirei",
+  "genus": "Спиреи",
+  "collections": [],
+  "tags": [
+    "Зимостойкое",
+    "Красиво цветёт",
+    "Для изгороди"
+  ],
+  "description": "Спирея Билларда, Spiraea x billardii.\nНеприхотливая и зимостойкая спирея летнего цветения.",
+  "variants": [
+    {
+      "id": "7261",
+      "label": "1,5 литра, 50-60 см",
+      "price": 350,
+      "oldPrice": null,
+      "stock": 2,
+      "volume": 1.5,
+      "height": 60,
+      "spbOnly": false
+    },
+    {
+      "id": "8290",
+      "label": "3 литра, 100-120 см",
+      "price": 490,
+      "oldPrice": null,
+      "stock": 4,
+      "volume": 3,
+      "height": 120,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5207-0.jpg",
+    "img/p/5207-1.jpg",
+    "img/p/5207-2.jpg",
+    "img/p/5207-3.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5207-0.jpg",
+    "img/p/t/5207-1.jpg",
+    "img/p/t/5207-2.jpg",
+    "img/p/t/5207-3.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/spireja-bummalda-1-l-40-50-sm-1/",
+  "published": true,
+  "sort": 2380,
+  "seo": {
+    "description": "Быстро растущая среднерослая зимостойкая спирея летнего цветения. - Высота 1,5 - 2 м. - Растет быстро, разрастается за счет новых побегов от центра куста. - Цветет летом. Цветы розовые в метельчатых соцветиях. - Отлично стрижется и подходит для формирования стриженных фигур и зеленых стенок. - Совер"
+  }
+}

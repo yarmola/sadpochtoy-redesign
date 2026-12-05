@@ -1,0 +1,50 @@
+{
+  "sku": "6794",
+  "slug": "paradizeya-lilievidnaya-liliastrum",
+  "name": "Парадизея лилиевидная",
+  "latin": "Paradisea liliastrum",
+  "group": "perennials",
+  "category": "paradiziya",
+  "genus": null,
+  "collections": [
+    "new"
+  ],
+  "tags": [
+    "Красиво цветёт"
+  ],
+  "description": "Парадизея лилиевидная, Paradisea liliastrum\nЦветущий альпийский многолетник.\n- Может много лет расти на одном месте. При этом увеличивается количество цветоносов и цветков, которые выдает растение.\n- Зимостойка, может расти как на солнце, так и переносит затенение.\n- Размножается делением и посевом семян.\n- Название вида можно перевести как \"Райская лилия\".",
+  "variants": [
+    {
+      "id": "7741",
+      "label": "1 литр",
+      "price": 790,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 1,
+      "height": null,
+      "spbOnly": false
+    },
+    {
+      "id": "7839",
+      "label": "3 литра",
+      "price": 980,
+      "oldPrice": null,
+      "stock": 0,
+      "volume": 3,
+      "height": null,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/6794-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/6794-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/paradizeya-lilievidnaya-liliastrum/",
+  "published": true,
+  "sort": 6490,
+  "seo": {
+    "description": "Цветущий средневысокий многолетник альпийских лугов с белыми ароматными цветами. - Высота 40-60 см. - Цветет с мая по июнь. - Цветы белые в кистевидных соцветиях. - Фото Светланы Кубасовой с сайта plantarium.ru"
+  }
+}

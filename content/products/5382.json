@@ -1,0 +1,62 @@
+{
+  "sku": "5382",
+  "slug": "3972-1",
+  "name": "Туя западная \"Холмструп\", Thuja occidentalis \"Holmstrup\"",
+  "latin": "Thuja occidentalis \"",
+  "group": "shrubs",
+  "category": "tui-nizkie",
+  "genus": null,
+  "collections": [
+    "rare"
+  ],
+  "tags": [
+    "Хвойное",
+    "Зимостойкое",
+    "Для изгороди"
+  ],
+  "description": "Туя западная Холмструп, Thuja occidentalis \"Holmstrup\"\nРедкий сорт туи западной, с конической, плотной кроной.",
+  "variants": [
+    {
+      "id": "5138",
+      "label": "0,8 литра, 20-25 см",
+      "price": 740,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 25,
+      "spbOnly": false
+    },
+    {
+      "id": "9279",
+      "label": "0,8 литра, 30 см",
+      "price": 780,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 0.8,
+      "height": 30,
+      "spbOnly": false
+    },
+    {
+      "id": "3692",
+      "label": "6 литров, 65  см",
+      "price": 1890,
+      "oldPrice": null,
+      "stock": 1,
+      "volume": 6,
+      "height": 65,
+      "spbOnly": false
+    }
+  ],
+  "images": [
+    "img/p/5382-0.jpg"
+  ],
+  "thumbs": [
+    "img/p/t/5382-0.jpg"
+  ],
+  "sourceUrl": "https://xn--80aiptaelm8b.xn--p1ai/sad/shop/3972-1/",
+  "published": true,
+  "sort": 2610,
+  "seo": {
+    "description": "Редкий сорт туи с конической, плотной кроной. - Ежегодные приросты примерно 15 см, высота в 10 лет 1,5-2 метра. - Крона узко-коническая, плотная. - Хвоя темно-зеленая, сохраняет этот цвет круглый год. - Хорошо подходит для стрижки. - В Петербурге вполне зимостойка."
+  }
+}
