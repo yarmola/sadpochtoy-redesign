@@ -61,6 +61,7 @@ export function renderSlides(app: App) {
     </section>`;
 
   const drawSlides = () => {
+    if (!$('#sl-list')) return;
     const { list } = current();
     const ov = app.ws.overrides();
     $('#sl-list').innerHTML = list.length ? list.map((s, i) => {
@@ -111,7 +112,10 @@ export function renderSlides(app: App) {
         <button class="btn sm" id="cal-save">Сохранить календарь</button></details>`;
   };
 
-  const redraw = () => { drawSlides(); drawAnn(); drawAuto(); };
+  // Диалог может закрыться уже после ухода со страницы — тогда рисовать некуда.
+  const root = app.main.firstElementChild;
+  const alive = () => !!root && app.main.contains(root) && !!$('#sl-list');
+  const redraw = () => { if (!alive()) return; drawSlides(); drawAnn(); drawAuto(); };
   redraw();
 
   $('#sl-date').addEventListener('change', (e) => { date = (e.target as HTMLInputElement).value || todayIso(); drawSlides(); });

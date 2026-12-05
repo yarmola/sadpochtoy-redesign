@@ -188,6 +188,25 @@ with sync_playwright() as pw:
     assert slides['manual'][0]['title'].startswith('Отправки')
     ok('опубликовано: manual.json, overrides.json, contacts.md; данные сайта пересобраны')
 
+    print('быстрый уход после диалога (регрессия)')
+    page.goto(f'{BASE}/admin/#/slides')
+    page.click('#ann-add')
+    d = page.locator('dialog.modal')
+    d.locator('[name=title]').fill('Скрытое объявление с картинкой')
+    d.locator('[name=text]').fill('Проверка.')
+    d.locator('[name=start]').fill(today.isoformat()); d.locator('[name=end]').fill(today.isoformat())
+    d.locator('#ann-file').set_input_files(jpeg('/tmp/e2e-c.jpg', (60, 90, 160)))
+    expect(d.locator('[name=image]')).to_have_value(re.compile(r'^img/slides/.+\.jpg$'), timeout=10000)
+    img = d.locator('[name=image]').input_value()
+    d.locator('[name=hidden]').check()
+    d.locator('button[value=ok]').click()
+    page.goto(f'{BASE}/admin/#/publish')   # сразу, не дожидаясь закрытия диалога
+    page.click('#publish')
+    expect(page.locator('.alert.ok')).to_be_visible(timeout=15000)
+    assert (ROOT / 'public' / img).exists(), 'картинка объявления не опубликована'
+    assert any(a['image'] == img for a in json.loads((ROOT / 'content/slides/manual.json').read_text())['announcements'])
+    ok('картинка объявления опубликована вместе с ним, ошибок перерисовки нет')
+
     print('публичный сайт видит изменения')
     pub = ctx.new_page()
     pub.goto(f'{BASE}/')

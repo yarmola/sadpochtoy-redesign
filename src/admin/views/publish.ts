@@ -116,7 +116,8 @@ export function renderPublish(app: App) {
     const btn = $<HTMLButtonElement>('#publish');
     btn.disabled = true; btn.textContent = 'Публикую…';
     try {
-      for (const p of orph) app.ws.pending.delete(p);
+      // Пересчитываем в момент публикации: черновик мог измениться после отрисовки страницы.
+      for (const p of orphans(app)) app.ws.pending.delete(p);
       const r = await app.ws.publish($<HTMLInputElement>('#msg').value.trim() || summary(app));
       lastCommit = { ...r, at: Date.now() };
       sessionStorage.setItem('sadpochtoy-admin:last', JSON.stringify(lastCommit));
